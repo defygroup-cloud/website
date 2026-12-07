@@ -405,7 +405,7 @@ function arrived(k){cur=k;li=0;markCur(k);watchFor(k);
 function go(k){if(idx(k)<0)k='reception';closePanel();hideDlg();watchFor(null);if(TV.prog)tvClose();if(window.W&&W.ok)W.walkTo(k);else arrived(k)}
 function route(){const h=location.hash.slice(1);if(h==='read'){openPanel(null,true);return}startIfNeeded();go(h||'reception')}
 addEventListener('hashchange',route);
-$('enter').onclick=()=>{startIfNeeded();if(location.hash.slice(1)&&idx(location.hash.slice(1))>=0)go(location.hash.slice(1));else{if(window.W&&W.ok)W.view('reception');arrived('reception')}};
+$('enter').onclick=()=>{startIfNeeded();try{history.replaceState(null,'',location.pathname+location.search)}catch(e){}closePanel();hideDlg();if(window.W&&W.ok){W.home();W.view('reception')}arrived('reception')};
 /* ---------- platform demos on the TV: each scene is drawn from its own clock, so play, pause and chapters work like a video ---------- */
 const LOGO_SVG=document.querySelector('.logo').outerHTML.replace('class="logo"','class="lg"').replace(/role="img" aria-label="Defy"/,'aria-hidden="true"');
 const cl=x=>Math.max(0,Math.min(1,x)),eo=x=>1-Math.pow(1-cl(x),3),E=(t,a,b)=>eo((t-a)/(b-a));
@@ -773,7 +773,7 @@ W.walkTo=async k=>{if(busy){pending=k;return}
   const path=deeRoute(deeAt,k);
   await walk(path);deeAt=k;busy=false;ind.classList.remove('on');arrived(k);
   if(pending&&pending!==k){const p=pending;pending=null;W.walkTo(p)}else pending=null};
-W.dive=on=>{diveTo=on?1:0};let tvMode=null,openT=0,foc=0;
+W.home=()=>{deePath.length=0;deeRes=null;busy=false;pending=null;deeAt='reception';dee.g.position.set(SPOT.reception[0],0,SPOT.reception[1]);ind.classList.remove('on')};W.dive=on=>{diveTo=on?1:0};let tvMode=null,openT=0,foc=0;
 W.tv=p=>{tvMode=p;vw=p?VIEWS['tv-'+p]:VIEWS[deeAt];zf=1;if(p)diveTo=0};
 
 /* ---------- pointer: parallax, hover, click a plate ---------- */
