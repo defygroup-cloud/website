@@ -158,6 +158,22 @@ button,a{font:inherit;color:inherit}button{cursor:pointer}
 .sheet .x{width:44px;height:44px;border-radius:50%;border:0;background:var(--soft);font-size:22px;line-height:1}
 @supports(height:100dvh){.sheet{height:min(86dvh,860px)}.sheet.full{height:100dvh}}
 @media(max-width:600px){.sheet{height:calc(100dvh - 56px);border-radius:20px 20px 0 0}.sheet.full{height:100dvh}.sheet .bar{padding:14px 16px;padding-top:max(14px,env(safe-area-inset-top));position:sticky;top:0;background:var(--card);z-index:2}.sheet .x{width:48px;height:48px;background:var(--ink);color:var(--card)}}
+.prods{list-style:none;padding:0;margin:0 0 8px;display:grid;gap:0;border-top:1px solid var(--line)}
+.prods a{display:grid;grid-template-columns:76px minmax(0,1fr) 28px;gap:18px;align-items:center;padding:18px 4px;border-bottom:1px solid var(--line);text-decoration:none;color:var(--ink);transition:background .2s}
+.prods a:hover{background:var(--soft)}.prods .n{font:400 64px/1 "Playfair Display",Georgia,serif;color:var(--red);text-align:center}
+.prods b{display:block;font-size:20px;margin-bottom:2px}.prods span:not(.n){color:var(--sub);font-size:15px}.prods b{color:var(--ink)}.prods i{font-style:normal;font-size:22px;color:var(--red)}
+.blk{margin:30px calc(-1*clamp(16px,3vw,32px)) 0;padding:clamp(22px,3vw,34px)}
+.blk h3{margin-top:0}.blk.dark{background:#3a3a3f;color:#fbf8f2}.blk.dark p{color:#ece6da}.blk.dark .founders figure{background:#4a4a50}.blk.dark .founders span{color:#e2dccf}.blk.dark .founders b{color:#fff}.blk.dark .founders small{color:#ffb0a8}
+.blk.lock{margin-top:14px;padding-top:18px;padding-bottom:10px;text-align:center}.blk.lock h3{margin-bottom:6px}.blk.lock .logos{justify-content:center;padding:6px 0 0}
+.cabw h2{margin-bottom:22px}
+.cab em{font-style:normal}.cab .sm{display:none}
+.cab{display:flex;gap:4px;align-items:flex-end;padding-left:10px;position:relative;z-index:1;overflow-x:auto}
+.cab button{border:0;background:#ddd4c3;color:#5a5446;font-weight:700;font-size:15px;padding:12px 22px 11px;border-radius:12px 12px 0 0;display:flex;align-items:center;gap:10px;white-space:nowrap;box-shadow:inset 0 -6px 8px -6px rgb(0 0 0/.15);transition:background .2s,padding .2s}
+.cab button span{font:400 22px/1 "Playfair Display",Georgia,serif;color:var(--red)}
+.cab button:hover{background:#e7dfcf}.cab button[aria-selected=true]{background:#f8f4ea;color:var(--ink);padding-top:16px;box-shadow:0 -4px 12px rgb(0 0 0/.06)}
+.files{position:relative;background:#f8f4ea;border-radius:0 12px 12px 12px;padding:clamp(20px,3vw,34px);box-shadow:0 1px 0 #d6ccb8,0 5px 0 -1px #e6dece,0 6px 0 -1px #cfc5b1,0 11px 0 -2px #ddd4c3,0 12px 0 -2px #c8bea9,0 18px 30px -10px rgb(0 0 0/.2)}
+.file .sec,.file>.eb{border:0}.file h2{margin-top:0}
+@media(max-width:600px){.prods a{grid-template-columns:52px minmax(0,1fr) 20px;gap:12px}.prods .n{font-size:46px}.cab{overflow:visible;padding-left:0}.cab button{flex:1;justify-content:center;padding:10px 6px 9px;font-size:14px;gap:6px}.cab .lg{display:none}.cab .sm{display:inline}.cab button span{font-size:18px}.blk{margin-inline:-20px}}
 .founders{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:12px}
 .founders figure{margin:0;display:flex;gap:14px;align-items:flex-start;background:var(--soft);padding:14px}
 .founders img{width:96px;height:96px;object-fit:cover;flex:none;filter:grayscale(1)}
@@ -279,22 +295,24 @@ const SEC={
  reception:`<h2>We help brands automate their marketing with AI.</h2>
  <p class="lead">Marketing is changing fast. AI tools can now do in hours what used to take an agency weeks, at a fraction of the cost. We help you put them to work properly, so you get far more out of AI.</p>
  <p>Most AI marketing is a best guess. Defy grounds it in what your audience, your competitors and your category are actually publishing, then automates the work: the research, the strategy, the content, the publishing and the reporting.</p>
- <h3>Three ways to cut through the noise</h3>
- <p>Each one starts from the same thing: understanding your audience better than anyone else in your category.</p>
- <div class="cards"><a href="#defy-monitor"><b>Defy Monitor</b><span>The brain. Reads your audience, your competitors and your category, so AI stops guessing.</span></a>
- <a href="#growth-agent"><b>Growth Agent</b><span>Automated agents that plan, create, publish and improve your marketing, always on.</span></a>
- <a href="#growth-studio"><b>Growth Studio</b><span>Real strategists and creatives, using AI and the brain's insight to do more, faster.</span></a></div>
- <h3>How we automate your marketing</h3>
+ <h3>Our products</h3>
+ <p>Three ways to understand your audience and cut through the noise.</p>
+ <ol class="prods"><li><a href="#defy-monitor"><span class="n">1</span><span><b>Defy Monitor</b>The brain. Reads your audience, your competitors and your category, so AI stops guessing.</span><i>→</i></a></li>
+ <li><a href="#growth-agent"><span class="n">2</span><span><b>Defy Growth Agent</b>Automated agents that plan, create, publish and improve your marketing, always on.</span><i>→</i></a></li>
+ <li><a href="#growth-studio"><span class="n">3</span><span><b>Growth Studio</b>Real strategists and creatives, using AI and the brain's insight to do more, faster.</span><i>→</i></a></li></ol>
+ <h3>Our process</h3>
+ <p>We automate your marketing in one simple loop, and it gets sharper every time it runs.</p>
  <ol class="steps"><li><span><b>Listen</b> Defy Monitor reads every post and ad in your category and sorts it by audience, narrative and performance.</span></li><li><span><b>Decide</b> Agents turn that into strategy, positioning and the whitespace nobody owns yet.</span></li><li><span><b>Make</b> Posts, ads, emails and GEO blogs are written and designed for you to approve.</span></li><li><span><b>Publish and learn</b> Content goes live, results come back in plain English, and the winners shape the next round.</span></li></ol>
- <h3>Who we are</h3><p>Founded by marketers who've built and sold businesses, and an AI professor who builds what brands need next.</p>
+ <div class="blk dark"><h3>Who we are</h3><p>Founded by marketers who've built and sold businesses, and an AI professor who builds what brands need next.</p>
  <div class="founders"><figure><img src="${IMG.ian}" alt="Ian Cassidy" width="96" height="96"><figcaption><b>Ian Cassidy</b><small>CEO and co-founder</small><span>20 years in creative agencies. Built and scaled SHARE Creative, then led a successful private equity exit to Bridgepoint for nine figures.</span></figcaption></figure>
  <figure><img src="${IMG.alek}" alt="Alek Farseev" width="96" height="96"><figcaption><b>Alek Farseev</b><small>CTO and co-founder</small><span>AI professor based in Singapore. Leads all technical development at Defy.</span></figcaption></figure></div>
- <h3>Already trusted by global brands</h3>
- <div class="logos"><img src="${IMG.shark}" alt="SharkNinja" height="40"><span class="tk">tecknuovo</span><img src="${IMG.enchant}" alt="Enchant" height="44"></div>
- <div class="cta"><a class="pill dark" href="mailto:${MAIL}">Start a conversation</a><small>No pitch, just a conversation. ${MAIL}</small></div>`,
+ </div>
+ <div class="blk lock"><h3>Already trusted by global brands</h3>
+ <div class="logos"><img src="${IMG.shark}" alt="SharkNinja" height="40"><span class="tk">tecknuovo</span><img src="${IMG.enchant}" alt="Enchant" height="44"></div></div>
+ <div class="cta"><a class="pill dark" href="mailto:${MAIL}">Contact us</a><small>Email us today on ${MAIL}</small></div>`,
  'defy-monitor':`<div class="eb"><span class="sq"></span>The brain · Our technology</div><h2>Defy Monitor, the brain</h2>
  <p class="lead">Live competitor, audience and conversation intelligence on your brand and your whole category. It’s the context engine underneath everything we do.</p>
- <div class="cta" style="margin:0 0 8px"><button class="pill dark" data-watch="monitor">▶ View the monitor</button></div>
+ <div class="cta" style="margin:6px 0 20px"><button class="pill dark" data-watch="monitor">▶ View the monitor</button></div>
  <p>With <b>Defy MCP</b> you interrogate that data inside Claude. Your team prompts it like a co-worker, with no dashboard to learn.</p>
  <div class="quote">AI without context is a best guess. With Defy Monitor, it's an answer you can trace.</div>
  <h3>How it works</h3><ol class="steps">
@@ -304,9 +322,10 @@ const SEC={
  <li><span><b>Store</b>A live, structured map of your landscape.</span></li>
  <li><span><b>Answer</b>Ask it anything, inside Claude through Defy MCP, with every insight linked back to the real content behind it.</span></li></ol>
  <h3>Why it matters</h3><ul class="ticks"><li>Creative built for the whitespace, not for what everyone else already says</li><li>Strategy you can check, because every claim points to real posts</li><li>One brain powering the Growth Agent and the Growth Studio</li></ul>
- <div class="cta"><a class="pill dark" href="mailto:${MAIL}?subject=Defy%20Monitor">See Defy Monitor on your category</a><a class="pill" href="https://cloud.defygroup.ai">Log in</a></div>`,
+ <div class="cta"><a class="pill dark" href="mailto:${MAIL}">Contact us</a></div>`,
  'growth-agent':`<div class="eb"><span class="sq"></span>Capability · Automated</div><h2>Growth Agent</h2>
  <p class="lead">Always-on, AI-automated growth marketing for brands, run by agents that never stop testing.</p>
+ <div class="cta" style="margin:6px 0 20px"><button class="pill dark" data-case="growth-agent">View case study</button></div>
  <p><b>Defy Agents</b> are agentic workflows that handle the repetitive delivery, so your people focus on the work that wins.</p>
  <h3>How the loop works</h3><ol class="steps">
  <li><span><b>Take the insight</b>Straight from Defy Monitor: your audience, your competitors and the gaps between them.</span></li>
@@ -317,16 +336,17 @@ const SEC={
  <li><span><b>Iterate on the winner</b>The best performer becomes the starting point for the next round.</span></li></ol>
  <h3>Who it's for</h3><ul class="ticks"><li>Brands that want consistent, always-on marketing without growing the team</li><li>Founders doing their own marketing at night</li><li>Brands that want results reported, not activity</li></ul>
  <div class="quote">A monthly subscription, not a retainer.</div>
- <div class="cta"><button class="pill dark" data-case="growth-agent">See our case study</button></div>`,
+ <div class="cta"><a class="pill dark" href="mailto:${MAIL}">Contact us</a></div>`,
  'growth-studio':`<div class="eb"><span class="sq"></span>Capability · People plus AI</div><h2>Growth Studio</h2>
  <p class="lead">Real strategists, designers and creatives doing the work, with the brain's insight behind every idea.</p>
+ <div class="cta" style="margin:6px 0 20px"><button class="pill dark" data-case="growth-studio">View case study</button></div>
  <h3>What the Studio does</h3><ol class="steps">
  <li><span><b>Campaign creation</b>Strategy, planning and creative assets, grounded in your market data.</span></li>
  <li><span><b>Insourcing enablement</b>Skill writing, agent configuration and team training, so your people can run AI marketing in-house.</span></li>
  <li><span><b>Managed service</b>Defy Monitor plugged into your team's Claude, with a Defy strategist and design team running it with you.</span></li></ol>
  <h3>Who it's for</h3><ul class="ticks"><li>In-house brand teams that want to do far more with AI</li><li>Larger brands that want senior thinking and fast execution</li><li>Teams that want to learn AI by doing it on real campaigns</li></ul>
  <div class="quote">We've spent twenty years in marketing. The Studio is what we'd build now: small, senior and AI-first.</div>
- <div class="cta"><button class="pill dark" data-case="growth-studio">See our case study</button></div>`
+ <div class="cta"><a class="pill dark" href="mailto:${MAIL}">Contact us</a></div>`
 };
 
 const CASE={
@@ -361,13 +381,18 @@ $('labs').addEventListener('click',e=>{const b=e.target.closest('button[data-k]'
 const markCur=k=>document.querySelectorAll('.dock button').forEach(b=>b.setAttribute('aria-current',b.dataset.k===k));
 /* detail sheet and read mode */
 function openPanel(k,full){
-  doc.innerHTML=full?FL.map(f=>`<section class="sec" id="s-${f.k}">${SEC[f.k]}</section>`).join('')+`<p class="foot">Defy Group Limited · ${MAIL} · defygroup.ai</p>`:`<section class="sec">${SEC[k]}</section>`;
+  doc.innerHTML=full?`<section class="sec" id="s-reception">${SEC.reception}</section>`+cabinet()+`<p class="foot">Defy Group Limited · ${MAIL} · defygroup.ai</p>`:`<section class="sec">${SEC[k]}</section>`;
   $('pEbT').textContent=full?'About Defy Group':FL[idx(k)].name;
   if(!full&&window.W&&W.ok){W.dive(true);A.dive()}
   panel.classList.toggle('full',!!full);panel.classList.add('on');panel.setAttribute('aria-hidden','false');$('sbody').scrollTop=0;$('pX').focus({preventScroll:true})}
+const CAB=[['defy-monitor','Defy Monitor','Monitor'],['growth-agent','Growth Agent','Agent'],['growth-studio','Growth Studio','Studio']];
+function cabinet(){return `<section class="sec cabw" id="s-products"><h2>Explore our products</h2><div class="cab" role="tablist" aria-label="Our products">${CAB.map(([k,n,sh],i)=>`<button role="tab" id="t-${k}" aria-controls="f-${k}" aria-selected="${i===0}" tabindex="${i?-1:0}" data-tab="${k}" aria-label="${n}"><span>${i+1}</span><em class="lg">${n}</em><em class="sm">${sh}</em></button>`).join('')}</div>
+ <div class="files">${CAB.map(([k],i)=>`<div class="file" role="tabpanel" id="f-${k}" aria-labelledby="t-${k}"${i?' hidden':''}>${SEC[k]}</div>`).join('')}</div></section>`}
+function pickTab(k,focus){doc.querySelectorAll('.cab [role=tab]').forEach(b=>{const on=b.dataset.tab===k;b.setAttribute('aria-selected',on);b.tabIndex=on?0:-1;if(on&&focus)b.focus()});doc.querySelectorAll('.file').forEach(f=>f.hidden=f.id!=='f-'+k);A.tick&&A.tick()}
+doc.addEventListener('keydown',e=>{const b=e.target.closest('.cab [role=tab]');if(!b||!/Arrow(Left|Right)|Home|End/.test(e.key))return;e.preventDefault();const ks=CAB.map(c=>c[0]);let i=ks.indexOf(b.dataset.tab);i=e.key==='Home'?0:e.key==='End'?ks.length-1:(i+(e.key==='ArrowRight'?1:-1)+ks.length)%ks.length;pickTab(ks[i],true)});
 function closePanel(){if(window.W&&W.ok)W.dive(false);panel.classList.remove('on');panel.setAttribute('aria-hidden','true')}
 $('pX').onclick=()=>{const wasArea=!panel.classList.contains('full');closePanel();if(location.hash==='#read')history.replaceState(null,'',' ');if(wasArea)zoomWide()};
-doc.addEventListener('click',e=>{const wb=e.target.closest('[data-watch]');if(wb){startWatch(wb.dataset.watch);return}const cb=e.target.closest('[data-case]');if(cb){A.pop();closePanel();if(location.hash==='#read')history.replaceState(null,'',' ');openCase(cb.dataset.case);return}const a=e.target.closest('a[href^="#"]');if(a){e.preventDefault();closePanel();location.hash=a.getAttribute('href').slice(1)}});
+doc.addEventListener('click',e=>{const wb=e.target.closest('[data-watch]');if(wb){startWatch(wb.dataset.watch);return}const tb=e.target.closest('.cab [role=tab]');if(tb){pickTab(tb.dataset.tab);return}const pl=e.target.closest('.prods a');if(pl&&panel.classList.contains('full')){e.preventDefault();const k=pl.getAttribute('href').slice(1);pickTab(k);$('s-products').scrollIntoView({behavior:'smooth'});return}const cb=e.target.closest('[data-case]');if(cb){A.pop();closePanel();if(location.hash==='#read')history.replaceState(null,'',' ');openCase(cb.dataset.case);return}const a=e.target.closest('a[href^="#"]');if(a){e.preventDefault();closePanel();location.hash=a.getAttribute('href').slice(1)}});
 $('readBtn').onclick=$('readBtn2').onclick=()=>openPanel(null,true);
 $('readLink').onclick=()=>openPanel(null,true);
 
