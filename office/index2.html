@@ -13,7 +13,7 @@
    PICTURE: full-screen 3D plates with flat-coloured people on pale-blue discs; circle icon labels with leader lines.
    COLOUR and TYPE: teal-blue #8dbdca ground, white plates, navy, red, yellow and green figures, Defy red as signal; DM Sans labels, Playfair titles.
    LAYOUT: scene fills the screen; labels float on the scene; intro card bottom-left; key box bottom-right; speech bubble by Dee; bottom sheet for detail. */
-:root{color-scheme:light dark;--sea:light-dark(#8dbdca,#21404a);--sea2:light-dark(#6fa3b3,#16303a);--sea3:light-dark(#5b8fa1,#10252d);--glow:light-dark(#b9dbe3,#2f5560);--card:light-dark(#f7f5f0,#1b1d20);--ink:light-dark(#0a0a0a,#f2f2f0);--sub:light-dark(#555,#a9a9a6);--line:light-dark(#d8d8d8,#333);--red:#cc0000;--soft:light-dark(#eeebe4,#25282c)}
+:root{color-scheme:light dark;--sea:light-dark(#8cbdca,#21404a);--sea2:light-dark(#5f97a9,#16303a);--sea3:light-dark(#3f7488,#0c1e25);--glow:light-dark(#d3ecf0,#2f5560);--card:light-dark(#efe9dd,#1b1d20);--ink:light-dark(#0a0a0a,#f2f2f0);--sub:light-dark(#555,#a9a9a6);--line:light-dark(#d3cbbb,#333);--red:#cc0000;--soft:light-dark(#e4ddcf,#25282c)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
 html,body{height:100%}
@@ -29,7 +29,7 @@ button,a{font:inherit;color:inherit}button{cursor:pointer}
 <body>
 
 <style>
-#scene{position:fixed;inset:0;width:100%;height:100%;display:block;touch-action:none;cursor:grab;background:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='220' height='220'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='2' stitchTiles='stitch'/><feColorMatrix values='0 0 0 0 1  0 0 0 0 1  0 0 0 0 1  0 0 0 .07 0'/></filter><rect width='100%' height='100%' filter='url(%23n)'/></svg>"),radial-gradient(60% 45% at 52% 38%,rgb(255 255 255/.22),transparent 70%),repeating-linear-gradient(30deg,rgb(255 255 255/.045) 0 1px,transparent 1px 46px),repeating-linear-gradient(150deg,rgb(255 255 255/.045) 0 1px,transparent 1px 46px),radial-gradient(140% 110% at 50% 30%,var(--glow) 0%,var(--sea) 38%,var(--sea2) 72%,var(--sea3) 100%)}
+#scene{position:fixed;inset:0;width:100%;height:100%;display:block;touch-action:none;cursor:grab;background:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='220' height='220'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='2' stitchTiles='stitch'/><feColorMatrix values='0 0 0 0 1  0 0 0 0 1  0 0 0 0 1  0 0 0 .07 0'/></filter><rect width='100%' height='100%' filter='url(%23n)'/></svg>"),radial-gradient(55% 42% at 52% 36%,rgb(255 255 255/.34),transparent 72%),repeating-linear-gradient(30deg,rgb(255 255 255/.045) 0 1px,transparent 1px 46px),repeating-linear-gradient(150deg,rgb(255 255 255/.045) 0 1px,transparent 1px 46px),radial-gradient(140% 110% at 50% 30%,var(--glow) 0%,var(--sea) 30%,var(--sea2) 64%,var(--sea3) 100%)}
 #scene.hot{cursor:pointer}
 .mast{position:fixed;top:0;left:0;right:0;display:flex;justify-content:flex-end;align-items:center;padding:16px max(2.4vw,16px);z-index:5;pointer-events:none}
 .mast>*{pointer-events:auto}.mast .logo{width:96px;color:#0a0a0a}
@@ -42,7 +42,7 @@ button,a{font:inherit;color:inherit}button{cursor:pointer}
 .eq[aria-pressed=false] i{animation:none;height:3px}
 @keyframes eq{50%{height:18px}}
 .mute-wait .eq i{animation:none;height:3px}
-.eq::after{content:"Tap anywhere for sound";position:absolute;right:52px;white-space:nowrap;font-size:12px;letter-spacing:.06em;opacity:0;pointer-events:none;transition:opacity .3s}
+.eq::after{content:"Tap anywhere for sound";position:absolute;right:0;top:100%;margin-top:6px;white-space:nowrap;font-size:12px;letter-spacing:.06em;opacity:0;pointer-events:none;transition:opacity .3s}
 .mute-wait .eq::after{opacity:1}
 .eq{position:relative}
 @media(max-width:600px){.mast .hide-s{display:none}.mast .logo{width:78px}}
@@ -58,28 +58,28 @@ button,a{font:inherit;color:inherit}button{cursor:pointer}
 </header>
 
 <style>
-.dock{position:fixed;left:max(2.4vw,16px);bottom:22px;z-index:6;display:flex;flex-direction:column;gap:10px;color:#fff}
-.dock .hd{font-size:12px;font-weight:700;text-transform:uppercase;letter-spacing:.1em;margin:0 0 2px 2px;opacity:.9}
-.dock ul{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:8px;position:relative}
-.dock ul::before{content:"";position:absolute;left:25px;top:26px;bottom:26px;width:2px;background:#fff;opacity:.7}
-.dock button{display:flex;align-items:center;gap:12px;border:0;background:none;padding:0;color:#fff;text-align:left;min-height:52px;position:relative}
-.dock .ic{width:52px;height:52px;border-radius:50%;border:2px solid #fff;display:grid;place-items:center;background:var(--sea);transition:background .2s,transform .2s;flex:none}
-.dock .ic svg{width:28px;height:28px;fill:none;stroke:#fff;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
-.dock b{font-weight:500;font-size:16px;letter-spacing:.06em;text-transform:uppercase;display:block;line-height:1.15}
-.dock small{display:block;font-size:12px;opacity:.85;letter-spacing:.02em}
-.dock button:hover .ic,.dock button.hov .ic,.dock button[aria-current=true] .ic{background:#fff;transform:scale(1.06)}
-.dock button:hover .ic svg,.dock button.hov .ic svg,.dock button[aria-current=true] .ic svg{stroke:var(--red)}
-.dock button[aria-current=true] b::after{content:" · you are here";font-size:11px;letter-spacing:.04em;opacity:.85}
-@media(max-width:600px){.dock{left:8px;right:8px;bottom:8px;background:rgb(255 255 255/.16);border:2px solid #fff;padding:6px 4px;backdrop-filter:blur(6px)}
- .dock .hd,.dock small,.dock button[aria-current=true] b::after{display:none}
- .dock ul{flex-direction:row;justify-content:space-around;gap:2px}.dock ul::before{display:none}
- .dock button{flex-direction:column;gap:4px;min-height:0;width:76px}.dock .ic{width:42px;height:42px}.dock .ic svg{width:22px;height:22px}.dock b{font-size:10px;text-align:center;letter-spacing:.03em}}
+.dock{position:fixed;left:50%;transform:translateX(-50%);bottom:18px;z-index:6;display:flex;align-items:center;gap:6px;background:var(--card);color:var(--ink);padding:8px 8px 8px 20px;box-shadow:0 18px 50px rgb(20 50 60/.28);max-width:calc(100vw - 24px)}
+.dock .hd{font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:.14em;color:var(--sub);white-space:nowrap;padding-right:10px;margin-right:4px;border-right:1px solid var(--line);align-self:stretch;display:flex;align-items:center;gap:8px}
+.dock .hd::before{content:"";width:13px;height:8px;background:var(--red);clip-path:polygon(28% 0,100% 0,72% 100%,0 100%)}
+.dock ul{list-style:none;margin:0;padding:0;display:flex;flex-direction:row;gap:4px}
+.dock button{display:flex;align-items:center;gap:10px;border:0;background:none;padding:8px 16px 8px 8px;color:var(--ink);text-align:left;min-height:56px;position:relative;transition:background .2s;white-space:nowrap}
+.dock button:hover,.dock button.hov{background:var(--soft)}
+.dock button[aria-current=true]{background:var(--ink);color:var(--card)}
+.dock .ic{width:40px;height:40px;border-radius:50%;border:1.5px solid currentColor;display:grid;place-items:center;transition:background .2s,border-color .2s;flex:none}
+.dock .ic svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.dock button:hover .ic,.dock button.hov .ic{border-color:var(--red)}.dock button:hover .ic svg,.dock button.hov .ic svg{stroke:var(--red)}
+.dock button[aria-current=true] .ic{background:var(--red);border-color:var(--red)}.dock button[aria-current=true] .ic svg{stroke:#fff}
+.dock b{font-weight:700;font-size:13px;letter-spacing:.08em;text-transform:uppercase;display:block;line-height:1.2}
+.dock small{display:block;font-size:12px;opacity:.7;letter-spacing:.01em}
+@media(max-width:1100px){.dock small{display:none}}
+@media(max-width:820px){.dock{padding:6px}.dock .hd{display:none}.dock button{flex-direction:column;gap:4px;padding:6px 8px;min-height:0}.dock b{font-size:10.5px;letter-spacing:.04em;text-align:center}.dock .ic{width:36px;height:36px}.dock .ic svg{width:20px;height:20px}}
+@media(max-width:420px){.dock{left:8px;right:8px;transform:none;bottom:8px}.dock ul{width:100%;justify-content:space-between}.dock button{padding:6px 2px;flex:1}.dock b{font-size:9.5px}}
 .key{position:fixed;right:max(2.4vw,16px);bottom:20px;z-index:4;display:flex;border:2px solid #fff;background:rgb(255 255 255/.12);color:#fff;max-width:440px}
 .key div{padding:12px 16px;text-transform:uppercase;letter-spacing:.05em;font-size:15px;line-height:1.25}
 .key div b{font-weight:700}
 .key div b{display:block}
 .key button{border:0;border-left:2px solid #fff;background:#fff;color:#0a0a0a;padding:0 16px;font-weight:700;font-size:13px;text-transform:uppercase;letter-spacing:.05em;min-width:96px}
-@media(max-width:900px),(max-height:760px){.key{display:none}}
+@media(max-width:1600px),(max-height:760px){.key{display:none}}
 </style>
 <nav class="dock" aria-label="Areas"><div class="hd">Where to?</div><ul id="labs"></ul></nav>
 <div class="key"><div>Research, create, report.<b>One brain behind it all.</b></div><button id="readBtn2">Read the site</button></div>
@@ -105,7 +105,7 @@ button,a{font:inherit;color:inherit}button{cursor:pointer}
 </style>
 <div class="say" id="say" aria-live="polite">
   <button class="x" id="sayX" aria-label="Close">×</button>
-  <div class="who" id="who">Dee · your guide</div>
+  <div class="who" id="who">Kaitlin · your guide</div>
   <p id="dlgT"></p>
   <div class="row"><span id="dots">1 of 3</span><span style="display:flex;gap:6px"><button class="go alt" id="more" hidden>Details</button><button class="go" id="next">Next</button></span></div>
 </div>
@@ -379,7 +379,7 @@ document.addEventListener('visibilitychange',()=>{if(!A.c)return;if(document.hid
 /* Dee's speech bubble */
 let cur='reception',li=0,typer;
 function say(){const f=FL[idx(cur)],[who,t]=f.lines[li];let i=0;clearInterval(typer);const el=$('dlgT');el.textContent='';
-  $('who').textContent=who==='Dee'?'Dee · your guide':'Reception desk';
+  $('who').textContent=who==='Dee'?'Kaitlin · your guide':'Reception desk';
   typer=setInterval(()=>{el.textContent=t.slice(0,++i);if(i%3===0&&t[i-1]!==' ')A.blip();if(i>=t.length)clearInterval(typer)},matchMedia('(prefers-reduced-motion:reduce)').matches?0:16);
   $('dots').textContent=(li+1)+' of '+f.lines.length;
   const last=li===f.lines.length-1,wt=WATCH[cur];$('more').hidden=!(last&&cur!=='reception');$('next').classList.toggle('red',!!(last&&wt));
@@ -393,7 +393,7 @@ $('more').onclick=()=>{A.pop();hideDlg();openPanel(cur)};
 $('sayX').onclick=()=>{hideDlg();zoomWide()};
 /* called by the scene with Dee's head position on screen */
 window.placeSay=(x,y)=>{if(innerWidth<600)return;const el=$('say'),w=el.offsetWidth,h=el.offsetHeight;
-  el.style.left=Math.max(w/2+12,Math.min(innerWidth-w/2-12,x))+'px';el.style.top=Math.max(h+90,Math.min(innerHeight-20,y))+'px'};
+  el.style.left=Math.max(w/2+12,Math.min(innerWidth-w/2-12,x))+'px';el.style.top=Math.max(h+90,Math.min(innerHeight-((document.querySelector('.dock')||{}).offsetHeight||0)-40,y))+'px'};
 
 /* routing */
 let stampT,entered=false;
@@ -501,7 +501,7 @@ const sun=new T.DirectionalLight(0xffffff,.62);sun.position.set(-30,70,40);sun.c
 Object.assign(sun.shadow.camera,{left:-60,right:60,top:60,bottom:-60,near:1,far:220});sun.shadow.camera.updateProjectionMatrix();sun.shadow.bias=-.0005;sun.shadow.radius=4;S.add(sun);
 const M=(c,o={})=>new T.MeshLambertMaterial(Object.assign({color:c},o));
 const glass=(c,op=.3)=>new T.MeshStandardMaterial({color:c,transparent:true,opacity:op,roughness:.15,metalness:.1,depthWrite:false});
-const mat={white:M(0xf4f1ea),plate:M(0xf2efe8),grey:M(0xc9ced3),dgrey:M(0x5b6168),black:M(0x23272d),navy:M(0x1f3a68),red:M(0xcc0000),wood:M(0xd9b38a),leaf:M(0x4f9a63),disc:M(0xcfe6f1),steel:M(0xa9b0b7),skin:[M(0xf1d3b8),M(0xd9a77f),M(0x9c6a45),M(0x6b4430)]};
+const mat={white:M(0xefe9dc),plate:M(0xede6d8),grey:M(0xc9ced3),dgrey:M(0x5b6168),black:M(0x23272d),navy:M(0x1f3a68),red:M(0xcc0000),wood:M(0xd9b38a),leaf:M(0x4f9a63),disc:M(0xcfe6f1),steel:M(0xa9b0b7),skin:[M(0xf1d3b8),M(0xd9a77f),M(0x9c6a45),M(0x6b4430)]};
 const add=(g,m,x=0,y=0,z=0,par=S,cast=true)=>{const o=new T.Mesh(g,m);o.position.set(x,y,z);o.castShadow=cast;o.receiveShadow=true;par.add(o);return o};
 const box=(w,h,d,m,x,y,z,par)=>add(new T.BoxGeometry(w,h,d),m,x,y,z,par);
 const v=(x,y,z)=>new T.Vector3(x,y,z);
@@ -621,7 +621,7 @@ function desk(x,y,z,ry){const g=new T.Group();g.position.set(x,y,z);g.rotation.y
    c.fillStyle='#0a0a0a';c.font=`600 ${h*.2}px ${DM}`;c.textAlign='center';c.fillText('Where would you like to go today?',w/2,h*.46)});
  // welcome totem
  const tot=new T.Group();tot.position.set(.8,y,12.6);tot.rotation.y=.45;S.add(tot);box(2.2,4.6,.35,mat.navy,0,2.3,0,tot);
- sign(1.9,4.2,0,2.35,.19,tot,(c,w,h)=>{c.fillStyle='#f6f3ec';c.fillRect(0,0,w,h);if(logoReady)c.drawImage(logoImg,w*.1,h*.06,w*.8,w*.8*442/1024);c.fillStyle='#cc0000';c.fillRect(w*.1,h*.3,w*.8,h*.012);
+ sign(1.9,4.2,0,2.35,.19,tot,(c,w,h)=>{c.fillStyle='#f2ede2';c.fillRect(0,0,w,h);if(logoReady)c.drawImage(logoImg,w*.1,h*.06,w*.8,w*.8*442/1024);c.fillStyle='#cc0000';c.fillRect(w*.1,h*.3,w*.8,h*.012);
    c.fillStyle='#0a0a0a';c.font=`800 ${w*.12}px ${PF}`;['Welcome to','Defy Group.'].forEach((l,i)=>c.fillText(l,w*.1,h*(.42+i*.08)));c.fillStyle='#555';c.font=`500 ${w*.075}px ${DM}`;['Where would you','like to go today?'].forEach((l,i)=>c.fillText(l,w*.1,h*(.65+i*.06)));
    c.fillStyle='#1f3a68';c.font=`700 ${w*.07}px ${DM}`;['↑ Defy Monitor','← Growth Agent','→ Growth Studio'].forEach((l,i)=>c.fillText(l,w*.1,h*(.82+i*.055)))});
  // waiting benches
@@ -678,7 +678,7 @@ HOP.forEach(([hx,hz,px,pz],i)=>{const y=MT;
 const postPool=[];
 function launchPost(i){let m=postPool.pop();if(!m){m=add(cardGeo,postMats[0],0,0,0,S,false);m.scale.setScalar(.7)}m.material=postMats[Math.floor(Math.random()*8)];m.visible=true;pipes[i].items.push({m,u:0,sp:.22+Math.random()*.08})}
 // categorising board with an audience, like a little conference corner
-board(4.4,2.5,-7.8,MT,5.3,.75,(c,w,h)=>{c.fillStyle='#f6f3ec';c.fillRect(0,0,w,h);c.fillStyle='#cc0000';c.font=`700 ${h*.09}px ${DM}`;c.fillText('DEFY MONITOR · CATEGORISING',w*.05,h*.14);
+board(4.4,2.5,-7.8,MT,5.3,.75,(c,w,h)=>{c.fillStyle='#f2ede2';c.fillRect(0,0,w,h);c.fillStyle='#cc0000';c.font=`700 ${h*.09}px ${DM}`;c.fillText('DEFY MONITOR · CATEGORISING',w*.05,h*.14);
   [['Post type',.8],['Engagement',.62],['Audience',.9],['Narrative',.45]].forEach(([l,p],i)=>{const yy=h*(.27+i*.18);c.fillStyle='#333';c.font=`500 ${h*.08}px ${DM}`;c.fillText(l,w*.05,yy+h*.07);c.fillStyle='#eef1f3';c.fillRect(w*.4,yy,w*.54,h*.09);c.fillStyle=['#cc0000','#f2b134','#39a0c9','#1f3a68'][i];c.fillRect(w*.4,yy,w*.54*p,h*.09)})});
 [[-5.2,6.4],[-4,6]].forEach(([x,z],i)=>{chair(x,MT,z,-1.9,0x1f3a68);seat(person({shirt:[0xf2b134,0xcc0000][i],disc:false}),MT+.25,x,z,-1.9)});
 const presenter=walker(person({shirt:0x1f3a68,tie:true}),MT,[[-9,3.6],[-7.2,3.2]],{speed:.8,work:true});
@@ -701,7 +701,7 @@ const ST=[{x:-26.2,z:-9.6,ry:.25,draw:(c,w,h)=>{c.fillStyle='#0a0a0a';c.font=`80
  {x:-15.8,z:-9.6,ry:-.25,draw:(c,w,h)=>{c.fillStyle='#0a0a0a';c.font=`800 ${h*.14}px ${PF}`;c.fillText('Whitespace',w*.06,h*.2);
    [['Price',.9],['Speed',.75],['Trust',.6],['Expertise',.06]].forEach(([l,p],i)=>{const yy=h*(.32+i*.15);c.fillStyle='#444';c.font=`500 ${h*.07}px ${DM}`;c.fillText(l,w*.06,yy+h*.07);c.fillStyle='#eee';c.fillRect(w*.38,yy,w*.54,h*.08);c.fillStyle=p<.2?'#cc0000':'#9aa0a6';c.fillRect(w*.38,yy,w*.54*Math.max(p,.03),h*.08)});
    c.fillStyle='#cc0000';c.font=`700 ${h*.07}px ${DM}`;c.fillText('Nobody owns expertise',w*.38,h*.97)}}];
-const screens=ST.map(s=>board(4,2.5,s.x,GT,s.z,s.ry,(c,w,h)=>{c.fillStyle='#f6f3ec';c.fillRect(0,0,w,h);s.draw(c,w,h)}));
+const screens=ST.map(s=>board(4,2.5,s.x,GT,s.z,s.ry,(c,w,h)=>{c.fillStyle='#f2ede2';c.fillRect(0,0,w,h);s.draw(c,w,h)}));
 ST.forEach(s=>{s.curve=new T.CatmullRomCurve3([v(GAC.x,GT+2.9,GAC.z),v((GAC.x+s.x)/2,GT+4.6,(GAC.z+s.z)/2),v(s.x,GT+4.6,s.z+.3)]);add(new T.TubeGeometry(s.curve,30,.13,8,false),glass(0xffd0da,.5),0,0,0,S,false);s.orbs=[0,.5].map(u=>({m:add(orbGeo,orbMat,0,0,0,S,false),u}))});
 const agentSpots=[[-26,-7.6],[-21,-8.6],[-16,-7.6],[-24,-3],[-18.5,-3.4],[-27,-5]];
 for(let i=0;i<5;i++)walker(robot(.95),GT,agentSpots,{speed:2.6});
@@ -716,7 +716,7 @@ const belt=[],flying=[];let beltT=0,beltN=0;
 /* ---------- Growth Studio ---------- */
 {const y=4.8;
  board(4.4,2.6,15.8,y,-13.2,.35,(c,w,h)=>{c.fillStyle='#c9a27a';c.fillRect(0,0,w,h);for(let i=0;i<20;i++){c.fillStyle=['#ffd84d','#ff9fb2','#9fe0ff','#b8f2a1','#fff'][i%5];c.save();c.translate(w*(.08+(i%5)*.18),h*(.12+Math.floor(i/5)*.22));c.rotate((i%3-1)*.08);c.fillRect(0,0,w*.14,h*.18);c.restore()}});
- board(4.4,2.6,20.6,y,-13.6,0,(c,w,h)=>{c.fillStyle='#f6f3ec';c.fillRect(0,0,w,h);c.strokeStyle='#3b5bdb';c.lineWidth=5;c.beginPath();c.arc(w*.25,h*.45,h*.22,0,7);c.stroke();c.strokeStyle='#cc0000';c.beginPath();c.moveTo(w*.5,h*.3);c.bezierCurveTo(w*.6,h*.1,w*.75,h*.6,w*.9,h*.25);c.stroke();
+ board(4.4,2.6,20.6,y,-13.6,0,(c,w,h)=>{c.fillStyle='#f2ede2';c.fillRect(0,0,w,h);c.strokeStyle='#3b5bdb';c.lineWidth=5;c.beginPath();c.arc(w*.25,h*.45,h*.22,0,7);c.stroke();c.strokeStyle='#cc0000';c.beginPath();c.moveTo(w*.5,h*.3);c.bezierCurveTo(w*.6,h*.1,w*.75,h*.6,w*.9,h*.25);c.stroke();
    c.fillStyle='#0a0a0a';c.font=`700 ${h*.14}px ${DM}`;c.fillText('Big idea?',w*.08,h*.9);c.font=`700 ${h*.11}px ${DM}`;c.fillText('Hook → proof → offer',w*.46,h*.66);c.fillStyle='#cc0000';c.fillText('Come on your own',w*.46,h*.86)});
  board(3.6,2.2,INS.x,y,INS.z,.45,(c,w,h)=>{c.fillStyle='#1f3a68';c.fillRect(0,0,w,h);c.fillStyle='#ff8a80';c.font=`700 ${h*.09}px ${DM}`;c.fillText('INSIGHT FROM DEFY MONITOR',w*.06,h*.17);
    c.fillStyle='#fff';c.font=`600 ${h*.105}px ${DM}`;['Rivals all say "cheap"','Buyers ask for proof','Short video up 38%'].forEach((t,i)=>c.fillText(t,w*.06,h*(.4+i*.19)));c.fillStyle='#9fb3d1';c.font=`500 ${h*.065}px ${DM}`;c.fillText('Illustrative',w*.06,h*.95)},true);
@@ -821,7 +821,7 @@ R.setAnimationLoop(()=>{const dt=Math.min(clk.getDelta(),.05),t=clk.elapsedTime;
   let moving=false;if(deePath.length){tmp.copy(deePath[0]).sub(dee.g.position);const L=tmp.length();
     if(L<.06){deePath.shift();if(!deePath.length&&deeRes){const r=deeRes;deeRes=null;r()}}
     else{tmp.normalize();let bl=false;const dk=deeAgent.k;for(const o of walkers){if(o.k!==dk)continue;const ox=o.g.position.x-dee.g.position.x,oz=o.g.position.z-dee.g.position.z;if(ox*ox+oz*oz<1&&ox*tmp.x+oz*tmp.z>.3){bl=true;break}}
-    if(bl&&deeBlock<.7){deeBlock+=dt}else{if(!bl)deeBlock=0;const st=Math.min(L,3.6*dt);dee.g.position.addScaledVector(tmp,st);deeYaw=lerpAng(deeYaw,Math.atan2(tmp.x,tmp.z),dt*10);moving=true;stepT-=dt;if(stepT<=0){stepT=.28;A.foot()}}}}
+    if(bl&&deeBlock<.7){deeBlock+=dt}else{if(!bl)deeBlock=0;let rem=L;for(let i=1;i<deePath.length;i++)rem+=deePath[i].distanceTo(deePath[i-1]);const off=ap.z>1||Math.abs(ap.x)>1.05||Math.abs(ap.y)>1.1;const sp=off?Math.max(14,rem*1.2):3.6+Math.min(5.5,rem*.16);const st=Math.min(L,sp*dt);dee.g.position.addScaledVector(tmp,st);deeYaw=lerpAng(deeYaw,Math.atan2(tmp.x,tmp.z),dt*10);moving=true;stepT-=dt;if(stepT<=0){stepT=.28*3.6/Math.min(sp,9);if(!off)A.foot()}}}}
   if(!moving){const dc=cam.position.clone().sub(dee.g.position);deeYaw=lerpAng(deeYaw,Math.atan2(dc.x,dc.z),dt*4)}
   dee.g.rotation.y=deeYaw;const s=moving?Math.sin(t*10):0;dee.legs[0].rotation.x=s*.6;dee.legs[1].rotation.x=-s*.6;dee.arms[0].rotation.x=-s*.5;dee.arms[1].rotation.x=moving?s*.5:-.2+Math.sin(t*2)*.1;
   stepWalkers(dt,t);
