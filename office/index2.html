@@ -593,10 +593,10 @@ var W={ok:false,walkTo(){},view(){},dive(){},hot:null};window.W=W;
 try{if(!window.THREE)throw 0;build()}catch(e){console.error(e);$('scene').style.display='none'}
 function build(){
 const T=THREE,cv=$('scene');
-const R=new T.WebGLRenderer({canvas:cv,antialias:true,alpha:true});R.setClearColor(0,0);R.setPixelRatio(Math.min(devicePixelRatio,2));R.shadowMap.enabled=true;R.shadowMap.type=T.PCFSoftShadowMap;
+const LOW=matchMedia('(pointer:coarse)').matches||Math.min(innerWidth,innerHeight)<700;let DPR=Math.min(devicePixelRatio,LOW?1.5:2);const R=new T.WebGLRenderer({canvas:cv,antialias:!LOW,alpha:true,powerPreference:'high-performance'});R.setClearColor(0,0);R.setPixelRatio(DPR);R.shadowMap.enabled=true;R.shadowMap.type=LOW?T.PCFShadowMap:T.PCFSoftShadowMap;R.shadowMap.autoUpdate=false;R.shadowMap.needsUpdate=true;
 const S=new T.Scene(),cam=new T.PerspectiveCamera(30,1,1,900);
 const hemi=new T.HemisphereLight(0xfffaf0,0x8fb8c6,.7);S.add(hemi);
-const sun=new T.DirectionalLight(0xffffff,.62);sun.position.set(-30,70,40);sun.castShadow=true;sun.shadow.mapSize.set(2048,2048);
+const sun=new T.DirectionalLight(0xffffff,.62);sun.position.set(-30,70,40);sun.castShadow=true;sun.shadow.mapSize.set(LOW?1024:2048,LOW?1024:2048);
 Object.assign(sun.shadow.camera,{left:-60,right:60,top:60,bottom:-60,near:1,far:220});sun.shadow.camera.updateProjectionMatrix();sun.shadow.bias=-.0005;sun.shadow.radius=4;S.add(sun);
 const M=(c,o={})=>new T.MeshLambertMaterial(Object.assign({color:c},o));
 const glass=(c,op=.3)=>new T.MeshStandardMaterial({color:c,transparent:true,opacity:op,roughness:.15,metalness:.1,depthWrite:false});
@@ -896,6 +896,10 @@ function size(){R.setSize(innerWidth,innerHeight,false);cam.aspect=innerWidth/in
 function theme(){const r=document.documentElement.dataset.theme;const dark=r?r==='dark':matchMedia('(prefers-color-scheme: dark)').matches;hemi.intensity=dark?.5:.72;sun.intensity=dark?.42:.62;shadowGround.material.opacity=dark?.3:.16}
 theme();new MutationObserver(theme).observe(document.documentElement,{attributes:true,attributeFilter:['data-theme']});matchMedia('(prefers-color-scheme: dark)').addEventListener('change',theme);
 buildNav();agents=walkers.concat([deeAgent]);
+/* performance: small props don't cast shadows, the shadow map refreshes a few times a second, and the resolution drops if the phone struggles */
+{const sp=new T.Sphere(),sc=new T.Vector3();S.updateMatrixWorld(true);S.traverse(o=>{if(!o.isMesh||!o.castShadow||!o.geometry)return;if(!o.geometry.boundingSphere)o.geometry.computeBoundingSphere();o.getWorldScale(sc);const r=o.geometry.boundingSphere.radius*Math.max(sc.x,sc.y,sc.z);if(r<(LOW?.45:.25))o.castShadow=false})}
+let shF=0,perfT=0,perfN=0,perfS=0;W.perf=dt=>{shF++;if(shF>=(LOW?4:2)){shF=0;R.shadowMap.needsUpdate=true}
+  perfS+=dt;perfN++;perfT+=dt;if(perfT>2){const avg=perfS/perfN;perfT=perfS=perfN=0;if(avg>1/40&&DPR>1){DPR=Math.max(1,DPR-.25);R.setPixelRatio(DPR);size()}}};
 W.ok=true;
 
 /* ---------- frame loop ---------- */
@@ -923,14 +927,14 @@ R.setAnimationLoop(()=>{const dt=Math.min(clk.getDelta(),.05),t=clk.elapsedTime;
   if(!moving){const dc=cam.position.clone().sub(dee.g.position);deeYaw=lerpAng(deeYaw,Math.atan2(dc.x,dc.z),dt*4)}
   dee.g.rotation.y=deeYaw;const s=moving?Math.sin(t*10):0;dee.legs[0].rotation.x=s*.6;dee.legs[1].rotation.x=-s*.6;dee.arms[0].rotation.x=-s*.5;dee.arms[1].rotation.x=moving?s*.5:-.2+Math.sin(t*2)*.1;
   stepWalkers(dt,t);
-  if(calm){R.render(S,cam);return}
+  if(calm){R.shadowMap.needsUpdate=true;R.render(S,cam);return}
   const quiet=busy;
   // reception
   const rc=W.rec;rc.arms[1].rotation.z=-2.4+Math.sin(t*5)*.35;W.bub.position.y=3.3+Math.sin(t*2)*.08;W.bub.lookAt(cam.position.x,W.bub.position.y,cam.position.z);
   // the brain
   openT+=((tvMode==='monitor'?1:0)-openT)*(1-Math.exp(-dt*2.4));const oe=openT*openT*(3-2*openT);
   halves[0].position.x=oe*2.4;halves[1].position.x=-oe*2.4;halves[0].rotation.z=-oe*.35;halves[1].rotation.z=oe*.35;tvG.visible=openT>.02;tvG.scale.setScalar(.2+.8*oe);tvG.position.y=Math.sin(t*1.6)*.06*oe;dome.material.opacity=.1*(1-oe);
-  if(tvG.visible){tvDraw-=dt;if(tvDraw<=0){tvDraw=.08;drawTV(t)}}
+  if(tvG.visible){tvDraw-=dt;if(tvDraw<=0){tvDraw=LOW?.16:.08;drawTV(t)}}
   const pulse=1+(Math.sin(t*2.4)*.035+brainKick*.06)*(1-oe);brain.scale.setScalar(pulse);brain.rotation.y=.78+Math.sin(t*.3)*.25*(1-oe);brainMat.emissiveIntensity=.1+(Math.sin(t*2.4)+1)*.07+brainKick*.45;brainLight.intensity=1+brainKick*2+Math.sin(t*2.4)*.25;brainKick*=Math.exp(-dt*3);
   pipes.forEach(p=>{for(let i=p.items.length-1;i>=0;i--){const it=p.items[i];it.u+=dt*it.sp;if(it.u>=1){it.m.visible=false;postPool.push(it.m);p.items.splice(i,1);brainKick=Math.min(1.5,brainKick+.5);if(deeAt==='defy-monitor'&&!quiet&&Math.random()<.5)A.slurp();continue}
     it.m.position.copy(p.curve.getPointAt(it.u));it.m.lookAt(cam.position);it.m.rotation.z+=it.u*6}});
@@ -947,7 +951,7 @@ R.setAnimationLoop(()=>{const dt=Math.min(clk.getDelta(),.05),t=clk.elapsedTime;
   // studio idea bubbles
   ideaT-=dt;if(ideaT<=0){ideaT=.6+Math.random()*.5;const p=studio[Math.floor(Math.random()*studio.length)];const s=new T.Sprite(ideaMats[Math.floor(Math.random()*4)]);s.scale.setScalar(.01);s.position.copy(p.g.position).add(v(0,2.9,0));S.add(s);ideas.push({s,t:0});if(deeAt==='growth-studio'&&!quiet&&Math.random()<.6)A.bubble()}
   for(let i=ideas.length-1;i>=0;i--){const d=ideas[i];d.t+=dt;d.s.scale.setScalar(Math.min(1,d.t*4)*.95);d.s.position.y+=dt*.6;if(d.t>2.6){S.remove(d.s);ideas.splice(i,1)}}
-  R.render(S,cam)});
+  W.perf(dt);R.render(S,cam)});
 }
 
 }
