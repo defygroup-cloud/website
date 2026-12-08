@@ -4,8 +4,18 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Defy Group: The Office</title>
-<link rel="artifact-thumbnail" href="thumb.jpg">
-<meta property="og:image" content="thumb.jpg">
+<link rel="canonical" href="https://defygroup.ai/office">
+<meta name="description" content="We help brands automate their marketing with AI, helping you understand your audience to cut through the noise.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Defy Group">
+<meta property="og:url" content="https://defygroup.ai/office">
+<meta property="og:title" content="Defy Group: The Office">
+<meta property="og:description" content="We help brands automate their marketing with AI, helping you understand your audience to cut through the noise.">
+<meta property="og:image" content="https://defygroup.ai/office/thumb.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://defygroup.ai/office/thumb.jpg">
 <meta name="claude:search" content="An explorable isometric office infographic website for Defy Group. White floor plates float on a teal-blue background, linked by stairs: a reception, a central plate where workers feed social posts through candy-striped pipes into a giant brain, an agent plate that turns insight into strategy and publishes posts, and a busy creative studio. Circle icon labels with leader lines navigate, the camera spins to each area and a guide walks you there.">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700;800&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
@@ -46,7 +56,7 @@ button,a{font:inherit;color:inherit}button{cursor:pointer}
 .mute-wait .eq i{animation:none;height:3px}
 
 .eq{position:relative}
-@media(max-width:600px){.mast .hide-s{display:none}.mast .logo{width:78px}}
+@media(max-width:600px){.mast{padding:10px 12px;padding-top:max(10px,env(safe-area-inset-top))}.mast nav{gap:14px;font-size:12px;letter-spacing:.04em}.mast nav a,.mast nav button{padding:8px 0}.mast .eq{width:44px;height:44px}}
 </style>
 <canvas id="scene" aria-label="3D office plan of Defy Group. Use the area labels to move between reception, Defy Monitor, the Growth Agent and the Growth Studio."></canvas>
 <svg class="logo" viewBox="0 0 1024 442" aria-hidden="true" style="display:none"><path fill="currentColor" d="M136.82,32.8c104.88,0,192.93,40.57,192.93,155.38s-85.03,157.54-193.37,157.54H0v-6.91c37.55-5.18,42.73-11.65,42.73-56.11V95.81c0-44.46-5.18-50.93-42.73-56.11v-6.91h136.82ZM135.53,330.19c79.42,0,110.06-45.75,110.06-142S213.22,48.34,134.67,48.34h-15.97v281.85h16.83Z"/><path fill="currentColor" d="M342.21,238.25c0-72.94,52.23-128.62,114.38-128.62,56.97,0,95.82,34.1,97.98,92.37h-151.5c0,3.45-.43,6.91-.43,10.36,0,56.97,35.82,88.91,82.87,88.91,22.01,0,47.48-8.2,61.29-22.44l5.18,4.32c-16.83,29.78-51.36,68.2-102.73,68.2-67.76,0-107.04-49.2-107.04-113.08ZM403.93,184.73h85.89c-.86-33.67-14.67-56.97-40.14-56.97-26.76,0-42.73,22.01-45.75,56.97Z"/><path fill="currentColor" d="M980.82,113.52v6.46c-24.16,6.05-29.34,9.07-41,40.15l-81.14,213.22c-15.54,40.57-28.49,68.19-63.01,68.19-19.43,0-40.15-10.36-40.15-30.64,0-13.38,9.49-28.06,25.03-28.06,6.05,0,9.49,1.3,15.97,7.77l22.02,22.02c6.48-11.21,15.54-29.79,21.57-45.31l6.05-15.98-93.23-202.42c-.03-.05-.05-.11-.08-.16-3.97-8.35-12.4-13.66-21.65-13.66h-73.32v151.93c0,43.16,5.18,47.92,43.59,51.8v6.9h-142.86v-6.9c28.92-3.88,29.36-8.64,29.36-51.8v-151.93h-33.41v-21.57h33.41v-1.74c0-66.9,57.39-111.78,107.9-111.78,34.52,0,54.82,20.28,54.82,40.13,0,18.13-12.52,28.49-27.62,28.49-9.93,0-17.26-2.15-23.31-11.21l-17.26-25.05c-6.05-8.62-8.2-11.64-13.82-11.64-14.25,0-49.64,24.16-12.08,92.8h199.5v6.46c-29.79,5.18-30.65,13.39-22.44,34.1l46.18,114.81,34.52-94.09c14.25-38.41,17.7-47.47-13.8-54.82v-6.46h80.28Z"/><polygon fill="#cc0000" points="947.59 269.76 918.65 345.72 994.61 345.72 1023.55 269.76 947.59 269.76"/></svg>
@@ -593,7 +603,7 @@ var W={ok:false,walkTo(){},view(){},dive(){},hot:null};window.W=W;
 try{if(!window.THREE)throw 0;build()}catch(e){console.error(e);$('scene').style.display='none'}
 function build(){
 const T=THREE,cv=$('scene');
-const LOW=matchMedia('(pointer:coarse)').matches||Math.min(innerWidth,innerHeight)<700;let DPR=Math.min(devicePixelRatio,LOW?1.5:2);const R=new T.WebGLRenderer({canvas:cv,antialias:!LOW,alpha:true,powerPreference:'high-performance'});R.setClearColor(0,0);R.setPixelRatio(DPR);R.shadowMap.enabled=true;R.shadowMap.type=LOW?T.PCFShadowMap:T.PCFSoftShadowMap;R.shadowMap.autoUpdate=false;R.shadowMap.needsUpdate=true;
+const LOW=matchMedia('(pointer:coarse)').matches||Math.min(innerWidth,innerHeight)<700;const DPRMAX=Math.min(devicePixelRatio,2);let DPR=DPRMAX;const R=new T.WebGLRenderer({canvas:cv,antialias:true,alpha:true,powerPreference:'high-performance'});R.setClearColor(0,0);R.setPixelRatio(DPR);R.shadowMap.enabled=true;R.shadowMap.type=LOW?T.PCFShadowMap:T.PCFSoftShadowMap;R.shadowMap.autoUpdate=false;R.shadowMap.needsUpdate=true;
 const S=new T.Scene(),cam=new T.PerspectiveCamera(30,1,1,900);
 const hemi=new T.HemisphereLight(0xfffaf0,0x8fb8c6,.7);S.add(hemi);
 const sun=new T.DirectionalLight(0xffffff,.62);sun.position.set(-30,70,40);sun.castShadow=true;sun.shadow.mapSize.set(LOW?1024:2048,LOW?1024:2048);
@@ -898,8 +908,12 @@ theme();new MutationObserver(theme).observe(document.documentElement,{attributes
 buildNav();agents=walkers.concat([deeAgent]);
 /* performance: small props don't cast shadows, the shadow map refreshes a few times a second, and the resolution drops if the phone struggles */
 {const sp=new T.Sphere(),sc=new T.Vector3();S.updateMatrixWorld(true);S.traverse(o=>{if(!o.isMesh||!o.castShadow||!o.geometry)return;if(!o.geometry.boundingSphere)o.geometry.computeBoundingSphere();o.getWorldScale(sc);const r=o.geometry.boundingSphere.radius*Math.max(sc.x,sc.y,sc.z);if(r<(LOW?.45:.25))o.castShadow=false})}
-let shF=0,perfT=0,perfN=0,perfS=0;W.perf=dt=>{shF++;if(shF>=(LOW?4:2)){shF=0;R.shadowMap.needsUpdate=true}
-  perfS+=dt;perfN++;perfT+=dt;if(perfT>2){const avg=perfS/perfN;perfT=perfS=perfN=0;if(avg>1/40&&DPR>1){DPR=Math.max(1,DPR-.25);R.setPixelRatio(DPR);size()}}};
+let shF=0,perfT=0,perfN=0,perfS=0,perfW=4,slow=0,fast=0;W.perf=dt=>{shF++;if(shF>=(LOW?3:2)){shF=0;R.shadowMap.needsUpdate=true}
+  if(perfW>0){perfW-=dt;return}if(document.hidden||dt>.5)return;perfS+=dt;perfN++;perfT+=dt;
+  if(perfT>=1.5){const avg=perfS/perfN;perfT=perfS=perfN=0;
+    if(avg>1/38){slow++;fast=0}else if(avg<1/55){fast++;slow=0}else{slow=fast=0}
+    if(slow>=2&&DPR>1){slow=0;DPR=Math.max(1,DPR-.25);R.setPixelRatio(DPR);size()}
+    else if(fast>=3&&DPR<DPRMAX){fast=0;DPR=Math.min(DPRMAX,DPR+.25);R.setPixelRatio(DPR);size()}}};
 W.ok=true;
 
 /* ---------- frame loop ---------- */
