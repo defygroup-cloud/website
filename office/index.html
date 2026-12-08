@@ -310,8 +310,7 @@ const SEC={
  <figure><img src="${IMG.alek}" alt="Alek Farseev" width="96" height="96"><figcaption><b>Alek Farseev</b><small>CTO and co-founder</small><span>AI professor based in Singapore. Leads all technical development at Defy.</span></figcaption></figure></div>
  </div>
  <div class="blk lock"><h3>Already trusted by global brands</h3>
- <div class="logos"><img src="${IMG.shark}" alt="SharkNinja" height="40"><img src="${IMG.samy}" alt="SAMY" height="28"><img src="${IMG.enchant}" alt="Enchant" height="44"></div></div>
- <div class="cta"><a class="pill dark" href="mailto:${MAIL}">Contact us</a><small>Email us today on ${MAIL}</small></div>`,
+ <div class="logos"><img src="${IMG.shark}" alt="SharkNinja" height="40"><img src="${IMG.samy}" alt="SAMY" height="28"><img src="${IMG.enchant}" alt="Enchant" height="44"></div></div>`,
  'defy-monitor':`<div class="eb"><span class="sq"></span>The brain · Our technology</div><h2>Defy Monitor, the brain</h2>
  <p class="lead">Live competitor, audience and conversation intelligence on your brand and your whole category. It’s the context engine underneath everything we do.</p>
  <div class="cta" style="margin:6px 0 20px"><button class="pill dark" data-watch="monitor">▶ View the monitor</button></div>
@@ -463,11 +462,11 @@ function say(){const f=FL[idx(cur)],[who,t]=f.lines[li];let i=0;clearInterval(ty
   typer=setInterval(()=>{el.textContent=t.slice(0,++i);if(i%3===0&&t[i-1]!==' ')A.blip();if(i>=t.length)clearInterval(typer)},matchMedia('(prefers-reduced-motion:reduce)').matches?0:16);
   $('dots').textContent=(li+1)+' of '+f.lines.length;
   const last=li===f.lines.length-1,wt=WATCH[cur];$('more').hidden=!(last&&cur!=='reception');$('next').classList.toggle('red',!!(last&&wt));
-  const cs=CASE[cur];$('next').classList.toggle('red',!!(last&&(wt||cs)));$('next').textContent=!last?'Next':wt?'▶ '+wt[1]:cs?cs.btn:'Got it';$('say').classList.add('on')}
+  const cs=CASE[cur],gt=cur==='reception';$('next').classList.toggle('red',!!(last&&(wt||cs||gt)));$('next').textContent=!last?'Next':wt?'▶ '+wt[1]:cs?cs.btn:gt?'Visit the brain':'Got it';$('say').classList.add('on')}
 function hideDlg(){$('say').classList.remove('on')}
 $('next').onclick=()=>{A.pop();const f=FL[idx(cur)],el=$('dlgT');
   if(el.textContent.length<f.lines[li][1].length){clearInterval(typer);el.textContent=f.lines[li][1];return}
-  if(li<f.lines.length-1){li++;say()}else{hideDlg();if(WATCH[cur])startWatch(WATCH[cur][0]);else if(CASE[cur])openCase(cur);else zoomWide()}};
+  if(li<f.lines.length-1){li++;say()}else{hideDlg();if(WATCH[cur])startWatch(WATCH[cur][0]);else if(CASE[cur])openCase(cur);else if(cur==='reception')location.hash='defy-monitor';else zoomWide()}};
 function openCase(k){const c=CASE[k];if(!c)return;$('caseBody').innerHTML=c.html;$('case').dataset.k=k;if(window.W&&W.ok)W.focus(k);if(A.dive)A.dive();setTimeout(()=>{if($('case').dataset.k!==k)return;$('case').classList.add('on');$('case').setAttribute('aria-hidden','false');$('caseBody').scrollTop=0;A.chime&&A.chime();$('caseX').focus({preventScroll:true})},1300)}
 function closeCase(quiet){const el=$('case');if(!el.dataset.k)return;el.dataset.k='';el.classList.remove('on');el.setAttribute('aria-hidden','true');if(window.W&&W.ok&&!quiet){W.focus(null);A.spin()}}
 $('caseX').onclick=()=>{A.pop();closeCase()};$('case').addEventListener('click',e=>{if(e.target.id==='case'){closeCase()}});
