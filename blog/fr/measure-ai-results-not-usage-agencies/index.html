@@ -106,7 +106,7 @@
 </nav>
 <div class="dh-r">
 <a class="btn btn-o" href="https://cloud.defygroup.ai" rel="noopener" onclick="try{gtag('event','login_click',{location:'blog_header'})}catch(e){}">Connexion</a>
-<a class="btn btn-r" href="mailto:talktous@defygroup.ai" onclick="try{gtag('event','contact_click',{location:'blog_header'})}catch(e){}">Parlons-en</a>
+<a data-defy-book data-loc="blog_header" class="btn btn-r" href="https://calendly.com/harry-defygroup/30min" target="_blank" rel="noopener" onclick="try{gtag('event','contact_click',{location:'blog_header'})}catch(e){}">Demander une démo</a>
 <button class="menu" aria-label="Menu" aria-expanded="false" onclick="var n=document.querySelector('.dh-nav');var o=n.classList.toggle('open');this.setAttribute('aria-expanded',o)">☰</button>
 </div>
 </div>
@@ -188,7 +188,7 @@
 <li><strong>Une livraison plus rapide, mesurable.</strong> Defy Agents prend en charge les tâches de livraison répétitives comme le reporting.</li>
 </ul>
 <p>Choisissez un workflow, fixez le point de départ et regardez quel chiffre bouge en premier.</p></div>
-<div class="pa"><a class="btn btn-r" href="mailto:talktous@defygroup.ai?subject=M%C3%A9triques%20IA%20pour%20agences%C2%A0%3A%20les%20clients%20paient%20des%20r%C3%A9sultats%2C%20pas%20un%20usage" onclick="try{gtag('event','contact_click',{location:'article_prop',article:'D56'})}catch(e){}">Engager la conversation</a><a class="btn btn-o" href="https://cloud.defygroup.ai" rel="noopener" onclick="try{gtag('event','login_click',{location:'article_prop',article:'D56'})}catch(e){}">Se connecter à Defy</a></div>
+<div class="pa"><a data-defy-lead data-loc="article_prop" class="btn btn-r" href="mailto:talktous@defygroup.ai?subject=M%C3%A9triques%20IA%20pour%20agences%C2%A0%3A%20les%20clients%20paient%20des%20r%C3%A9sultats%2C%20pas%20un%20usage" onclick="try{gtag('event','contact_click',{location:'article_prop',article:'D56'})}catch(e){}">Engager la conversation</a><a class="btn btn-o" href="https://cloud.defygroup.ai" rel="noopener" onclick="try{gtag('event','login_click',{location:'article_prop',article:'D56'})}catch(e){}">Se connecter à Defy</a></div>
 </section>
 <section class="faq" aria-label="Questions fréquentes"><h2>Questions fréquentes</h2><details open><summary>Quelle différence entre métriques d'usage et métriques de résultats pour l'IA ?</summary><p>Les métriques d'usage comptent l'activité au sein de l'agence : combien de personnes utilisent l'IA, combien de tâches sont automatisées, combien d'agents tournent et combien de contenus sont générés. Les métriques de résultats mesurent ce que reçoit le client : coût par livrable, délai de livraison, qualité ou taux d'erreur et impact sur le profit. L'usage vous dit si un outil est allumé. Les résultats vous disent s'il vaut la peine d'être payé, ce qui est la question que posent désormais les clients et les directions achats.</p></details><details><summary>Comment calculer le coût par livrable d'un workflow d'agence ?</summary><p>Additionnez le temps humain et le coût des outils nécessaires pour produire une unité finie, comme un rapport mensuel, un lot de formats redimensionnés ou un audit concurrentiel, puis divisez par le nombre d'unités. Incluez le temps passé à vérifier et corriger les résultats de l'IA, pas seulement le temps de production. Mesurez-le avant d'introduire l'IA pour fixer un point de départ, puis suivez-le chaque mois afin de montrer au client un vrai avant-après.</p></details><details><summary>Quel taux d'acceptation une agence doit-elle viser pour le travail généré par l'IA ?</summary><p>Il n'existe pas de référence universelle, et quiconque en cite une devine. Ce qui compte, c'est la tendance et le niveau d'exigence. Mesurez combien de résultats de l'IA sont acceptés sans retouche, consignez pourquoi les autres ont été modifiés, et réinjectez ces corrections dans les prompts, les modèles et les exemples. Si le taux grimpe, le système apprend. Quel que soit le taux, rien d'inachevé ne doit parvenir au client.</p></details><details><summary>Les métriques de résultats peuvent-elles étayer une rémunération des agences à la performance ?</summary><p>Oui, et elles en sont la condition préalable. L'étude de la WFA relayée par Campaign US montre que 58 % des marques s'attendent à davantage de rémunération à la performance, mais Adweek rapporte que le mouvement s'est enlisé. Les agences qui apportent quelques trimestres de données crédibles sur le coût, la rapidité et la qualité donnent aux directions achats une raison de dépasser la facturation au temps passé plutôt que d'attendre une force extérieure.</p></details></section>
 <section class="srcs"><h2>Sources</h2><ol><li><a href="https://www.campaignlive.com/article/brands-ditching-time-based-agency-remuneration-models-wfa-study-finds/1971099" rel="noopener" target="_blank">Brands are ditching time-based agency remuneration models, WFA study finds</a> — Campaign US, 2026-09-28</li><li><a href="https://www.adweek.com/agencies/adweek-agencies-advantage-brands-stall-the-shift-to-performance-pay/" rel="noopener" target="_blank">ADWEEK Agencies Advantage: Brands Stall the Shift to Performance Pay</a> — Adweek, 2026-10-09</li></ol></section>
@@ -196,7 +196,7 @@
 </div>
 <aside class="side"><div class="side-in">
 <nav class="toc" aria-label="Sur cette page"><h4>Sur cette page</h4><a href="#why-are-clients-asking-what-your-ai-actually-delivers">Pourquoi les clients demandent-ils ce que votre IA apporte réellement ?</a><a href="#what-counts-as-a-vanity-metric-in-agency-ai">Qu'est-ce qu'une métrique de vanité dans l'IA d'agence ?</a><a href="#why-is-good-enough-ai-output-so-expensive">Pourquoi un résultat d'IA « suffisamment bon » coûte-t-il si cher ?</a><a href="#why-do-agencies-keep-reporting-the-wrong-ai-numbers">Pourquoi les agences continuent-elles à rapporter les mauvais chiffres de l'IA ?</a><a href="#how-do-you-build-an-ai-scorecard-clients-will-pay-for">Comment construire un tableau de bord IA que les clients accepteront de payer ?</a><a href="#where-does-creative-fit-into-outcome-metrics">Quelle place pour la création dans les métriques de résultats ?</a></nav>
-<div class="side-cta"><h4>Defy</h4><p>Prêt à boxer au-dessus de votre catégorie ?</p><a class="btn btn-r" href="mailto:talktous@defygroup.ai">Engager la conversation</a><a class="btn btn-ow" href="https://cloud.defygroup.ai" rel="noopener">Se connecter à Defy</a></div>
+<div class="side-cta"><h4>Defy</h4><p>Prêt à boxer au-dessus de votre catégorie ?</p><a data-defy-lead data-loc="article_side" class="btn btn-r" href="mailto:talktous@defygroup.ai">Engager la conversation</a><a class="btn btn-ow" href="https://cloud.defygroup.ai" rel="noopener">Se connecter à Defy</a></div>
 </div></aside>
 </div>
 </article>
@@ -208,7 +208,7 @@
 <section class="cta" aria-label="Contact">
 <h2>Prêt à boxer au-dessus de votre catégorie ?</h2>
 <p>Découvrez la stack d'intelligence que les grands réseaux gardent jalousement. Pas de pitch, juste une conversation.</p>
-<div class="row"><a class="btn btn-w" href="mailto:talktous@defygroup.ai" onclick="try{gtag('event','contact_click',{location:'blog_cta'})}catch(e){}">Engager la conversation</a><a class="btn btn-ow" href="https://cloud.defygroup.ai" rel="noopener" onclick="try{gtag('event','login_click',{location:'blog_cta'})}catch(e){}">Se connecter à Defy</a></div>
+<div class="row"><a data-defy-lead data-loc="blog_cta" class="btn btn-w" href="mailto:talktous@defygroup.ai" onclick="try{gtag('event','contact_click',{location:'blog_cta'})}catch(e){}">Engager la conversation</a><a class="btn btn-ow" href="https://cloud.defygroup.ai" rel="noopener" onclick="try{gtag('event','login_click',{location:'blog_cta'})}catch(e){}">Se connecter à Defy</a></div>
 </section>
 <footer class="df">
 <div class="wrap">
@@ -222,5 +222,6 @@
 </div>
 </footer>
 <script id="lsw-js">document.addEventListener("click",function(e){document.querySelectorAll("details.lsw[open]").forEach(function(d){if(!d.contains(e.target))d.removeAttribute("open")})});document.addEventListener("keydown",function(e){if(e.key==="Escape")document.querySelectorAll("details.lsw[open]").forEach(function(d){d.removeAttribute("open");d.querySelector("summary").focus()})});</script>
+<script src="/assets/js/defy-contact.js" defer></script>
 </body>
 </html>

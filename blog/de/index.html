@@ -95,7 +95,7 @@
 </nav>
 <div class="dh-r">
 <a class="btn btn-o" href="https://cloud.defygroup.ai" rel="noopener" onclick="try{gtag('event','login_click',{location:'blog_header'})}catch(e){}">Login</a>
-<a class="btn btn-r" href="mailto:talktous@defygroup.ai" onclick="try{gtag('event','contact_click',{location:'blog_header'})}catch(e){}">Kontakt</a>
+<a data-defy-book data-loc="blog_header" class="btn btn-r" href="https://calendly.com/harry-defygroup/30min" target="_blank" rel="noopener" onclick="try{gtag('event','contact_click',{location:'blog_header'})}catch(e){}">Demo buchen</a>
 <button class="menu" aria-label="Menü" aria-expanded="false" onclick="var n=document.querySelector('.dh-nav');var o=n.classList.toggle('open');this.setAttribute('aria-expanded',o)">☰</button>
 </div>
 </div>
@@ -366,7 +366,7 @@
 <section class="cta" aria-label="Kontakt">
 <h2>Bereit, über Ihrer Gewichtsklasse zu boxen?</h2>
 <p>Lernen Sie den Intelligence-Stack kennen, den die großen Netzwerke so gut hüten. Kein Pitch – nur ein Gespräch.</p>
-<div class="row"><a class="btn btn-w" href="mailto:talktous@defygroup.ai" onclick="try{gtag('event','contact_click',{location:'blog_cta'})}catch(e){}">Gespräch starten</a><a class="btn btn-ow" href="https://cloud.defygroup.ai" rel="noopener" onclick="try{gtag('event','login_click',{location:'blog_cta'})}catch(e){}">Bei Defy einloggen</a></div>
+<div class="row"><a data-defy-lead data-loc="blog_cta" class="btn btn-w" href="mailto:talktous@defygroup.ai" onclick="try{gtag('event','contact_click',{location:'blog_cta'})}catch(e){}">Gespräch starten</a><a class="btn btn-ow" href="https://cloud.defygroup.ai" rel="noopener" onclick="try{gtag('event','login_click',{location:'blog_cta'})}catch(e){}">Bei Defy einloggen</a></div>
 </section>
 <footer class="df">
 <div class="wrap">
@@ -387,5 +387,6 @@ document.querySelectorAll('.chip').forEach(function(b){b.addEventListener('click
 })});
 </script>
 <script id="lsw-js">document.addEventListener("click",function(e){document.querySelectorAll("details.lsw[open]").forEach(function(d){if(!d.contains(e.target))d.removeAttribute("open")})});document.addEventListener("keydown",function(e){if(e.key==="Escape")document.querySelectorAll("details.lsw[open]").forEach(function(d){d.removeAttribute("open");d.querySelector("summary").focus()})});</script>
+<script src="/assets/js/defy-contact.js" defer></script>
 </body>
 </html>

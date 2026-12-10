@@ -108,7 +108,7 @@
     </nav>
     <div class="dh-r">
       <a class="btn btn-o" href="https://cloud.defygroup.ai" rel="noopener" onclick="try{gtag('event','login_click',{location:'blog_header'})}catch(e){}">Login</a>
-      <a class="btn btn-r" href="mailto:talktous@defygroup.ai" onclick="try{gtag('event','contact_click',{location:'blog_header'})}catch(e){}">Kontakt</a>
+      <a data-defy-book data-loc="blog_header" class="btn btn-r" href="https://calendly.com/harry-defygroup/30min" target="_blank" rel="noopener" onclick="try{gtag('event','contact_click',{location:'blog_header'})}catch(e){}">Demo buchen</a>
       <button class="menu" aria-label="Menu" aria-expanded="false" onclick="var n=document.querySelector('.dh-nav');var o=n.classList.toggle('open');this.setAttribute('aria-expanded',o)">☰</button>
     </div>
   </div>
@@ -194,7 +194,7 @@
       <section class="prop" aria-label="Wie Defy hilft">
         <div class="ph"><div class="eyebrow">Defy Monitor · Defy MCP · Defy Agents</div><h2>Wie Defy hilft<span class="sq"></span></h2></div>
         <div class="pb prose"><p>Defy MCP bringt die Daten aus Defy Monitor – Wettbewerber, Zielgruppen und Gespräche in den Kategorien Ihrer Kunden – direkt in Claude. Ihr Team fragt sie ab wie einen Kollegen, statt ein weiteres Dashboard zu lernen.</p><ul><li>Eine Oberfläche statt zehn: Fragen in natürlicher Sprache, dort, wo Ihr Team ohnehin mit KI arbeitet.</li><li>Nachvollziehbar: Jede KI-Schlussfolgerung lässt sich an den echten Posts dahinter überprüfen.</li><li>Erweiterbar: Defy Agents übernehmen wiederkehrende Lieferarbeit wie Reporting und Monitoring.</li></ul><p>Starten Sie mit dem Workflow, der Ihr Team heute am meisten Zeit kostet, und prüfen Sie, wie viel davon eine Frage im Chat erledigt.</p></div>
-        <div class="pa"><a class="btn btn-r" href="mailto:talktous@defygroup.ai?subject=KI-Tools%20f%C3%BCr%20Agenturen%3A%20Mit%20MCP%20raus%20aus%20dem%20Tool-Wildwuchs" onclick="try{gtag('event','contact_click',{location:'article_prop',article:'D47'})}catch(e){}">Gespräch starten</a><a class="btn btn-o" href="https://cloud.defygroup.ai" rel="noopener" onclick="try{gtag('event','login_click',{location:'article_prop',article:'D47'})}catch(e){}">Bei Defy einloggen</a></div>
+        <div class="pa"><a data-defy-lead data-loc="article_prop" class="btn btn-r" href="mailto:talktous@defygroup.ai?subject=KI-Tools%20f%C3%BCr%20Agenturen%3A%20Mit%20MCP%20raus%20aus%20dem%20Tool-Wildwuchs" onclick="try{gtag('event','contact_click',{location:'article_prop',article:'D47'})}catch(e){}">Gespräch starten</a><a class="btn btn-o" href="https://cloud.defygroup.ai" rel="noopener" onclick="try{gtag('event','login_click',{location:'article_prop',article:'D47'})}catch(e){}">Bei Defy einloggen</a></div>
       </section>
       <section class="faq" aria-label="Häufige Fragen"><h2>Häufige Fragen</h2><details open><summary>Was ist das Model Context Protocol (MCP)?</summary><p>MCP ist ein offener Standard, über den KI-Assistenten wie Claude auf externe Datenquellen und Werkzeuge zugreifen. Statt Daten zu exportieren und in ein Chatfenster zu kopieren, fragt der Assistent die Quelle direkt ab. Für Agenturen bedeutet das weniger Dashboards, weniger Copy-and-paste und Antworten, die auf aktuellen Daten beruhen.</p></details><details><summary>Wie viele KI-Tools braucht eine Agentur?</summary><p>Eine feste Zahl gibt es nicht, aber eine Faustregel: so wenige wie möglich, so tief integriert wie nötig. Eine zentrale Arbeitsoberfläche, angebundene Datenquellen für Wettbewerb, Zielgruppen und Performance sowie Automatisierung für wiederkehrende Lieferarbeit decken den Großteil des Bedarfs ab. Jedes zusätzliche Tool sollte einen Workflow messbar verbessern, nicht nur eine Funktion ergänzen.</p></details><details><summary>Wie verhindern wir Schatten-KI in der Agentur?</summary><p>Verbote allein helfen wenig, weil Mitarbeitende auf private Tools ausweichen, wenn die offiziellen nicht reichen. Besser ist es, eine freigegebene Oberfläche anzubieten, die wirklich hilft, klare Regeln für Kundendaten zu formulieren und regelmäßig nachzufragen, welche Tools im Einsatz sind. Wer gute Werkzeuge bereitstellt, macht Umwege überflüssig.</p></details><details><summary>Ersetzen KI-Agenten Mediaplaner und Strategen?</summary><p>Nach heutigem Stand nicht. Selbst die großen Agenturgruppen, die laut Digiday Agenten für Planung und Einkauf entwickeln, betonen menschliche Aufsicht und Freigabeschwellen. Agenten übernehmen wiederholbare Aufgaben wie Reporting oder Monitoring; Urteil, Priorisierung und die Verantwortung gegenüber dem Kunden bleiben beim Team.</p></details></section>
       <section class="srcs"><h2>Quellen</h2><ol><li><a href="https://digiday.com/media-buying/as-agencies-push-agentic-media-future-execs-work-to-ward-off-client-rogue-fears/" rel="noopener" target="_blank">As agencies push agentic media future, execs work to ward off client rogue fears</a> — Digiday, 2026-10-08</li></ol></section>
@@ -202,7 +202,7 @@
     </div>
     <aside class="side"><div class="side-in">
       <nav class="toc" aria-label="Auf dieser Seite"><h4>Auf dieser Seite</h4><a href="#warum-bringen-mehr-ki-tools-oft-weniger">Warum bringen mehr KI-Tools oft weniger?</a><a href="#warum-das-ganze-mehr-ist-als-die-summe-der-tools">Warum das Ganze mehr ist als die Summe der Tools</a><a href="#was-ist-mcp-und-warum-ist-es-f-r-agenturen-relevant">Was ist MCP – und warum ist es für Agenturen relevant?</a><a href="#tool-wildwuchs-oder-integrierter-stack-der-vergleich">Tool-Wildwuchs oder integrierter Stack: der Vergleich</a><a href="#wie-integrieren-sie-ki-tools-in-sechs-schritten">Wie integrieren Sie KI-Tools in sechs Schritten?</a><a href="#was-k-nnen-unabh-ngige-agenturen-von-den-holdings-lernen">Was können unabhängige Agenturen von den Holdings lernen?</a><a href="#welche-fragen-sollten-sie-jedem-ki-anbieter-stellen">Welche Fragen sollten Sie jedem KI-Anbieter stellen?</a></nav>
-      <div class="side-cta"><h4>Defy</h4><p>Bereit, über Ihrer Gewichtsklasse zu boxen?</p><a class="btn btn-r" href="mailto:talktous@defygroup.ai">Gespräch starten</a><a class="btn btn-ow" href="https://cloud.defygroup.ai" rel="noopener">Bei Defy einloggen</a></div>
+      <div class="side-cta"><h4>Defy</h4><p>Bereit, über Ihrer Gewichtsklasse zu boxen?</p><a data-defy-lead data-loc="article_side" class="btn btn-r" href="mailto:talktous@defygroup.ai">Gespräch starten</a><a class="btn btn-ow" href="https://cloud.defygroup.ai" rel="noopener">Bei Defy einloggen</a></div>
     </div></aside>
   </div>
 </article>
@@ -214,7 +214,7 @@
 <section class="cta" aria-label="Contact">
   <h2>Bereit, über Ihrer Gewichtsklasse zu boxen?</h2>
   <p>Lernen Sie den Intelligence-Stack kennen, den die großen Netzwerke so gut hüten. Kein Pitch – nur ein Gespräch.</p>
-  <div class="row"><a class="btn btn-w" href="mailto:talktous@defygroup.ai" onclick="try{gtag('event','contact_click',{location:'blog_cta'})}catch(e){}">Gespräch starten</a><a class="btn btn-ow" href="https://cloud.defygroup.ai" rel="noopener" onclick="try{gtag('event','login_click',{location:'blog_cta'})}catch(e){}">Bei Defy einloggen</a></div>
+  <div class="row"><a data-defy-lead data-loc="blog_cta" class="btn btn-w" href="mailto:talktous@defygroup.ai" onclick="try{gtag('event','contact_click',{location:'blog_cta'})}catch(e){}">Gespräch starten</a><a class="btn btn-ow" href="https://cloud.defygroup.ai" rel="noopener" onclick="try{gtag('event','login_click',{location:'blog_cta'})}catch(e){}">Bei Defy einloggen</a></div>
 </section>
 <footer class="df">
   <div class="wrap">
@@ -228,5 +228,6 @@
   </div>
 </footer>
 <script id="lsw-js">document.addEventListener("click",function(e){document.querySelectorAll("details.lsw[open]").forEach(function(d){if(!d.contains(e.target))d.removeAttribute("open")})});document.addEventListener("keydown",function(e){if(e.key==="Escape")document.querySelectorAll("details.lsw[open]").forEach(function(d){d.removeAttribute("open");d.querySelector("summary").focus()})});</script>
+<script src="/assets/js/defy-contact.js" defer></script>
 </body>
 </html>

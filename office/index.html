@@ -63,7 +63,7 @@ button,a{font:inherit;color:inherit}button{cursor:pointer}
 <header class="mast">
   <nav>
     <button id="readBtn" class="hide-s">Read the site</button>
-    <a href="mailto:talktous@defygroup.ai" class="hide-s">Talk to us</a>
+    <a href="https://calendly.com/harry-defygroup/30min" target="_blank" rel="noopener" class="hide-s" data-defy-book data-loc="office_nav" onclick="try{gtag('event','contact_click',{location:'office_nav'})}catch(e){}">Book a demo</a>
     <button class="eq" id="snd" aria-pressed="true" aria-label="Sound on or off (M)" title="Sound (press M)"><i></i><i></i><i></i><i></i></button>
   </nav>
 </header>
@@ -333,7 +333,7 @@ const SEC={
  <li><span><b>Store</b>A live, structured map of your landscape.</span></li>
  <li><span><b>Answer</b>Ask it anything, inside Claude through Defy MCP, with every insight linked back to the real content behind it.</span></li></ol>
  <h3>Why it matters</h3><ul class="ticks"><li>Creative built for the whitespace, not for what everyone else already says</li><li>Strategy you can check, because every claim points to real posts</li><li>One brain powering the Growth Agent and the Growth Studio</li></ul>
- <div class="cta"><a class="pill dark" href="mailto:${MAIL}">Contact us</a></div>`,
+ <div class="cta"><a class="pill dark" href="mailto:${MAIL}" data-defy-lead data-loc="office_defy-monitor">Contact us</a></div>`,
  'growth-agent':`<div class="eb"><span class="sq"></span>Capability · Automated</div><h2>Growth Agent</h2>
  <p class="lead">Always-on, AI-automated growth marketing for brands, run by agents that never stop testing.</p>
  <div class="cta" style="margin:6px 0 20px"><button class="pill dark" data-case="growth-agent">View case study</button></div>
@@ -347,7 +347,7 @@ const SEC={
  <li><span><b>Iterate on the winner</b>The best performer becomes the starting point for the next round.</span></li></ol>
  <h3>Who it's for</h3><ul class="ticks"><li>Brands that want consistent, always-on marketing without growing the team</li><li>Founders doing their own marketing at night</li><li>Brands that want results reported, not activity</li></ul>
  <div class="quote">A monthly subscription, not a retainer.</div>
- <div class="cta"><a class="pill dark" href="mailto:${MAIL}">Contact us</a></div>`,
+ <div class="cta"><a class="pill dark" href="mailto:${MAIL}" data-defy-lead data-loc="office_growth-agent">Contact us</a></div>`,
  'growth-studio':`<div class="eb"><span class="sq"></span>Capability · People plus AI</div><h2>Growth Studio</h2>
  <p class="lead">Real strategists, designers and creatives doing the work, with the brain's insight behind every idea.</p>
  <div class="cta" style="margin:6px 0 20px"><button class="pill dark" data-case="growth-studio">View case study</button></div>
@@ -357,7 +357,7 @@ const SEC={
  <li><span><b>Managed service</b>Defy Monitor plugged into your team's Claude, with a Defy strategist and design team running it with you.</span></li></ol>
  <h3>Who it's for</h3><ul class="ticks"><li>In-house brand teams that want to do far more with AI</li><li>Larger brands that want senior thinking and fast execution</li><li>Teams that want to learn AI by doing it on real campaigns</li></ul>
  <div class="quote">We've spent twenty years in marketing. The Studio is what we'd build now: small, senior and AI-first.</div>
- <div class="cta"><a class="pill dark" href="mailto:${MAIL}">Contact us</a></div>`
+ <div class="cta"><a class="pill dark" href="mailto:${MAIL}" data-defy-lead data-loc="office_growth-studio">Contact us</a></div>`
 };
 
 const CASE={
@@ -970,5 +970,6 @@ R.setAnimationLoop(()=>{const dt=Math.min(clk.getDelta(),.05),t=clk.elapsedTime;
 
 }
 </script>
+<script src="/assets/js/defy-contact.js" defer></script>
 </body>
 </html>

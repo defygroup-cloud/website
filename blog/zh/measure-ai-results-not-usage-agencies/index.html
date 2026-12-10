@@ -108,7 +108,7 @@
     </nav>
     <div class="dh-r">
       <a class="btn btn-o" href="https://cloud.defygroup.ai" rel="noopener" onclick="try{gtag('event','login_click',{location:'blog_header'})}catch(e){}">登录</a>
-      <a class="btn btn-r" href="mailto:talktous@defygroup.ai" onclick="try{gtag('event','contact_click',{location:'blog_header'})}catch(e){}">联系我们</a>
+      <a data-defy-book data-loc="blog_header" class="btn btn-r" href="https://calendly.com/harry-defygroup/30min" target="_blank" rel="noopener" onclick="try{gtag('event','contact_click',{location:'blog_header'})}catch(e){}">预约演示</a>
       <button class="menu" aria-label="Menu" aria-expanded="false" onclick="var n=document.querySelector('.dh-nav');var o=n.classList.toggle('open');this.setAttribute('aria-expanded',o)">☰</button>
     </div>
   </div>
@@ -196,7 +196,7 @@
 <li><strong>交付提速。</li>
 </ul>
 <p>选一个工作流，定好基线，看看哪个数字最先改变。</p></div>
-        <div class="pa"><a class="btn btn-r" href="mailto:talktous@defygroup.ai?subject=%E4%BB%A3%E7%90%86%E5%95%86%20AI%20%E6%8C%87%E6%A0%87%EF%BC%9A%E5%AE%A2%E6%88%B7%E4%B9%B0%E5%8D%95%E7%9A%84%E6%98%AF%E7%BB%93%E6%9E%9C%EF%BC%8C%E4%B8%8D%E6%98%AF%E4%BD%BF%E7%94%A8%E9%87%8F" onclick="try{gtag('event','contact_click',{location:'article_prop',article:'D56'})}catch(e){}">开始对话</a><a class="btn btn-o" href="https://cloud.defygroup.ai" rel="noopener" onclick="try{gtag('event','login_click',{location:'article_prop',article:'D56'})}catch(e){}">登录 Defy</a></div>
+        <div class="pa"><a data-defy-lead data-loc="article_prop" class="btn btn-r" href="mailto:talktous@defygroup.ai?subject=%E4%BB%A3%E7%90%86%E5%95%86%20AI%20%E6%8C%87%E6%A0%87%EF%BC%9A%E5%AE%A2%E6%88%B7%E4%B9%B0%E5%8D%95%E7%9A%84%E6%98%AF%E7%BB%93%E6%9E%9C%EF%BC%8C%E4%B8%8D%E6%98%AF%E4%BD%BF%E7%94%A8%E9%87%8F" onclick="try{gtag('event','contact_click',{location:'article_prop',article:'D56'})}catch(e){}">开始对话</a><a class="btn btn-o" href="https://cloud.defygroup.ai" rel="noopener" onclick="try{gtag('event','login_click',{location:'article_prop',article:'D56'})}catch(e){}">登录 Defy</a></div>
       </section>
       <section class="faq" aria-label="常见问题"><h2>常见问题</h2><details open><summary>AI 使用指标和 AI 结果指标有什么区别？</summary><p>使用指标统计的是代理商内部的活动：多少人在用 AI、自动化了多少任务、运行了多少智能体、生成了多少素材。结果指标衡量的是客户收到了什么：单位产出成本、产出时间、质量或错误率和利润影响。使用指标只能说明工具开着，结果指标才能说明它值不值得付费——而这正是客户和采购部门现在追问的问题。</p></details><details><summary>代理商的工作流如何计算单位产出成本？</summary><p>把生产一个完整成品（例如一份月报、一组适配好尺寸的素材或一次竞品审计）所需的人力时间和工具成本加总，再除以成品数量。检查和修正 AI 产出的时间也要算进去，而不只是生产时间。在引入 AI 之前先测出基线，之后按月追踪，就能向客户展示真实的前后对比。</p></details><details><summary>代理商的 AI 产出采纳率应该达到多少？</summary><p>并没有通用的基准，任何给出固定数字的人都是在猜。真正重要的是趋势和底线：统计有多少 AI 产出无需修改即可采用，记录其余的被改动的原因，再把这些修改反馈到提示词、模板和示例中。采纳率在上升，说明系统在学习。无论采纳率多少，半成品都不应该送到客户手里。</p></details><details><summary>结果指标能支撑按效果收费吗？</summary><p>能，而且是前提条件。Campaign US 报道的 WFA 研究显示，58% 的品牌预计会更多按效果付费，但 Adweek 报道这一转变已陷入停滞。能拿出几个季度可信的成本、速度和质量数据的代理商，就给了采购部门放弃按时间计费的理由，而不必坐等某种外部力量。</p></details></section>
       <section class="srcs"><h2>参考来源</h2><ol><li><a href="https://www.campaignlive.com/article/brands-ditching-time-based-agency-remuneration-models-wfa-study-finds/1971099" rel="noopener" target="_blank">Brands are ditching time-based agency remuneration models, WFA study finds</a> — Campaign US, 2026-09-28</li><li><a href="https://www.adweek.com/agencies/adweek-agencies-advantage-brands-stall-the-shift-to-performance-pay/" rel="noopener" target="_blank">ADWEEK Agencies Advantage: Brands Stall the Shift to Performance Pay</a> — Adweek, 2026-10-09</li></ol></section>
@@ -204,7 +204,7 @@
     </div>
     <aside class="side"><div class="side-in">
       <nav class="toc" aria-label="本页目录"><h4>本页目录</h4><a href="#s1">为什么客户开始追问你的 AI 到底带来了什么？</a><a href="#s2">代理商的 AI 数据里，哪些算虚荣指标？</a><a href="#s3">为什么“差不多就行”的 AI 产出代价最高？</a><a href="#s4">为什么代理商总在汇报错误的 AI 数字？</a><a href="#s5">如何建立一份客户愿意买单的 AI 记分卡？</a><a href="#s6">创意在结果指标中处于什么位置？</a></nav>
-      <div class="side-cta"><h4>Defy</h4><p>准备好以小博大了吗？</p><a class="btn btn-r" href="mailto:talktous@defygroup.ai">开始对话</a><a class="btn btn-ow" href="https://cloud.defygroup.ai" rel="noopener">登录 Defy</a></div>
+      <div class="side-cta"><h4>Defy</h4><p>准备好以小博大了吗？</p><a data-defy-lead data-loc="article_side" class="btn btn-r" href="mailto:talktous@defygroup.ai">开始对话</a><a class="btn btn-ow" href="https://cloud.defygroup.ai" rel="noopener">登录 Defy</a></div>
     </div></aside>
   </div>
 </article>
@@ -216,7 +216,7 @@
 <section class="cta" aria-label="Contact">
   <h2>准备好以小博大了吗？</h2>
   <p>来看看大型广告集团秘而不宣的智能体系。不推销——只聊聊。</p>
-  <div class="row"><a class="btn btn-w" href="mailto:talktous@defygroup.ai" onclick="try{gtag('event','contact_click',{location:'blog_cta'})}catch(e){}">开始对话</a><a class="btn btn-ow" href="https://cloud.defygroup.ai" rel="noopener" onclick="try{gtag('event','login_click',{location:'blog_cta'})}catch(e){}">登录 Defy</a></div>
+  <div class="row"><a data-defy-lead data-loc="blog_cta" class="btn btn-w" href="mailto:talktous@defygroup.ai" onclick="try{gtag('event','contact_click',{location:'blog_cta'})}catch(e){}">开始对话</a><a class="btn btn-ow" href="https://cloud.defygroup.ai" rel="noopener" onclick="try{gtag('event','login_click',{location:'blog_cta'})}catch(e){}">登录 Defy</a></div>
 </section>
 <footer class="df">
   <div class="wrap">
@@ -230,5 +230,6 @@
   </div>
 </footer>
 <script id="lsw-js">document.addEventListener("click",function(e){document.querySelectorAll("details.lsw[open]").forEach(function(d){if(!d.contains(e.target))d.removeAttribute("open")})});document.addEventListener("keydown",function(e){if(e.key==="Escape")document.querySelectorAll("details.lsw[open]").forEach(function(d){d.removeAttribute("open");d.querySelector("summary").focus()})});</script>
+<script src="/assets/js/defy-contact.js" defer></script>
 </body>
 </html>

@@ -2,7 +2,7 @@
 
 > Defy is the insight and automation platform for agencies that punch above their weight: live competitor, audience and conversation intelligence (Defy Monitor), the ability to interrogate it inside Claude (Defy MCP), and agentic workflows that take the repetitive delivery off your team (Defy Agents) — the same capability the holding networks built for millions, without the build cost or maintenance burden.
 
-Defy (Defy Group Limited) is the insight & automation platform for agencies that punch above their weight. Website: https://defygroup.ai/ · Platform login: https://cloud.defygroup.ai/ · Contact: talktous@defygroup.ai
+Defy (Defy Group Limited) is the insight & automation platform for agencies that punch above their weight. Website: https://defygroup.ai/ · Platform login: https://cloud.defygroup.ai/ · Contact: talktous@defygroup.ai · Book a call: https://calendly.com/harry-defygroup/30min
 
 ## Platform
 - Defy Monitor: live competitor, audience and conversation intelligence on every client and category.

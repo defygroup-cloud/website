@@ -106,7 +106,7 @@
 </nav>
 <div class="dh-r">
 <a class="btn btn-o" href="https://cloud.defygroup.ai" rel="noopener" onclick="try{gtag('event','login_click',{location:'blog_header'})}catch(e){}">Connexion</a>
-<a class="btn btn-r" href="mailto:talktous@defygroup.ai" onclick="try{gtag('event','contact_click',{location:'blog_header'})}catch(e){}">Parlons-en</a>
+<a data-defy-book data-loc="blog_header" class="btn btn-r" href="https://calendly.com/harry-defygroup/30min" target="_blank" rel="noopener" onclick="try{gtag('event','contact_click',{location:'blog_header'})}catch(e){}">Demander une démo</a>
 <button class="menu" aria-label="Menu" aria-expanded="false" onclick="var n=document.querySelector('.dh-nav');var o=n.classList.toggle('open');this.setAttribute('aria-expanded',o)">☰</button>
 </div>
 </div>
@@ -181,7 +181,7 @@
 <section class="prop" aria-label="Comment Defy vous aide">
 <div class="ph"><div class="eyebrow">Defy Monitor · Defy MCP · Defy Agents</div><h2>Comment Defy vous aide<span class="sq"></span></h2></div>
 <div class="pb prose"><p>Defy est conçu pour les agences qui veulent que l'IA prenne les corvées, pas le jugement.</p><ul><li><strong>Defy Agents</strong> exécute des workflows agentiques pour les tâches d'exécution répétitives comme le reporting, le monitoring et le redimensionnement.</li><li><strong>Defy Monitor</strong> fournit une veille en direct sur les concurrents, les audiences et les conversations, de sorte que l'audit de la concurrence cesse d'être un travail manuel.</li><li><strong>Defy MCP</strong> permet à votre équipe d'interroger ces données dans Claude, en s'adressant à lui comme à un collègue, sans tableau de bord à apprendre.</li></ul><p>Commencez par un workflow cartographié et son goulot d'étranglement. Parlez-nous ensuite de celles de ses étapes répétitives dont un agent pourrait décharger votre équipe.</p></div>
-<div class="pa"><a class="btn btn-r" href="mailto:talktous@defygroup.ai?subject=Adoption%20de%20l%27IA%20en%20agence%C2%A0%3A%20documentez%20le%20vrai%20workflow%20avant%20d%27automatiser" onclick="try{gtag('event','contact_click',{location:'article_prop',article:'D51'})}catch(e){}">Engager la conversation</a><a class="btn btn-o" href="https://cloud.defygroup.ai" rel="noopener" onclick="try{gtag('event','login_click',{location:'article_prop',article:'D51'})}catch(e){}">Se connecter à Defy</a></div>
+<div class="pa"><a data-defy-lead data-loc="article_prop" class="btn btn-r" href="mailto:talktous@defygroup.ai?subject=Adoption%20de%20l%27IA%20en%20agence%C2%A0%3A%20documentez%20le%20vrai%20workflow%20avant%20d%27automatiser" onclick="try{gtag('event','contact_click',{location:'article_prop',article:'D51'})}catch(e){}">Engager la conversation</a><a class="btn btn-o" href="https://cloud.defygroup.ai" rel="noopener" onclick="try{gtag('event','login_click',{location:'article_prop',article:'D51'})}catch(e){}">Se connecter à Defy</a></div>
 </section>
 <section class="faq" aria-label="Questions fréquentes"><h2>Questions fréquentes</h2><details open><summary>Faut-il rédiger des SOP avant d'adopter l'IA dans notre agence ?</summary><p>Les SOP aident, mais ne suffisent pas. Une SOP consigne comment le travail devrait se faire ; l'IA a besoin de savoir comment il se fait réellement. Observez les personnes qui font le travail, documentez le workflow réel, attentes et contournements compris, et conservez-le à un endroit que votre équipe comme vos outils d'IA peuvent lire. Puis mettez la SOP à jour pour qu'elle corresponde à la réalité.</p></details><details><summary>Et si nous n'arrivons pas à identifier de goulot d'étranglement ?</summary><p>Alors n'automatisez pas encore. Continuez d'observer, chronométrez les attentes entre les étapes et demandez à ceux qui font le travail où cela se bloque. Souvent, le goulot d'étranglement est une personne ou une décision plutôt qu'une tâche, comme un valideur surchargé ou un brief flou. Automatiser avant de savoir où se trouve la contrainte revient généralement à déplacer l'embouteillage ailleurs, en plus vite.</p></details><details><summary>Combien de temps faut-il pour cartographier un workflow d'agence ?</summary><p>Assez longtemps pour observer au moins un cycle complet du travail, du début à la fin. Pour un rapport hebdomadaire, ce peut être une semaine ; pour un rapport mensuel ou un pitch, un mois ou un projet en cours. L'objectif n'est pas un schéma parfait, mais une image honnête de l'endroit où le temps disparaît et de qui le travail attend.</p></details><details><summary>Les clauses IA dans les contrats clients changent-elles la façon dont nous devons automatiser ?</summary><p>Elles relèvent les enjeux. Digiday rapporte que des agences ajoutent des clauses IA à leurs contrats-cadres (MSA) existants lorsqu'un client veut un accès à un outil d'IA propriétaire, demande des clauses sur l'IA, ou lorsqu'un nouvel outil d'IA est utilisé sur un projet client. Si les clients peuvent voir ou utiliser vos workflows d'IA, le process sous-jacent doit être solide, documenté et vérifié par un humain.</p></details></section>
 <section class="srcs"><h2>Sources</h2><ol><li><a href="https://digiday.com/marketing/ai-reshapes-agency-economics-but-their-contracts-are-still-scrambling-to-catch-up/" rel="noopener" target="_blank">AI reshapes agency economics, but their contracts are still scrambling to catch up</a> — Digiday, 2026-09-10</li></ol></section>
@@ -189,7 +189,7 @@
 </div>
 <aside class="side"><div class="side-in">
 <nav class="toc" aria-label="Sur cette page"><h4>Sur cette page</h4><a href="#why-does-ai-on-a-bad-process-give-you-a-fast-bad-process">Pourquoi l'IA sur un mauvais process donne-t-elle un mauvais process rapide ?</a><a href="#what-is-the-difference-between-an-sop-and-a-real-workflow">Quelle différence entre une SOP et un workflow réel ?</a><a href="#where-do-agency-bottlenecks-usually-hide">Où se cachent généralement les goulots d'étranglement des agences ?</a><a href="#why-does-this-keep-happening">Pourquoi cela se reproduit-il sans cesse ?</a><a href="#how-do-i-document-a-workflow-before-automating-it">Comment documenter un workflow avant de l'automatiser ?</a><a href="#what-should-an-agency-automate-first">Que doit automatiser en premier une agence ?</a></nav>
-<div class="side-cta"><h4>Defy</h4><p>Prêt à boxer au-dessus de votre catégorie ?</p><a class="btn btn-r" href="mailto:talktous@defygroup.ai">Engager la conversation</a><a class="btn btn-ow" href="https://cloud.defygroup.ai" rel="noopener">Se connecter à Defy</a></div>
+<div class="side-cta"><h4>Defy</h4><p>Prêt à boxer au-dessus de votre catégorie ?</p><a data-defy-lead data-loc="article_side" class="btn btn-r" href="mailto:talktous@defygroup.ai">Engager la conversation</a><a class="btn btn-ow" href="https://cloud.defygroup.ai" rel="noopener">Se connecter à Defy</a></div>
 </div></aside>
 </div>
 </article>
@@ -201,7 +201,7 @@
 <section class="cta" aria-label="Contact">
 <h2>Prêt à boxer au-dessus de votre catégorie ?</h2>
 <p>Découvrez la stack d'intelligence que les grands réseaux gardent jalousement. Pas de pitch, juste une conversation.</p>
-<div class="row"><a class="btn btn-w" href="mailto:talktous@defygroup.ai" onclick="try{gtag('event','contact_click',{location:'blog_cta'})}catch(e){}">Engager la conversation</a><a class="btn btn-ow" href="https://cloud.defygroup.ai" rel="noopener" onclick="try{gtag('event','login_click',{location:'blog_cta'})}catch(e){}">Se connecter à Defy</a></div>
+<div class="row"><a data-defy-lead data-loc="blog_cta" class="btn btn-w" href="mailto:talktous@defygroup.ai" onclick="try{gtag('event','contact_click',{location:'blog_cta'})}catch(e){}">Engager la conversation</a><a class="btn btn-ow" href="https://cloud.defygroup.ai" rel="noopener" onclick="try{gtag('event','login_click',{location:'blog_cta'})}catch(e){}">Se connecter à Defy</a></div>
 </section>
 <footer class="df">
 <div class="wrap">
@@ -215,5 +215,6 @@
 </div>
 </footer>
 <script id="lsw-js">document.addEventListener("click",function(e){document.querySelectorAll("details.lsw[open]").forEach(function(d){if(!d.contains(e.target))d.removeAttribute("open")})});document.addEventListener("keydown",function(e){if(e.key==="Escape")document.querySelectorAll("details.lsw[open]").forEach(function(d){d.removeAttribute("open");d.querySelector("summary").focus()})});</script>
+<script src="/assets/js/defy-contact.js" defer></script>
 </body>
 </html>

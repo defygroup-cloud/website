@@ -106,7 +106,7 @@
 </nav>
 <div class="dh-r">
 <a class="btn btn-o" href="https://cloud.defygroup.ai" rel="noopener" onclick="try{gtag('event','login_click',{location:'blog_header'})}catch(e){}">Connexion</a>
-<a class="btn btn-r" href="mailto:talktous@defygroup.ai" onclick="try{gtag('event','contact_click',{location:'blog_header'})}catch(e){}">Parlons-en</a>
+<a data-defy-book data-loc="blog_header" class="btn btn-r" href="https://calendly.com/harry-defygroup/30min" target="_blank" rel="noopener" onclick="try{gtag('event','contact_click',{location:'blog_header'})}catch(e){}">Demander une démo</a>
 <button class="menu" aria-label="Menu" aria-expanded="false" onclick="var n=document.querySelector('.dh-nav');var o=n.classList.toggle('open');this.setAttribute('aria-expanded',o)">☰</button>
 </div>
 </div>
@@ -139,7 +139,7 @@
 <section class="prop" aria-label="Comment Defy vous aide">
 <div class="ph"><div class="eyebrow">Defy Monitor · Defy MCP · Defy Agents</div><h2>Comment Defy vous aide<span class="sq"></span></h2></div>
 <div class="pb prose"><p>Defy Monitor déduit la stratégie par rétro-ingénierie de ce que les audiences et les concurrents publient réellement, et non d'enquêtes, et chaque conclusion de l'IA peut être ramenée aux vraies publications qui la sous-tendent.</p><ul><li>Quand le client demande « d'où ça vient ? », vous pouvez lui montrer les exemples dans la même réunion.</li><li>Avec Defy MCP, la stratégie, le média et la clientèle interrogent les mêmes données dans Claude, sans dépendre de celui qui pilote le tableau de bord.</li><li>Il analyse en quelques minutes les publicités des concurrents de toute une catégorie : plus de 982 en une seule passe.</li></ul><p>Essayez lors de votre prochaine présentation : joignez une annexe de preuves à chaque insight et observez comment la conversation change.</p></div>
-<div class="pa"><a class="btn btn-r" href="mailto:talktous@defygroup.ai?subject=Analyse%20de%20donn%C3%A9es%20par%20IA%20en%20marketing%C2%A0%3A%20des%20conclusions%20que%20vos%20clients%20peuvent%20v%C3%A9rifier" onclick="try{gtag('event','contact_click',{location:'article_prop',article:'D29'})}catch(e){}">Engager la conversation</a><a class="btn btn-o" href="https://cloud.defygroup.ai" rel="noopener" onclick="try{gtag('event','login_click',{location:'article_prop',article:'D29'})}catch(e){}">Se connecter à Defy</a></div>
+<div class="pa"><a data-defy-lead data-loc="article_prop" class="btn btn-r" href="mailto:talktous@defygroup.ai?subject=Analyse%20de%20donn%C3%A9es%20par%20IA%20en%20marketing%C2%A0%3A%20des%20conclusions%20que%20vos%20clients%20peuvent%20v%C3%A9rifier" onclick="try{gtag('event','contact_click',{location:'article_prop',article:'D29'})}catch(e){}">Engager la conversation</a><a class="btn btn-o" href="https://cloud.defygroup.ai" rel="noopener" onclick="try{gtag('event','login_click',{location:'article_prop',article:'D29'})}catch(e){}">Se connecter à Defy</a></div>
 </section>
 <section class="faq" aria-label="Questions fréquentes"><h2>Questions fréquentes</h2><details open><summary>Comment savoir si une analyse réalisée par IA est fiable ?</summary><p>Vérifiez trois choses : si vous pouvez voir les données d'origine derrière chaque conclusion, si l'analyse indique ses sources, son volume et ses dates, et si elle distingue ce qui a été observé de ce qui a été interprété. S'il manque l'un de ces éléments, traitez-la comme une hypothèse. Une analyse fiable est une analyse qu'un autre membre de l'équipe peut refaire pour aboutir au même résultat.</p></details><details><summary>Que sont les silos de données et pourquoi affectent-ils les agences ?</summary><p>Ce sont des sources d'information qui vivent isolées : les données média chez une équipe, le social listening chez une autre, le CRM chez le client. Dans une agence, ils provoquent des conclusions contradictoires, du travail en double et des réunions pour réconcilier les chiffres. Ils empêchent aussi l'IA de voir l'ensemble du tableau, car elle n'analyse que ce qu'on lui donne.</p></details><details><summary>Les agences doivent-elles dire à leurs clients qu'elles utilisent l'IA ?</summary><p>De plus en plus de clients le demandent. Selon Digiday, les agences ajoutent à leurs contrats-cadres de services des clauses sur la divulgation des outils, la protection des données et la propriété intellectuelle, et un associé de Reed Smith résume : les gens veulent savoir quels outils sont utilisés. Informer de façon proactive évite les mauvaises surprises et renforce la confiance.</p></details><details><summary>L'IA peut-elle remplacer l'analyste de données dans une agence ?</summary><p>Elle peut prendre en charge une grande partie du travail mécanique : nettoyer, classer, regrouper et résumer de grands volumes de données. Elle ne remplace pas le jugement nécessaire pour décider quelle question compte, repérer une conclusion fragile ou expliquer au client ce qu'elle implique. Le profil qui prend de la valeur est l'analyste qui sait interroger l'IA et vérifier ce qu'elle renvoie.</p></details></section>
 <section class="srcs"><h2>Sources</h2><ol><li><a href="https://digiday.com/marketing/ai-reshapes-agency-economics-but-their-contracts-are-still-scrambling-to-catch-up/" rel="noopener" target="_blank">AI reshapes agency economics, but their contracts are still scrambling to catch up</a> — Digiday, 2026-09-10</li></ol></section>
@@ -147,7 +147,7 @@
 </div>
 <aside class="side"><div class="side-in">
 <nav class="toc" aria-label="Sur cette page"><h4>Sur cette page</h4><a href="#why-do-ai-driven-analyses-breed-mistrust">Pourquoi les analyses réalisées par IA suscitent-elles la méfiance ?</a><a href="#information-asymmetry-the-problem-underneath">L'asymétrie d'information : le problème sous-jacent</a><a href="#what-makes-an-ai-conclusion-verifiable">Qu'est-ce qui rend une conclusion d'IA vérifiable ?</a><a href="#ai-data-analysis-best-practice-step-by-step">Les bonnes pratiques d'analyse de données par IA, étape par étape</a><a href="#how-do-you-break-down-data-silos-in-an-agency">Comment décloisonner les silos de données dans une agence ?</a><a href="#what-should-go-into-the-contract-and-the-presentation">Que mettre dans le contrat et dans la présentation ?</a></nav>
-<div class="side-cta"><h4>Defy</h4><p>Prêt à boxer au-dessus de votre catégorie ?</p><a class="btn btn-r" href="mailto:talktous@defygroup.ai">Engager la conversation</a><a class="btn btn-ow" href="https://cloud.defygroup.ai" rel="noopener">Se connecter à Defy</a></div>
+<div class="side-cta"><h4>Defy</h4><p>Prêt à boxer au-dessus de votre catégorie ?</p><a data-defy-lead data-loc="article_side" class="btn btn-r" href="mailto:talktous@defygroup.ai">Engager la conversation</a><a class="btn btn-ow" href="https://cloud.defygroup.ai" rel="noopener">Se connecter à Defy</a></div>
 </div></aside>
 </div>
 </article>
@@ -159,7 +159,7 @@
 <section class="cta" aria-label="Contact">
 <h2>Prêt à boxer au-dessus de votre catégorie ?</h2>
 <p>Découvrez la stack d'intelligence que les grands réseaux gardent jalousement. Pas de pitch, juste une conversation.</p>
-<div class="row"><a class="btn btn-w" href="mailto:talktous@defygroup.ai" onclick="try{gtag('event','contact_click',{location:'blog_cta'})}catch(e){}">Engager la conversation</a><a class="btn btn-ow" href="https://cloud.defygroup.ai" rel="noopener" onclick="try{gtag('event','login_click',{location:'blog_cta'})}catch(e){}">Se connecter à Defy</a></div>
+<div class="row"><a data-defy-lead data-loc="blog_cta" class="btn btn-w" href="mailto:talktous@defygroup.ai" onclick="try{gtag('event','contact_click',{location:'blog_cta'})}catch(e){}">Engager la conversation</a><a class="btn btn-ow" href="https://cloud.defygroup.ai" rel="noopener" onclick="try{gtag('event','login_click',{location:'blog_cta'})}catch(e){}">Se connecter à Defy</a></div>
 </section>
 <footer class="df">
 <div class="wrap">
@@ -173,5 +173,6 @@
 </div>
 </footer>
 <script id="lsw-js">document.addEventListener("click",function(e){document.querySelectorAll("details.lsw[open]").forEach(function(d){if(!d.contains(e.target))d.removeAttribute("open")})});document.addEventListener("keydown",function(e){if(e.key==="Escape")document.querySelectorAll("details.lsw[open]").forEach(function(d){d.removeAttribute("open");d.querySelector("summary").focus()})});</script>
+<script src="/assets/js/defy-contact.js" defer></script>
 </body>
 </html>

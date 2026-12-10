@@ -25,3 +25,10 @@ All absolute URLs use **https://defygroup.ai**. If the site is served from anoth
 
 ## Dates
 All articles are dated 16 Oct 2026, the day they were produced. To stagger publication, change the dates in the article JSON and rebuild, or edit `datePublished` and the visible dates.
+
+## Contact popups (11 Dec 2026)
+- **Header "Book a demo" button.** The top-header button (renamed from "Talk to us", translated per language) (home, every blog hub and article in all 16 languages, /office) opens https://calendly.com/harry-defygroup/30min in an on-page popup.
+- **Every other contact button = lead form.** "Start a conversation" and "Contact us" buttons (home closing CTA, blog closing band, each article's "How Defy helps" box and sidebar, /office panels) open the Talk-to-Defy lead form (defy-lead-form.vercel.app) in an on-page popup. Visitors stay on defygroup.ai; the form is embedded, not linked. The popup resizes to the form, closes with ×, Esc or a click outside, and sends the page URL as the referrer. Under the form, a "Rather pick a time? Book a demo" link opens the calendar.
+- Footer email links stay plain `mailto:`. Without JavaScript, the header button falls back to the Calendly page and the others to email.
+- Code: `/assets/js/defy-contact.js` (one script, no dependencies). Mark any element with `data-defy-lead` (form) or `data-defy-book` (calendar), plus optional `data-loc`, to reuse it. Deep links `#talk` and `#book` open the popups.
+- New GA events: `lead_form_open`, `generate_lead` (form sent), `book_call_click`, `book_call_open`, `book_call_scheduled` (Calendly booking confirmed). `contact_click` is unchanged.
