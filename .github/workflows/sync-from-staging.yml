@@ -1,0 +1,25 @@
+name: Sync from staging branch
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 1
+      - name: Copy staged files over main
+        run: |
+          git clone --depth 1 --branch defy-website-sync https://github.com/farseev/defy /tmp/staged
+          MSG="$(cat /tmp/staged/.sync-commit-message 2>/dev/null || echo 'Sync website changes from staging')"
+          rm -rf /tmp/staged/.git /tmp/staged/.sync-commit-message /tmp/staged/README-SYNC.md
+          cp -a /tmp/staged/. .
+          git config user.name "farseev"
+          git config user.email "farseev@users.noreply.github.com"
+          git add -A
+          if git diff --cached --quiet; then echo "Nothing to commit"; exit 0; fi
+          git commit -m "$MSG"
+          git push origin HEAD:main
