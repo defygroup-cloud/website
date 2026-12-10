@@ -1,12 +1,282 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:dc="http://purl.org/dc/elements/1.1/">
 <channel>
 <title>Defy — Das Defy Journal</title>
 <link>https://defygroup.ai/blog/de/</link>
 <description>Praxisnotizen zu Agenturökonomie, KI-Einführung und Insight-Handwerk – für unabhängige Agenturen und Inhouse-Teams.</description>
 <language>de</language>
-<lastBuildDate>Tue, 20 Oct 2026 12:00:00 +0800</lastBuildDate>
+<lastBuildDate>Fri, 11 Dec 2026 08:30:00 +0800</lastBuildDate>
 <atom:link href="https://defygroup.ai/blog/de/feed.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Zero-Click-Suche: So sollten Unternehmen Klicks aus AI Overviews und AI Mode lesen</title>
+<link>https://defygroup.ai/blog/de/ai-overviews-zero-click-search-console/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/de/ai-overviews-zero-click-search-console/</guid>
+<description>Die Search Console zeigt jetzt Klicks und CTR aus AI Overviews und AI Mode. So lesen Sie die Daten in der Zero-Click-Suche und berichten sie dem Vorstand.</description>
+<category>KI im Unternehmen</category>
+<dc:creator>Dr. C. Daniel Onishchenko</dc:creator>
+<pubDate>Fri, 11 Dec 2026 08:30:00 +0800</pubDate>
+</item>
+<item>
+<title>KI-Shopping-Agenten kaufen zunehmend in kleinen Onlineshops ein. Ist Ihrer bereit?</title>
+<link>https://defygroup.ai/blog/de/prepare-small-online-store-ai-shopping-agents/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/de/prepare-small-online-store-ai-shopping-agents/</guid>
+<description>KI-Shopping-Agenten prägten rund ein Viertel der Onlineumsätze der Cyber Week 2026. Was kleine Shops jetzt angehen sollten: Produktdaten, Richtlinien, Checkout.</description>
+<category>Wachstum für KMU</category>
+<dc:creator>Harry Sharpe</dc:creator>
+<pubDate>Tue, 08 Dec 2026 10:23:00 +0800</pubDate>
+</item>
+<item>
+<title>KI im Unternehmensmarketing: warum die Ausgaben explodieren, während so wenige Erträge sehen</title>
+<link>https://defygroup.ai/blog/de/enterprise-ai-marketing-returns-gap/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/de/enterprise-ai-marketing-returns-gap/</guid>
+<description>Die KI-Ausgaben von Unternehmen lagen 2026 bei rund 177 Mrd. $, doch kaum jemand sieht sie in der GuV. Warum Marketing hinterherhinkt und wie Sie gegensteuern.</description>
+<category>KI im Unternehmen</category>
+<dc:creator>Prof. Aleks Farseev</dc:creator>
+<pubDate>Sat, 05 Dec 2026 09:16:00 +0800</pubDate>
+</item>
+<item>
+<title>KI-Workflow-Automatisierung im Marketing kleiner Unternehmen: was Sie zuerst automatisieren sollten</title>
+<link>https://defygroup.ai/blog/de/ai-workflow-automation-small-business-marketing/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/de/ai-workflow-automation-small-business-marketing/</guid>
+<description>KI-Workflow-Automatisierung im KMU-Marketing: was Sie zuerst automatisieren, wo ein Mensch freigeben muss und wie Sie einen Workflow in einer Woche einrichten.</description>
+<category>Wachstum für KMU</category>
+<dc:creator>Kaitlin Khu</dc:creator>
+<pubDate>Wed, 02 Dec 2026 08:09:00 +0800</pubDate>
+</item>
+<item>
+<title>Model Context Protocol im Marketing: KI-Assistenten sicher mit Ihren Daten verbinden</title>
+<link>https://defygroup.ai/blog/de/model-context-protocol-marketing-data/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/de/model-context-protocol-marketing-data/</guid>
+<description>Model Context Protocol im Marketing: wie MCP KI-Assistenten mit Martech-Daten verbindet, welche Risiken es birgt und welche Rechte vor dem Rollout nötig sind.</description>
+<category>KI im Unternehmen</category>
+<dc:creator>Prof. Aleks Farseev</dc:creator>
+<pubDate>Sun, 29 Nov 2026 10:02:00 +0800</pubDate>
+</item>
+<item>
+<title>KI-CRM für kleine Unternehmen: was es wirklich leistet und ob sich ein Wechsel lohnt</title>
+<link>https://defygroup.ai/blog/de/ai-crm-small-business/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/de/ai-crm-small-business/</guid>
+<description>Was ein KI-CRM für KMU wirklich leistet: welche Funktionen Zeit sparen, wo KI-Vertriebsagenten und Lead-Scoring nicht reichen, plus Checkliste vor dem Wechsel.</description>
+<category>Wachstum für KMU</category>
+<dc:creator>Harry Sharpe</dc:creator>
+<pubDate>Thu, 26 Nov 2026 09:55:00 +0800</pubDate>
+</item>
+<item>
+<title>Generative Engine Optimization für Unternehmensmarken: So steuern Sie, was KI über Sie sagt</title>
+<link>https://defygroup.ai/blog/de/generative-engine-optimization-enterprise-brand-accuracy/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/de/generative-engine-optimization-enterprise-brand-accuracy/</guid>
+<description>Generative Engine Optimization für Marken: warum Earned Media KI-Zitate treibt, wie Sie Markenfakten in KI-Antworten prüfen und wer dafür zuständig ist.</description>
+<category>KI im Unternehmen</category>
+<dc:creator>Dr. C. Daniel Onishchenko</dc:creator>
+<pubDate>Mon, 23 Nov 2026 08:48:00 +0800</pubDate>
+</item>
+<item>
+<title>KI im E-Mail-Marketing für kleine Unternehmen: weniger schreiben, besser versenden</title>
+<link>https://defygroup.ai/blog/de/ai-email-marketing-small-business/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/de/ai-email-marketing-small-business/</guid>
+<description>KI im E-Mail-Marketing für KMU: Entwürfe, Betreffzeilen und Segmente mit KI, menschliche Prüfung und Zustellbarkeit im Griff, während KI ins Postfach zieht.</description>
+<category>Wachstum für KMU</category>
+<dc:creator>Kaitlin Khu</dc:creator>
+<pubDate>Fri, 20 Nov 2026 10:41:00 +0800</pubDate>
+</item>
+<item>
+<title>KI-Governance für Marketingteams: eine praxistaugliche Richtlinie, an die sich alle halten</title>
+<link>https://defygroup.ai/blog/de/ai-governance-marketing-teams/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/de/ai-governance-marketing-teams/</guid>
+<description>KI-Governance im Marketing nach dem EU AI Act: eine einseitige Richtlinie zu Freigaben, Kennzeichnung, Daten und Dienstleistern, die im Alltag genutzt wird.</description>
+<category>KI im Unternehmen</category>
+<dc:creator>Kaitlin Khu</dc:creator>
+<pubDate>Tue, 17 Nov 2026 09:34:00 +0800</pubDate>
+</item>
+<item>
+<title>Answer Engine Optimization für kleine Unternehmen: So empfehlen KI-Assistenten Ihr Geschäft</title>
+<link>https://defygroup.ai/blog/de/answer-engine-optimization-small-business/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/de/answer-engine-optimization-small-business/</guid>
+<description>Answer Engine Optimization für KMU: wie ChatGPT und Google AI Overviews lokale Firmen auswählen – und fünf Dinge, die Sie diesen Monat selbst steuern können.</description>
+<category>Wachstum für KMU</category>
+<dc:creator>Prof. Aleks Farseev</dc:creator>
+<pubDate>Sat, 14 Nov 2026 08:27:00 +0800</pubDate>
+</item>
+<item>
+<title>Synthetische Personas in der Zielgruppenforschung von Unternehmen: wo sie helfen und wo sie in die Irre führen</title>
+<link>https://defygroup.ai/blog/de/synthetic-personas-audience-research/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/de/synthetic-personas-audience-research/</guid>
+<description>Synthetische Personas beschleunigen die Zielgruppenforschung, doch neue Studien zeigen, wo sie von echten Menschen abweichen. So validieren Unternehmen sie.</description>
+<category>KI im Unternehmen</category>
+<dc:creator>Dr. C. Daniel Onishchenko</dc:creator>
+<pubDate>Wed, 11 Nov 2026 10:20:00 +0800</pubDate>
+</item>
+<item>
+<title>KI-Leadgenerierung für kleine Unternehmen: mehr Kunden, ohne zum Spam zu werden</title>
+<link>https://defygroup.ai/blog/de/ai-lead-generation-small-business/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/de/ai-lead-generation-small-business/</guid>
+<description>KI-Leadgenerierung hilft KMU, schneller zu antworten und besser zu qualifizieren: wo KI-Vertriebsagenten nützen, wo sie schaden und wie Sie sich schützen.</description>
+<category>Wachstum für KMU</category>
+<dc:creator>Harry Sharpe</dc:creator>
+<pubDate>Sun, 08 Nov 2026 09:13:00 +0800</pubDate>
+</item>
+<item>
+<title>KI-Transformation der Marketingfunktion: Rollen, Skills und das neue Organigramm</title>
+<link>https://defygroup.ai/blog/de/ai-transformation-marketing-roles-skills/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/de/ai-transformation-marketing-roles-skills/</guid>
+<description>KI-Transformation verändert Marketingteams: Was aus Einstiegsjobs wird, welche neuen Rollen und Skills Sie brauchen und wie Weiterbildung wirklich greift.</description>
+<category>KI im Unternehmen</category>
+<dc:creator>Kaitlin Khu</dc:creator>
+<pubDate>Thu, 05 Nov 2026 08:06:00 +0800</pubDate>
+</item>
+<item>
+<title>KI-Kundensegmentierung für kleine Unternehmen – mit den Daten, die Sie schon haben</title>
+<link>https://defygroup.ai/blog/de/ai-customer-segmentation-small-business/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/de/ai-customer-segmentation-small-business/</guid>
+<description>KI-Kundensegmentierung für KMU: Bestellhistorie, E-Mail-Interaktion und Bewertungen, die Sie bereits haben, ergeben an einem Nachmittag nützliche Segmente.</description>
+<category>Wachstum für KMU</category>
+<dc:creator>Dr. C. Daniel Onishchenko</dc:creator>
+<pubDate>Mon, 02 Nov 2026 10:59:00 +0800</pubDate>
+</item>
+<item>
+<title>KI-Mediaeinkauf im Unternehmen: So behalten Sie die Kontrolle über die Blackbox</title>
+<link>https://defygroup.ai/blog/de/ai-media-buying-black-box-control/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/de/ai-media-buying-black-box-control/</guid>
+<description>KI-Mediaeinkauf legt Gebote, Platzierungen und Zielgruppen für Sie fest. Diese Inputs, Leitplanken und Tests kontrollieren Unternehmen weiterhin selbst.</description>
+<category>KI im Unternehmen</category>
+<dc:creator>Harry Sharpe</dc:creator>
+<pubDate>Fri, 30 Oct 2026 09:52:00 +0800</pubDate>
+</item>
+<item>
+<title>KI-Social-Media-Marketing für kleine Teams: Social Search, Serien und menschlich bleiben</title>
+<link>https://defygroup.ai/blog/de/ai-social-media-marketing-small-teams/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/de/ai-social-media-marketing-small-teams/</guid>
+<description>KI-Social-Media-Marketing für kleine Teams: in der Social Search gefunden werden, Kurzvideos als Serie planen und KI nutzen, ohne Reichweite zu verlieren.</description>
+<category>Wachstum für KMU</category>
+<dc:creator>Kaitlin Khu</dc:creator>
+<pubDate>Tue, 27 Oct 2026 08:45:00 +0800</pubDate>
+</item>
+<item>
+<title>Marketing-Mix-Modellierung im KI-Zeitalter: So messen Sie, wenn die Klicks verschwinden</title>
+<link>https://defygroup.ai/blog/de/marketing-mix-modelling-ai-era/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/de/marketing-mix-modelling-ai-era/</guid>
+<description>Marketing-Mix-Modellierung ist zurück, weil KI-Suche und Datenschutz Klicks tilgen. Wie Open-Source-MMM, Inkrementalitätstests und KI zusammenpassen.</description>
+<category>KI im Unternehmen</category>
+<dc:creator>Dr. C. Daniel Onishchenko</dc:creator>
+<pubDate>Sat, 24 Oct 2026 10:38:00 +0800</pubDate>
+</item>
+<item>
+<title>KI-Einsatz in kleinen Unternehmen: Die meisten nutzen KI, wenige haben sie verankert</title>
+<link>https://defygroup.ai/blog/de/ai-adoption-small-business-integration-gap/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/de/ai-adoption-small-business-integration-gap/</guid>
+<description>Der KI-Einsatz in KMU ist hoch, doch nur etwa jede siebte Firma hat KI in Kernabläufe integriert. Warum Zeit statt Budget die Lücke ist – plus 90-Tage-Plan.</description>
+<category>Wachstum für KMU</category>
+<dc:creator>Prof. Aleks Farseev</dc:creator>
+<pubDate>Wed, 21 Oct 2026 09:31:00 +0800</pubDate>
+</item>
+<item>
+<title>KI-Personalisierung im großen Stil, ohne das Vertrauen der Kunden zu verlieren</title>
+<link>https://defygroup.ai/blog/de/ai-personalization-at-scale-trust/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/de/ai-personalization-at-scale-trust/</guid>
+<description>KI-Personalisierung erreicht jeden Kunden, doch Vertrauen setzt die Grenze. So skalieren Konzerne mit First-Party-Daten, Einwilligung, Leitplanken und Tests.</description>
+<category>KI im Unternehmen</category>
+<dc:creator>Dr. C. Daniel Onishchenko</dc:creator>
+<pubDate>Sun, 18 Oct 2026 08:24:00 +0800</pubDate>
+</item>
+<item>
+<title>Braucht Ihr kleines Unternehmen einen KI-Chatbot für die Website?</title>
+<link>https://defygroup.ai/blog/de/ai-chatbot-for-small-business-website/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/de/ai-chatbot-for-small-business-website/</guid>
+<description>Ein KI-Chatbot für die Website beantwortet FAQs, nimmt Buchungen an und qualifiziert Leads. Wann er KMU hilft, wann er schadet und wie Sie ihn einrichten.</description>
+<category>Wachstum für KMU</category>
+<dc:creator>Kaitlin Khu</dc:creator>
+<pubDate>Thu, 15 Oct 2026 10:17:00 +0800</pubDate>
+</item>
+<item>
+<title>KI-Vertriebsagenten im B2B: die Übergabe zwischen Marketing und Vertrieb neu aufbauen</title>
+<link>https://defygroup.ai/blog/de/ai-sales-agents-b2b-marketing-handoff/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/de/ai-sales-agents-b2b-marketing-handoff/</guid>
+<description>KI-Vertriebsagenten recherchieren, fassen nach und qualifizieren, doch Käufer prüfen KI-Antworten mit Menschen. So bauen Sie die B2B-Übergabe neu auf.</description>
+<category>KI im Unternehmen</category>
+<dc:creator>Harry Sharpe</dc:creator>
+<pubDate>Mon, 12 Oct 2026 09:10:00 +0800</pubDate>
+</item>
+<item>
+<title>So messen Sie den KI-ROI im Marketing kleiner Unternehmen</title>
+<link>https://defygroup.ai/blog/de/ai-marketing-roi-small-business/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/de/ai-marketing-roi-small-business/</guid>
+<description>So messen Sie den KI-ROI im Marketing kleiner Unternehmen: Ausgangsbasis festlegen, Zeitersparnis, Kosten pro Ergebnis und Umsatzsignale erfassen.</description>
+<category>Wachstum für KMU</category>
+<dc:creator>Dr. C. Daniel Onishchenko</dc:creator>
+<pubDate>Fri, 09 Oct 2026 08:03:00 +0800</pubDate>
+</item>
+<item>
+<title>Brand Safety und KI-Kennzeichnung: Was Marketingverantwortliche im Konzern wissen müssen</title>
+<link>https://defygroup.ai/blog/de/ai-content-labelling-brand-safety/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/de/ai-content-labelling-brand-safety/</guid>
+<description>Brand Safety mit KI heißt: eigene KI-Inhalte kennzeichnen und sich vor Deepfakes schützen. Was EU AI Act, Google, IAB und C2PA für Konzernteams bedeuten.</description>
+<category>KI im Unternehmen</category>
+<dc:creator>Kaitlin Khu</dc:creator>
+<pubDate>Tue, 06 Oct 2026 10:56:00 +0800</pubDate>
+</item>
+<item>
+<title>KI-Werbung für kleine Unternehmen: Performance Max und Advantage+ mit kleinem Budget zum Laufen bringen</title>
+<link>https://defygroup.ai/blog/de/ai-ads-small-business-performance-max-advantage-plus/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/de/ai-ads-small-business-performance-max-advantage-plus/</guid>
+<description>KI-Werbung wie Performance Max und Meta Advantage+ funktioniert auch mit kleinem Budget. So setzen Sie Ziel, Budget, Kreation und Tracking richtig auf.</description>
+<category>Wachstum für KMU</category>
+<dc:creator>Harry Sharpe</dc:creator>
+<pubDate>Sat, 03 Oct 2026 09:49:00 +0800</pubDate>
+</item>
+<item>
+<title>KI-Creative-Testing im Konzernmaßstab: vortesten, bevor Sie Budget ausgeben</title>
+<link>https://defygroup.ai/blog/de/ai-creative-testing-pre-testing-scale/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/de/ai-creative-testing-pre-testing-scale/</guid>
+<description>KI-Creative-Testing bewertet Hunderte Anzeigen vor dem Mediaeinsatz. Wie genau es ist, wo Attention-Modelle schwächeln und wie Sie ein Programm aufsetzen.</description>
+<category>KI im Unternehmen</category>
+<dc:creator>Dr. C. Daniel Onishchenko</dc:creator>
+<pubDate>Wed, 30 Sep 2026 08:42:00 +0800</pubDate>
+</item>
+<item>
+<title>KI-Marketing-Tools für kleine Unternehmen: ein schlanker Stack, der sich selbst bezahlt</title>
+<link>https://defygroup.ai/blog/de/ai-marketing-tools-small-business-lean-stack/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/de/ai-marketing-tools-small-business-lean-stack/</guid>
+<description>Welche KI-Marketing-Tools braucht ein KMU? Vier oder fünf nach Aufgabe wählen, kostenlos testen, die Monatsrechnung deckeln und verbinden, was bleibt.</description>
+<category>Wachstum für KMU</category>
+<dc:creator>Kaitlin Khu</dc:creator>
+<pubDate>Sun, 27 Sep 2026 10:35:00 +0800</pubDate>
+</item>
+<item>
+<title>Agentic AI im Konzernmarketing: ein Betriebsmodell für KI-Agenten und Menschen</title>
+<link>https://defygroup.ai/blog/de/agentic-ai-enterprise-marketing-operating-model/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/de/agentic-ai-enterprise-marketing-operating-model/</guid>
+<description>Agentic AI wechselt im Marketing vom Pilot in den Betrieb. Ein Betriebsmodell für Rollen, Freigaben, Prüfaufwand und Kennzahlen, die den Nutzen belegen.</description>
+<category>KI im Unternehmen</category>
+<dc:creator>Prof. Aleks Farseev</dc:creator>
+<pubDate>Thu, 24 Sep 2026 09:28:00 +0800</pubDate>
+</item>
+<item>
+<title>KI-Content-Erstellung für kleine Unternehmen, ohne wie alle anderen zu klingen</title>
+<link>https://defygroup.ai/blog/de/ai-content-creation-small-business-without-generic/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/de/ai-content-creation-small-business-without-generic/</guid>
+<description>KI-Content lässt kleine Unternehmen gleich klingen. Mit Stilleitfaden, echter Kundensprache und konsequentem Redigieren bleiben Sie unverwechselbar.</description>
+<category>Wachstum für KMU</category>
+<dc:creator>Harry Sharpe</dc:creator>
+<pubDate>Mon, 21 Sep 2026 08:21:00 +0800</pubDate>
+</item>
+<item>
+<title>Claude fürs Marketing, ChatGPT oder Gemini? KI-Assistenten für Marketingteams im Konzern auswählen</title>
+<link>https://defygroup.ai/blog/de/chatgpt-claude-gemini-enterprise-marketing-teams/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/de/chatgpt-claude-gemini-enterprise-marketing-teams/</guid>
+<description>Claude fürs Marketing, ChatGPT oder Gemini? Wie Marketingteams im Konzern KI-Assistenten nach Workflow, Datenzugriff, Admin-Kontrollen und Konnektoren bewerten.</description>
+<category>KI im Unternehmen</category>
+<dc:creator>Prof. Aleks Farseev</dc:creator>
+<pubDate>Fri, 18 Sep 2026 10:14:00 +0800</pubDate>
+</item>
+<item>
+<title>Eine KI-Marketing-Strategie für kleine Unternehmen: der 90-Tage-Plan</title>
+<link>https://defygroup.ai/blog/de/ai-marketing-strategy-small-business-90-days/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/de/ai-marketing-strategy-small-business-90-days/</guid>
+<description>KI-Marketing-Strategie für KMU in 90 Tagen: Zeitfresser erfassen, zwei Workflows automatisieren, Budget klein halten und an einer echten Ausgangsbasis messen.</description>
+<category>Wachstum für KMU</category>
+<dc:creator>Prof. Aleks Farseev</dc:creator>
+<pubDate>Tue, 15 Sep 2026 09:07:00 +0800</pubDate>
+</item>
 <item>
 <title>Was in der Agentur automatisieren: drei Fragen, die Sie zuerst beantworten sollten</title>
 <link>https://defygroup.ai/blog/de/before-you-automate-three-questions-agencies/</link>

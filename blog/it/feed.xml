@@ -1,12 +1,282 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:dc="http://purl.org/dc/elements/1.1/">
 <channel>
 <title>Defy — Il Defy Journal</title>
 <link>https://defygroup.ai/blog/it/</link>
 <description>Appunti dal campo sull'economia delle agenzie, sull'adozione dell'AI e sull'arte dell'insight, scritti per le agenzie indipendenti, i team in-house e chiunque sia stanco di essere surclassato dai grandi network.</description>
 <language>it</language>
-<lastBuildDate>Tue, 20 Oct 2026 12:00:00 +0800</lastBuildDate>
+<lastBuildDate>Fri, 11 Dec 2026 08:30:00 +0800</lastBuildDate>
 <atom:link href="https://defygroup.ai/blog/it/feed.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Ricerca zero click: come i team aziendali dovrebbero leggere i clic da AI Overview e AI Mode</title>
+<link>https://defygroup.ai/blog/it/ai-overviews-zero-click-search-console/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/it/ai-overviews-zero-click-search-console/</guid>
+<description>Search Console ora mostra clic e CTR da AI Overview e AI Mode. Come leggere i dati nell&#39;era della ricerca zero click e come presentarli al board.</description>
+<category>IA in azienda</category>
+<dc:creator>Dr. C. Daniel Onishchenko</dc:creator>
+<pubDate>Fri, 11 Dec 2026 08:30:00 +0800</pubDate>
+</item>
+<item>
+<title>Gli agenti di shopping AI iniziano a comprare dai piccoli negozi online. Il tuo è pronto?</title>
+<link>https://defygroup.ai/blog/it/prepare-small-online-store-ai-shopping-agents/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/it/prepare-small-online-store-ai-shopping-agents/</guid>
+<description>Gli agenti di shopping AI hanno pesato su un quarto delle vendite della Cyber Week 2026. Cosa sistemare in un piccolo e-commerce: dati, policy, checkout.</description>
+<category>Crescita delle PMI</category>
+<dc:creator>Harry Sharpe</dc:creator>
+<pubDate>Tue, 08 Dec 2026 10:23:00 +0800</pubDate>
+</item>
+<item>
+<title>AI aziendale nel marketing: perché la spesa vola mentre così pochi vedono ritorni</title>
+<link>https://defygroup.ai/blog/it/enterprise-ai-marketing-returns-gap/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/it/enterprise-ai-marketing-returns-gap/</guid>
+<description>Nel 2026 l&#39;AI aziendale è costata circa 177 miliardi di dollari, ma poche imprese la legano al conto economico. Perché il marketing è indietro.</description>
+<category>IA in azienda</category>
+<dc:creator>Prof. Aleks Farseev</dc:creator>
+<pubDate>Sat, 05 Dec 2026 09:16:00 +0800</pubDate>
+</item>
+<item>
+<title>Automazione dei workflow con l&#39;AI nel marketing delle piccole imprese: che cosa automatizzare per primo</title>
+<link>https://defygroup.ai/blog/it/ai-workflow-automation-small-business-marketing/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/it/ai-workflow-automation-small-business-marketing/</guid>
+<description>Automazione dei workflow con l&#39;AI per il marketing delle PMI: cosa automatizzare per primo, dove serve un&#39;approvazione e come partire in una settimana.</description>
+<category>Crescita delle PMI</category>
+<dc:creator>Kaitlin Khu</dc:creator>
+<pubDate>Wed, 02 Dec 2026 08:09:00 +0800</pubDate>
+</item>
+<item>
+<title>Model Context Protocol per il marketing: collegare in sicurezza gli assistenti AI ai tuoi dati</title>
+<link>https://defygroup.ai/blog/it/model-context-protocol-marketing-data/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/it/model-context-protocol-marketing-data/</guid>
+<description>Cosa significa il Model Context Protocol per il marketing: come MCP collega gli assistenti AI ai dati martech, i rischi e i permessi da fissare prima.</description>
+<category>IA in azienda</category>
+<dc:creator>Prof. Aleks Farseev</dc:creator>
+<pubDate>Sun, 29 Nov 2026 10:02:00 +0800</pubDate>
+</item>
+<item>
+<title>CRM con AI per le piccole imprese: che cosa fa davvero e se conviene cambiare</title>
+<link>https://defygroup.ai/blog/it/ai-crm-small-business/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/it/ai-crm-small-business/</guid>
+<description>Che cosa fa davvero un CRM con AI per una piccola impresa: le funzioni che fanno risparmiare tempo, i limiti di agenti e lead scoring e una checklist.</description>
+<category>Crescita delle PMI</category>
+<dc:creator>Harry Sharpe</dc:creator>
+<pubDate>Thu, 26 Nov 2026 09:55:00 +0800</pubDate>
+</item>
+<item>
+<title>Generative engine optimization per i grandi brand: gestire ciò che l&#39;AI dice di te</title>
+<link>https://defygroup.ai/blog/it/generative-engine-optimization-enterprise-brand-accuracy/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/it/generative-engine-optimization-enterprise-brand-accuracy/</guid>
+<description>Generative engine optimization per grandi brand: perché l&#39;earned media guida le citazioni AI, come verificare l&#39;accuratezza del brand e chi ne risponde.</description>
+<category>IA in azienda</category>
+<dc:creator>Dr. C. Daniel Onishchenko</dc:creator>
+<pubDate>Mon, 23 Nov 2026 08:48:00 +0800</pubDate>
+</item>
+<item>
+<title>Email marketing con l&#39;AI per le piccole imprese: scrivi meno, invia meglio</title>
+<link>https://defygroup.ai/blog/it/ai-email-marketing-small-business/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/it/ai-email-marketing-small-business/</guid>
+<description>Email marketing con l&#39;AI per piccole imprese: usa l&#39;AI per bozze, oggetti e segmenti, tieni un controllo umano e cura la deliverability con l&#39;AI nella casella.</description>
+<category>Crescita delle PMI</category>
+<dc:creator>Kaitlin Khu</dc:creator>
+<pubDate>Fri, 20 Nov 2026 10:41:00 +0800</pubDate>
+</item>
+<item>
+<title>AI governance per i team marketing: una policy pratica che le persone rispettano davvero</title>
+<link>https://defygroup.ai/blog/it/ai-governance-marketing-teams/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/it/ai-governance-marketing-teams/</guid>
+<description>AI governance per il marketing dopo l&#39;AI Act europeo: una policy di una pagina su approvazioni, trasparenza, dati e fornitori che le persone useranno davvero.</description>
+<category>IA in azienda</category>
+<dc:creator>Kaitlin Khu</dc:creator>
+<pubDate>Tue, 17 Nov 2026 09:34:00 +0800</pubDate>
+</item>
+<item>
+<title>Answer engine optimization per le piccole imprese: come farsi consigliare dagli assistenti AI</title>
+<link>https://defygroup.ai/blog/it/answer-engine-optimization-small-business/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/it/answer-engine-optimization-small-business/</guid>
+<description>Answer engine optimization per piccole imprese: come ChatGPT e le AI Overview di Google scelgono le attività locali e le cinque leve da usare questo mese.</description>
+<category>Crescita delle PMI</category>
+<dc:creator>Prof. Aleks Farseev</dc:creator>
+<pubDate>Sat, 14 Nov 2026 08:27:00 +0800</pubDate>
+</item>
+<item>
+<title>Persone sintetiche nella ricerca sul pubblico in azienda: dove aiutano e dove ingannano</title>
+<link>https://defygroup.ai/blog/it/synthetic-personas-audience-research/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/it/synthetic-personas-audience-research/</guid>
+<description>Le persone sintetiche velocizzano la ricerca sul pubblico, ma nuovi studi mostrano dove divergono dalle persone reali. Come validarle e governarle in azienda.</description>
+<category>IA in azienda</category>
+<dc:creator>Dr. C. Daniel Onishchenko</dc:creator>
+<pubDate>Wed, 11 Nov 2026 10:20:00 +0800</pubDate>
+</item>
+<item>
+<title>Lead generation con l&#39;AI per le piccole imprese: più clienti, senza diventare spam</title>
+<link>https://defygroup.ai/blog/it/ai-lead-generation-small-business/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/it/ai-lead-generation-small-business/</guid>
+<description>La lead generation con l&#39;AI aiuta una piccola impresa a rispondere prima e qualificare meglio. Dove gli agenti AI aiutano, dove nuocciono e come proteggerti.</description>
+<category>Crescita delle PMI</category>
+<dc:creator>Harry Sharpe</dc:creator>
+<pubDate>Sun, 08 Nov 2026 09:13:00 +0800</pubDate>
+</item>
+<item>
+<title>Trasformazione AI della funzione marketing: ruoli, competenze e il nuovo organigramma</title>
+<link>https://defygroup.ai/blog/it/ai-transformation-marketing-roles-skills/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/it/ai-transformation-marketing-roles-skills/</guid>
+<description>La trasformazione AI sta ridisegnando i team marketing: che fine fanno i ruoli junior, quali nuovi ruoli e competenze servono e come fare upskilling che duri.</description>
+<category>IA in azienda</category>
+<dc:creator>Kaitlin Khu</dc:creator>
+<pubDate>Thu, 05 Nov 2026 08:06:00 +0800</pubDate>
+</item>
+<item>
+<title>Segmentazione dei clienti con l&#39;AI per le piccole imprese, con i dati che hai già</title>
+<link>https://defygroup.ai/blog/it/ai-customer-segmentation-small-business/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/it/ai-customer-segmentation-small-business/</guid>
+<description>Segmentazione clienti con l&#39;AI per piccole imprese: usa storico ordini, dati email e recensioni che hai già per creare segmenti utili in un pomeriggio.</description>
+<category>Crescita delle PMI</category>
+<dc:creator>Dr. C. Daniel Onishchenko</dc:creator>
+<pubDate>Mon, 02 Nov 2026 10:59:00 +0800</pubDate>
+</item>
+<item>
+<title>Media buying con l&#39;AI in azienda: come tenere il controllo della black box</title>
+<link>https://defygroup.ai/blog/it/ai-media-buying-black-box-control/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/it/ai-media-buying-black-box-control/</guid>
+<description>Il media buying con l&#39;AI decide offerte, posizionamenti e pubblico al posto tuo. Ecco input, regole e test che i team aziendali controllano ancora.</description>
+<category>IA in azienda</category>
+<dc:creator>Harry Sharpe</dc:creator>
+<pubDate>Fri, 30 Oct 2026 09:52:00 +0800</pubDate>
+</item>
+<item>
+<title>Social media marketing con AI per piccoli team: ricerca sui social, serie e autenticità</title>
+<link>https://defygroup.ai/blog/it/ai-social-media-marketing-small-teams/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/it/ai-social-media-marketing-small-teams/</guid>
+<description>Social media marketing con AI per piccoli team: farsi trovare nella ricerca sui social, video brevi in serie e AI senza perdere copertura su Instagram.</description>
+<category>Crescita delle PMI</category>
+<dc:creator>Kaitlin Khu</dc:creator>
+<pubDate>Tue, 27 Oct 2026 08:45:00 +0800</pubDate>
+</item>
+<item>
+<title>Marketing mix modelling nell&#39;era dell&#39;AI: come misurare quando i clic scompaiono</title>
+<link>https://defygroup.ai/blog/it/marketing-mix-modelling-ai-era/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/it/marketing-mix-modelling-ai-era/</guid>
+<description>Il marketing mix modelling torna centrale mentre ricerca AI e privacy cancellano i clic. Come unire MMM open source, test di incrementalità e AI in un sistema.</description>
+<category>IA in azienda</category>
+<dc:creator>Dr. C. Daniel Onishchenko</dc:creator>
+<pubDate>Sat, 24 Oct 2026 10:38:00 +0800</pubDate>
+</item>
+<item>
+<title>Adozione dell&#39;AI nelle piccole imprese: quasi tutti la usano, pochi l&#39;hanno integrata</title>
+<link>https://defygroup.ai/blog/it/ai-adoption-small-business-integration-gap/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/it/ai-adoption-small-business-integration-gap/</guid>
+<description>L&#39;adozione dell&#39;AI nelle piccole imprese è alta, ma solo una su sette l&#39;ha integrata nel lavoro. Il limite è il tempo, non il budget. Un piano in 90 giorni.</description>
+<category>Crescita delle PMI</category>
+<dc:creator>Prof. Aleks Farseev</dc:creator>
+<pubDate>Wed, 21 Oct 2026 09:31:00 +0800</pubDate>
+</item>
+<item>
+<title>Personalizzazione con AI su larga scala senza perdere la fiducia dei clienti</title>
+<link>https://defygroup.ai/blog/it/ai-personalization-at-scale-trust/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/it/ai-personalization-at-scale-trust/</guid>
+<description>La personalizzazione con AI può raggiungere ogni cliente, ma il limite è la fiducia. Come scalarla con dati di prima parte, consenso, regole chiare e test.</description>
+<category>IA in azienda</category>
+<dc:creator>Dr. C. Daniel Onishchenko</dc:creator>
+<pubDate>Sun, 18 Oct 2026 08:24:00 +0800</pubDate>
+</item>
+<item>
+<title>La tua piccola impresa ha bisogno di un chatbot AI per il sito web?</title>
+<link>https://defygroup.ai/blog/it/ai-chatbot-for-small-business-website/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/it/ai-chatbot-for-small-business-website/</guid>
+<description>Un chatbot AI per il sito web risponde alle FAQ, prende prenotazioni e qualifica i lead. Quando aiuta una piccola impresa, quando nuoce e come configurarlo.</description>
+<category>Crescita delle PMI</category>
+<dc:creator>Kaitlin Khu</dc:creator>
+<pubDate>Thu, 15 Oct 2026 10:17:00 +0800</pubDate>
+</item>
+<item>
+<title>Agenti di vendita AI nel B2B: ricostruire il passaggio di consegne tra marketing e vendite</title>
+<link>https://defygroup.ai/blog/it/ai-sales-agents-b2b-marketing-handoff/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/it/ai-sales-agents-b2b-marketing-handoff/</guid>
+<description>Gli agenti di vendita AI fanno ricerche, follow-up e qualificazione, ma i buyer verificano le risposte dell&#39;AI con persone. Come ricostruire il passaggio B2B.</description>
+<category>IA in azienda</category>
+<dc:creator>Harry Sharpe</dc:creator>
+<pubDate>Mon, 12 Oct 2026 09:10:00 +0800</pubDate>
+</item>
+<item>
+<title>Come misurare il ROI dell&#39;AI nel marketing di una piccola impresa</title>
+<link>https://defygroup.ai/blog/it/ai-marketing-roi-small-business/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/it/ai-marketing-roi-small-business/</guid>
+<description>Come misurare il ROI dell&#39;AI nel marketing di una piccola impresa: fissa una base, monitora tempo risparmiato, costo per output e segnali di fatturato.</description>
+<category>Crescita delle PMI</category>
+<dc:creator>Dr. C. Daniel Onishchenko</dc:creator>
+<pubDate>Fri, 09 Oct 2026 08:03:00 +0800</pubDate>
+</item>
+<item>
+<title>Brand safety e AI ed etichettatura dei contenuti: che cosa devono sapere i marketer delle grandi aziende</title>
+<link>https://defygroup.ai/blog/it/ai-content-labelling-brand-safety/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/it/ai-content-labelling-brand-safety/</guid>
+<description>Oggi la brand safety nell&#39;era dell&#39;AI significa etichettare i propri contenuti AI e difendersi dai deepfake. Che cosa comportano AI Act, Google, IAB e C2PA.</description>
+<category>IA in azienda</category>
+<dc:creator>Kaitlin Khu</dc:creator>
+<pubDate>Tue, 06 Oct 2026 10:56:00 +0800</pubDate>
+</item>
+<item>
+<title>Annunci AI per le piccole imprese: far funzionare Performance Max e Advantage+ con un budget ridotto</title>
+<link>https://defygroup.ai/blog/it/ai-ads-small-business-performance-max-advantage-plus/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/it/ai-ads-small-business-performance-max-advantage-plus/</guid>
+<description>Gli annunci AI come Performance Max e Meta Advantage+ funzionano anche con budget ridotti. Come impostare obiettivo, budget, creatività e tracciamento.</description>
+<category>Crescita delle PMI</category>
+<dc:creator>Harry Sharpe</dc:creator>
+<pubDate>Sat, 03 Oct 2026 09:49:00 +0800</pubDate>
+</item>
+<item>
+<title>Test creativi con AI su scala aziendale: fai il pre-test prima di spendere</title>
+<link>https://defygroup.ai/blog/it/ai-creative-testing-pre-testing-scale/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/it/ai-creative-testing-pre-testing-scale/</guid>
+<description>I test creativi con AI valutano centinaia di annunci prima della spesa media. Quanto sono accurati, dove i modelli di attenzione falliscono e come impostarli.</description>
+<category>IA in azienda</category>
+<dc:creator>Dr. C. Daniel Onishchenko</dc:creator>
+<pubDate>Wed, 30 Sep 2026 08:42:00 +0800</pubDate>
+</item>
+<item>
+<title>Strumenti di marketing AI per le piccole imprese: uno stack snello che si ripaga da solo</title>
+<link>https://defygroup.ai/blog/it/ai-marketing-tools-small-business-lean-stack/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/it/ai-marketing-tools-small-business-lean-stack/</guid>
+<description>Di quali strumenti di marketing AI ha bisogno una piccola impresa? Scegline quattro o cinque per compito, parti dai piani gratuiti, fissa un tetto alla spesa.</description>
+<category>Crescita delle PMI</category>
+<dc:creator>Kaitlin Khu</dc:creator>
+<pubDate>Sun, 27 Sep 2026 10:35:00 +0800</pubDate>
+</item>
+<item>
+<title>AI agentica nel marketing aziendale: un modello operativo per agenti e persone</title>
+<link>https://defygroup.ai/blog/it/agentic-ai-enterprise-marketing-operating-model/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/it/agentic-ai-enterprise-marketing-operating-model/</guid>
+<description>L&#39;AI agentica passa dal pilota alla produzione nel marketing. Un modello operativo per ruoli, approvazioni, costo della supervisione e metriche che contano.</description>
+<category>IA in azienda</category>
+<dc:creator>Prof. Aleks Farseev</dc:creator>
+<pubDate>Thu, 24 Sep 2026 09:28:00 +0800</pubDate>
+</item>
+<item>
+<title>Creazione di contenuti con AI per le piccole imprese, senza suonare come tutti gli altri</title>
+<link>https://defygroup.ai/blog/it/ai-content-creation-small-business-without-generic/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/it/ai-content-creation-small-business-without-generic/</guid>
+<description>La creazione di contenuti con AI fa sembrare tutte uguali le piccole imprese. Servono una guida al tono, le parole dei clienti, un editing deciso e dei limiti.</description>
+<category>Crescita delle PMI</category>
+<dc:creator>Harry Sharpe</dc:creator>
+<pubDate>Mon, 21 Sep 2026 08:21:00 +0800</pubDate>
+</item>
+<item>
+<title>Claude per il marketing, ChatGPT o Gemini? Come scegliere gli assistenti AI per i team aziendali</title>
+<link>https://defygroup.ai/blog/it/chatgpt-claude-gemini-enterprise-marketing-teams/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/it/chatgpt-claude-gemini-enterprise-marketing-teams/</guid>
+<description>Claude per il marketing, ChatGPT o Gemini? Come i team marketing delle grandi aziende devono valutare gli assistenti AI: flussi, dati, controlli e connettori.</description>
+<category>IA in azienda</category>
+<dc:creator>Prof. Aleks Farseev</dc:creator>
+<pubDate>Fri, 18 Sep 2026 10:14:00 +0800</pubDate>
+</item>
+<item>
+<title>Strategia di marketing AI per le piccole imprese: un piano in 90 giorni</title>
+<link>https://defygroup.ai/blog/it/ai-marketing-strategy-small-business-90-days/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/it/ai-marketing-strategy-small-business-90-days/</guid>
+<description>Una strategia di marketing AI in 90 giorni: misura dove va il tempo del titolare, automatizza due flussi di lavoro, spendi poco e confronta con una base reale.</description>
+<category>Crescita delle PMI</category>
+<dc:creator>Prof. Aleks Farseev</dc:creator>
+<pubDate>Tue, 15 Sep 2026 09:07:00 +0800</pubDate>
+</item>
 <item>
 <title>Cosa automatizzare in agenzia: tre domande a cui rispondere prima</title>
 <link>https://defygroup.ai/blog/it/before-you-automate-three-questions-agencies/</link>

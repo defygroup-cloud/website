@@ -1,12 +1,282 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:dc="http://purl.org/dc/elements/1.1/">
 <channel>
 <title>Defy — วารสาร Defy</title>
 <link>https://defygroup.ai/blog/th/</link>
 <description>บันทึกภาคสนามเรื่องเศรษฐศาสตร์เอเจนซี การนำ AI มาใช้ และศิลปะของการสร้างอินไซต์ สำหรับเอเจนซีอิสระ ทีมอินเฮาส์ และทุกคนที่เบื่อตกเป็นรองเครือเอเจนซียักษ์ใหญ่</description>
 <language>th</language>
-<lastBuildDate>Tue, 20 Oct 2026 12:00:00 +0800</lastBuildDate>
+<lastBuildDate>Fri, 11 Dec 2026 08:30:00 +0800</lastBuildDate>
 <atom:link href="https://defygroup.ai/blog/th/feed.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Zero-click search: ทีมองค์กรควรอ่านคลิกจาก AI Overview และ AI Mode อย่างไร</title>
+<link>https://defygroup.ai/blog/th/ai-overviews-zero-click-search-console/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/th/ai-overviews-zero-click-search-console/</guid>
+<description>Search Console แสดงคลิกและ CTR จาก AI Overviews และ AI Mode แล้ว วิธีอ่านข้อมูลในยุค zero-click search และวิธีรายงานต่อคณะกรรมการ</description>
+<category>AI สำหรับองค์กร</category>
+<dc:creator>Dr. C. Daniel Onishchenko</dc:creator>
+<pubDate>Fri, 11 Dec 2026 08:30:00 +0800</pubDate>
+</item>
+<item>
+<title>AI shopping agent เริ่มซื้อของจากร้านออนไลน์ขนาดเล็กแล้ว ร้านของคุณพร้อมหรือยัง?</title>
+<link>https://defygroup.ai/blog/th/prepare-small-online-store-ai-shopping-agents/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/th/prepare-small-online-store-ai-shopping-agents/</guid>
+<description>AI shopping agent มีส่วนกับยอดขายออนไลน์ราวหนึ่งในสี่ช่วง Cyber Week 2026 ร้านออนไลน์ขนาดเล็กควรแก้อะไรตอนนี้: ข้อมูลสินค้า นโยบาย มาร์กอัป และการชำระเงิน</description>
+<category>การเติบโตของ SME</category>
+<dc:creator>Harry Sharpe</dc:creator>
+<pubDate>Tue, 08 Dec 2026 10:23:00 +0800</pubDate>
+</item>
+<item>
+<title>AI สำหรับองค์กรในงานการตลาด: ทำไมการใช้จ่ายพุ่งสูง แต่มีน้อยรายที่เห็นผลตอบแทน</title>
+<link>https://defygroup.ai/blog/th/enterprise-ai-marketing-returns-gap/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/th/enterprise-ai-marketing-returns-gap/</guid>
+<description>การใช้จ่ายด้าน AI ขององค์กรแตะราว $177 พันล้านในปี 2026 แต่น้อยบริษัทที่โยงกับงบกำไรขาดทุนได้ ทำไมผลตอบแทนในฝ่ายการตลาดตามไม่ทัน และจะแก้อย่างไร</description>
+<category>AI สำหรับองค์กร</category>
+<dc:creator>Prof. Aleks Farseev</dc:creator>
+<pubDate>Sat, 05 Dec 2026 09:16:00 +0800</pubDate>
+</item>
+<item>
+<title>ระบบอัตโนมัติด้วย AI สำหรับการตลาดธุรกิจขนาดเล็ก: ควรทำอะไรให้อัตโนมัติก่อน</title>
+<link>https://defygroup.ai/blog/th/ai-workflow-automation-small-business-marketing/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/th/ai-workflow-automation-small-business-marketing/</guid>
+<description>ระบบอัตโนมัติด้วย AI สำหรับการตลาดธุรกิจขนาดเล็ก: ควรเริ่มทำอะไรก่อน ตรงไหนต้องมีคนอนุมัติ และจะตั้งเวิร์กโฟลว์แรกให้เสร็จในหนึ่งสัปดาห์ได้อย่างไร</description>
+<category>การเติบโตของ SME</category>
+<dc:creator>Kaitlin Khu</dc:creator>
+<pubDate>Wed, 02 Dec 2026 08:09:00 +0800</pubDate>
+</item>
+<item>
+<title>Model Context Protocol (MCP) สำหรับการตลาด: เชื่อมผู้ช่วย AI เข้ากับข้อมูลของคุณอย่างปลอดภัย</title>
+<link>https://defygroup.ai/blog/th/model-context-protocol-marketing-data/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/th/model-context-protocol-marketing-data/</guid>
+<description>Model Context Protocol มีความหมายอย่างไรต่อทีมการตลาด: MCP เชื่อมผู้ช่วย AI กับข้อมูล martech อย่างไร มีความเสี่ยงอะไร และต้องตั้งสิทธิ์อะไรก่อนเปิดใช้</description>
+<category>AI สำหรับองค์กร</category>
+<dc:creator>Prof. Aleks Farseev</dc:creator>
+<pubDate>Sun, 29 Nov 2026 10:02:00 +0800</pubDate>
+</item>
+<item>
+<title>AI CRM สำหรับธุรกิจขนาดเล็ก: ทำอะไรได้จริง และควรเปลี่ยนมาใช้หรือไม่</title>
+<link>https://defygroup.ai/blog/th/ai-crm-small-business/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/th/ai-crm-small-business/</guid>
+<description>AI CRM ทำอะไรให้ธุรกิจขนาดเล็กได้จริง: ฟีเจอร์ไหนประหยัดเวลา AI sales agent และ lead scoring ยังขาดตรงไหน และเช็กลิสต์ก่อนเปลี่ยนระบบ</description>
+<category>การเติบโตของ SME</category>
+<dc:creator>Harry Sharpe</dc:creator>
+<pubDate>Thu, 26 Nov 2026 09:55:00 +0800</pubDate>
+</item>
+<item>
+<title>Generative engine optimization (GEO) สำหรับแบรนด์องค์กร: จัดการสิ่งที่ AI พูดถึงคุณ</title>
+<link>https://defygroup.ai/blog/th/generative-engine-optimization-enterprise-brand-accuracy/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/th/generative-engine-optimization-enterprise-brand-accuracy/</guid>
+<description>GEO สำหรับแบรนด์องค์กร: ทำไม earned media จึงผลักดันการอ้างอิงใน AI วิธีตรวจความถูกต้องของแบรนด์ในเอนจิน AI ต่าง ๆ และใครควรเป็นเจ้าของงานนี้</description>
+<category>AI สำหรับองค์กร</category>
+<dc:creator>Dr. C. Daniel Onishchenko</dc:creator>
+<pubDate>Mon, 23 Nov 2026 08:48:00 +0800</pubDate>
+</item>
+<item>
+<title>อีเมลมาร์เก็ตติ้งด้วย AI สำหรับธุรกิจขนาดเล็ก: เขียนน้อยลง ส่งได้ดีขึ้น</title>
+<link>https://defygroup.ai/blog/th/ai-email-marketing-small-business/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/th/ai-email-marketing-small-business/</guid>
+<description>อีเมลมาร์เก็ตติ้งด้วย AI สำหรับธุรกิจขนาดเล็ก: ใช้ AI ร่างอีเมล หัวเรื่อง และแบ่งกลุ่ม ให้คนตรวจทาน และทำให้อีเมลถึงกล่องจดหมายในยุคที่ AI อ่านอีเมลแทน</description>
+<category>การเติบโตของ SME</category>
+<dc:creator>Kaitlin Khu</dc:creator>
+<pubDate>Fri, 20 Nov 2026 10:41:00 +0800</pubDate>
+</item>
+<item>
+<title>AI governance สำหรับทีมการตลาด: นโยบายที่ใช้ได้จริงและคนทำตามจริง</title>
+<link>https://defygroup.ai/blog/th/ai-governance-marketing-teams/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/th/ai-governance-marketing-teams/</guid>
+<description>AI governance สำหรับทีมการตลาดหลัง EU AI Act: นโยบายหน้าเดียวที่ครอบคลุมการอนุมัติ การเปิดเผย ข้อมูล และการประเมินผู้ขาย ที่ทีมจะใช้จริง</description>
+<category>AI สำหรับองค์กร</category>
+<dc:creator>Kaitlin Khu</dc:creator>
+<pubDate>Tue, 17 Nov 2026 09:34:00 +0800</pubDate>
+</item>
+<item>
+<title>Answer engine optimization (AEO) สำหรับธุรกิจขนาดเล็ก: ทำอย่างไรให้ผู้ช่วย AI แนะนำคุณ</title>
+<link>https://defygroup.ai/blog/th/answer-engine-optimization-small-business/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/th/answer-engine-optimization-small-business/</guid>
+<description>AEO สำหรับธุรกิจขนาดเล็ก: ChatGPT และ Google AI Overviews เลือกแนะนำธุรกิจท้องถิ่นอย่างไร และห้าสิ่งที่เจ้าของกิจการควบคุมได้ในเดือนนี้</description>
+<category>การเติบโตของ SME</category>
+<dc:creator>Prof. Aleks Farseev</dc:creator>
+<pubDate>Sat, 14 Nov 2026 08:27:00 +0800</pubDate>
+</item>
+<item>
+<title>Synthetic persona ในงานวิจัยกลุ่มเป้าหมายขององค์กร: ช่วยได้ตรงไหน และพาหลงทางตรงไหน</title>
+<link>https://defygroup.ai/blog/th/synthetic-personas-audience-research/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/th/synthetic-personas-audience-research/</guid>
+<description>Synthetic persona ทำให้การวิจัยกลุ่มเป้าหมายเร็วขึ้น แต่งานศึกษาใหม่ชี้ว่ามันคลาดจากคนจริงตรงไหน ทีมองค์กรจะตรวจสอบและกำกับดูแลอย่างไร</description>
+<category>AI สำหรับองค์กร</category>
+<dc:creator>Dr. C. Daniel Onishchenko</dc:creator>
+<pubDate>Wed, 11 Nov 2026 10:20:00 +0800</pubDate>
+</item>
+<item>
+<title>หาลูกค้าด้วย AI สำหรับธุรกิจขนาดเล็ก: ได้ลูกค้ามากขึ้นโดยไม่กลายเป็นสแปม</title>
+<link>https://defygroup.ai/blog/th/ai-lead-generation-small-business/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/th/ai-lead-generation-small-business/</guid>
+<description>การหาลูกค้าด้วย AI ช่วยให้ธุรกิจขนาดเล็กตอบเร็วขึ้นและคัดกรองลีดได้ดีขึ้น AI sales agent ช่วยตรงไหน ย้อนศรตรงไหน และจะปกป้องกล่องอีเมลอย่างไร</description>
+<category>การเติบโตของ SME</category>
+<dc:creator>Harry Sharpe</dc:creator>
+<pubDate>Sun, 08 Nov 2026 09:13:00 +0800</pubDate>
+</item>
+<item>
+<title>AI transformation ของฝ่ายการตลาด: บทบาท ทักษะ และผังองค์กรแบบใหม่</title>
+<link>https://defygroup.ai/blog/th/ai-transformation-marketing-roles-skills/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/th/ai-transformation-marketing-roles-skills/</guid>
+<description>AI transformation กำลังปรับโฉมทีมการตลาด อะไรจะเกิดกับตำแหน่งระดับเริ่มต้น ต้องมีบทบาทและทักษะใหม่อะไร และจะ upskill ทีมอย่างไรให้ได้ผลจริง</description>
+<category>AI สำหรับองค์กร</category>
+<dc:creator>Kaitlin Khu</dc:creator>
+<pubDate>Thu, 05 Nov 2026 08:06:00 +0800</pubDate>
+</item>
+<item>
+<title>แบ่งกลุ่มลูกค้าด้วย AI สำหรับธุรกิจขนาดเล็ก จากข้อมูลที่คุณมีอยู่แล้ว</title>
+<link>https://defygroup.ai/blog/th/ai-customer-segmentation-small-business/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/th/ai-customer-segmentation-small-business/</guid>
+<description>แบ่งกลุ่มลูกค้าด้วย AI สำหรับธุรกิจขนาดเล็ก: ใช้ประวัติคำสั่งซื้อ การมีส่วนร่วมทางอีเมล และรีวิวที่มีอยู่แล้ว สร้างกลุ่มลูกค้าที่ใช้งานได้จริงในบ่ายเดียว</description>
+<category>การเติบโตของ SME</category>
+<dc:creator>Dr. C. Daniel Onishchenko</dc:creator>
+<pubDate>Mon, 02 Nov 2026 10:59:00 +0800</pubDate>
+</item>
+<item>
+<title>การซื้อสื่อด้วย AI ในองค์กร: จะควบคุมกล่องดำได้อย่างไร</title>
+<link>https://defygroup.ai/blog/th/ai-media-buying-black-box-control/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/th/ai-media-buying-black-box-control/</guid>
+<description>การซื้อสื่อด้วย AI กำหนดราคาประมูล ตำแหน่งโฆษณา และกลุ่มเป้าหมายให้คุณแล้ว นี่คืออินพุต กรอบควบคุม และการทดสอบที่ทีมองค์กรยังควบคุมได้</description>
+<category>AI สำหรับองค์กร</category>
+<dc:creator>Harry Sharpe</dc:creator>
+<pubDate>Fri, 30 Oct 2026 09:52:00 +0800</pubDate>
+</item>
+<item>
+<title>การตลาดโซเชียลมีเดียด้วย AI สำหรับทีมเล็ก: Social Search, วิดีโอแบบซีรีส์ และการรักษาความเป็นคน</title>
+<link>https://defygroup.ai/blog/th/ai-social-media-marketing-small-teams/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/th/ai-social-media-marketing-small-teams/</guid>
+<description>การตลาดโซเชียลมีเดียด้วย AI สำหรับทีมเล็ก: ทำให้ถูกค้นเจอใน social search วางแผนวิดีโอสั้นแบบซีรีส์ และใช้ AI โดยไม่เสียการเข้าถึงหรือความไว้ใจบน Instagram</description>
+<category>การเติบโตของ SME</category>
+<dc:creator>Kaitlin Khu</dc:creator>
+<pubDate>Tue, 27 Oct 2026 08:45:00 +0800</pubDate>
+</item>
+<item>
+<title>Marketing Mix Modelling ในยุค AI: จะวัดผลการตลาดอย่างไรเมื่อคลิกหายไป</title>
+<link>https://defygroup.ai/blog/th/marketing-mix-modelling-ai-era/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/th/marketing-mix-modelling-ai-era/</guid>
+<description>Marketing Mix Modelling กลับมาเมื่อ AI search และกฎความเป็นส่วนตัวลบคลิกไป MMM โอเพนซอร์ส การทดสอบ incrementality และ AI รวมเป็นระบบวัดผลเดียวได้อย่างไร</description>
+<category>AI สำหรับองค์กร</category>
+<dc:creator>Dr. C. Daniel Onishchenko</dc:creator>
+<pubDate>Sat, 24 Oct 2026 10:38:00 +0800</pubDate>
+</item>
+<item>
+<title>การนำ AI มาใช้ในธุรกิจขนาดเล็ก: เจ้าของส่วนใหญ่ใช้แล้ว แต่น้อยรายที่ฝังเข้าไปในงานจริง</title>
+<link>https://defygroup.ai/blog/th/ai-adoption-small-business-integration-gap/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/th/ai-adoption-small-business-integration-gap/</guid>
+<description>การนำ AI มาใช้ในธุรกิจขนาดเล็กอยู่ในระดับสูง แต่มีเพียงราวหนึ่งในเจ็ดที่ฝัง AI ไว้ในงานหลัก ทำไมช่องว่างจึงอยู่ที่เวลา ไม่ใช่งบ พร้อมแผน 90 วัน</description>
+<category>การเติบโตของ SME</category>
+<dc:creator>Prof. Aleks Farseev</dc:creator>
+<pubDate>Wed, 21 Oct 2026 09:31:00 +0800</pubDate>
+</item>
+<item>
+<title>AI Personalization ในวงกว้าง โดยไม่สูญเสียความไว้วางใจของลูกค้า</title>
+<link>https://defygroup.ai/blog/th/ai-personalization-at-scale-trust/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/th/ai-personalization-at-scale-trust/</guid>
+<description>AI Personalization เข้าถึงลูกค้าได้ทุกคนแล้ว แต่ความไว้วางใจคือขีดจำกัด ทีมในองค์กรใช้ข้อมูลของตัวเอง ความยินยอม ขอบเขตควบคุม และการทดสอบเพื่อขยายผลอย่างไร</description>
+<category>AI สำหรับองค์กร</category>
+<dc:creator>Dr. C. Daniel Onishchenko</dc:creator>
+<pubDate>Sun, 18 Oct 2026 08:24:00 +0800</pubDate>
+</item>
+<item>
+<title>ธุรกิจขนาดเล็กของคุณต้องมีแชตบอต AI บนเว็บไซต์หรือไม่?</title>
+<link>https://defygroup.ai/blog/th/ai-chatbot-for-small-business-website/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/th/ai-chatbot-for-small-business-website/</guid>
+<description>แชตบอต AI บนเว็บไซต์ช่วยตอบคำถามที่พบบ่อย รับจอง และคัดกรองลีดได้ นี่คือกรณีที่มันช่วยธุรกิจขนาดเล็ก กรณีที่มันทำร้าย และวิธีตั้งค่าให้ถูกต้อง</description>
+<category>การเติบโตของ SME</category>
+<dc:creator>Kaitlin Khu</dc:creator>
+<pubDate>Thu, 15 Oct 2026 10:17:00 +0800</pubDate>
+</item>
+<item>
+<title>เอเจนต์ขาย AI ในธุรกิจ B2B: ออกแบบจุดส่งต่องานระหว่างการตลาดกับการขายใหม่</title>
+<link>https://defygroup.ai/blog/th/ai-sales-agents-b2b-marketing-handoff/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/th/ai-sales-agents-b2b-marketing-handoff/</guid>
+<description>เอเจนต์ขาย AI ช่วยค้นคว้า ติดตาม และคัดกรองลีดได้ แต่ผู้ซื้อยังตรวจคำตอบจาก AI กับคนจริง วิธีออกแบบจุดส่งต่องานระหว่างการตลาดกับการขาย B2B ใหม่</description>
+<category>AI สำหรับองค์กร</category>
+<dc:creator>Harry Sharpe</dc:creator>
+<pubDate>Mon, 12 Oct 2026 09:10:00 +0800</pubDate>
+</item>
+<item>
+<title>วิธีวัด ROI ของ AI ในการตลาดของธุรกิจขนาดเล็ก</title>
+<link>https://defygroup.ai/blog/th/ai-marketing-roi-small-business/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/th/ai-marketing-roi-small-business/</guid>
+<description>วิธีวัด ROI ของ AI ในการตลาดธุรกิจขนาดเล็ก: ตั้งค่าฐาน ติดตามเวลาที่ประหยัดได้ ต้นทุนต่อชิ้นงาน และสัญญาณด้านรายได้ แล้วหลีกเลี่ยงตัวชี้วัดที่ดูดีแต่ไร้ความหมาย</description>
+<category>การเติบโตของ SME</category>
+<dc:creator>Dr. C. Daniel Onishchenko</dc:creator>
+<pubDate>Fri, 09 Oct 2026 08:03:00 +0800</pubDate>
+</item>
+<item>
+<title>ความปลอดภัยของแบรนด์ในยุค AI และการติดป้ายกำกับคอนเทนต์: สิ่งที่นักการตลาดองค์กรต้องรู้</title>
+<link>https://defygroup.ai/blog/th/ai-content-labelling-brand-safety/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/th/ai-content-labelling-brand-safety/</guid>
+<description>ความปลอดภัยของแบรนด์ในยุค AI หมายถึงการติดป้ายกำกับคอนเทนต์ AI ของคุณเองและป้องกันดีปเฟก EU AI Act, Google, IAB และ C2PA มีความหมายอย่างไรต่อทีมในองค์กร</description>
+<category>AI สำหรับองค์กร</category>
+<dc:creator>Kaitlin Khu</dc:creator>
+<pubDate>Tue, 06 Oct 2026 10:56:00 +0800</pubDate>
+</item>
+<item>
+<title>โฆษณา AI สำหรับธุรกิจขนาดเล็ก: ทำให้ Performance Max และ Advantage+ ได้ผลด้วยงบน้อย</title>
+<link>https://defygroup.ai/blog/th/ai-ads-small-business-performance-max-advantage-plus/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/th/ai-ads-small-business-performance-max-advantage-plus/</guid>
+<description>โฆษณา AI อย่าง Performance Max และ Meta Advantage+ ใช้ได้ผลด้วยงบน้อย วิธีตั้งเป้าหมาย งบ ครีเอทีฟ และการติดตามคอนเวอร์ชัน และรู้ว่าเมื่อไรควรเข้าไปแทรกแซง</description>
+<category>การเติบโตของ SME</category>
+<dc:creator>Harry Sharpe</dc:creator>
+<pubDate>Sat, 03 Oct 2026 09:49:00 +0800</pubDate>
+</item>
+<item>
+<title>การทดสอบครีเอทีฟด้วย AI ในระดับองค์กร: พรีเทสต์ก่อนลงเงินซื้อสื่อ</title>
+<link>https://defygroup.ai/blog/th/ai-creative-testing-pre-testing-scale/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/th/ai-creative-testing-pre-testing-scale/</guid>
+<description>การทดสอบครีเอทีฟด้วย AI ให้คะแนนโฆษณาได้หลายร้อยชิ้นก่อนใช้งบสื่อ แม่นยำแค่ไหน โมเดลวัดความสนใจยังขาดตรงไหน และจะออกแบบโปรแกรมทดสอบอย่างไร</description>
+<category>AI สำหรับองค์กร</category>
+<dc:creator>Dr. C. Daniel Onishchenko</dc:creator>
+<pubDate>Wed, 30 Sep 2026 08:42:00 +0800</pubDate>
+</item>
+<item>
+<title>เครื่องมือการตลาด AI สำหรับธุรกิจขนาดเล็ก: ชุดเครื่องมือกะทัดรัดที่คืนทุนได้เอง</title>
+<link>https://defygroup.ai/blog/th/ai-marketing-tools-small-business-lean-stack/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/th/ai-marketing-tools-small-business-lean-stack/</guid>
+<description>ธุรกิจขนาดเล็กต้องใช้เครื่องมือการตลาด AI ตัวไหน? เลือกสี่ถึงห้าตัวตามงาน เริ่มจากแพ็กเกจฟรี ตั้งเพดานค่าใช้จ่ายรายเดือน และเชื่อมเครื่องมือที่เก็บไว้</description>
+<category>การเติบโตของ SME</category>
+<dc:creator>Kaitlin Khu</dc:creator>
+<pubDate>Sun, 27 Sep 2026 10:35:00 +0800</pubDate>
+</item>
+<item>
+<title>Agentic AI ในการตลาดระดับองค์กร: โมเดลการทำงานสำหรับเอเจนต์และคน</title>
+<link>https://defygroup.ai/blog/th/agentic-ai-enterprise-marketing-operating-model/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/th/agentic-ai-enterprise-marketing-operating-model/</guid>
+<description>Agentic AI กำลังขยับจากโครงการนำร่องสู่การใช้งานจริงในฝ่ายการตลาด นี่คือโมเดลการทำงานเรื่องบทบาท การอนุมัติ ต้นทุนการกำกับดูแล และตัวชี้วัดที่พิสูจน์ความคุ้มค่า</description>
+<category>AI สำหรับองค์กร</category>
+<dc:creator>Prof. Aleks Farseev</dc:creator>
+<pubDate>Thu, 24 Sep 2026 09:28:00 +0800</pubDate>
+</item>
+<item>
+<title>สร้างคอนเทนต์ด้วย AI สำหรับธุรกิจขนาดเล็ก โดยไม่ฟังดูเหมือนคนอื่นทั้งตลาด</title>
+<link>https://defygroup.ai/blog/th/ai-content-creation-small-business-without-generic/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/th/ai-content-creation-small-business-without-generic/</guid>
+<description>การสร้างคอนเทนต์ด้วย AI ทำให้ธุรกิจขนาดเล็กฟังดูเหมือนกัน ใช้คู่มือน้ำเสียงแบรนด์ ภาษาจริงของลูกค้า และการแก้อย่างจริงจัง แล้วรู้ว่าอะไรห้ามทำเป็นอัตโนมัติ</description>
+<category>การเติบโตของ SME</category>
+<dc:creator>Harry Sharpe</dc:creator>
+<pubDate>Mon, 21 Sep 2026 08:21:00 +0800</pubDate>
+</item>
+<item>
+<title>Claude สำหรับการตลาด, ChatGPT หรือ Gemini? วิธีเลือกผู้ช่วย AI สำหรับทีมการตลาดในองค์กร</title>
+<link>https://defygroup.ai/blog/th/chatgpt-claude-gemini-enterprise-marketing-teams/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/th/chatgpt-claude-gemini-enterprise-marketing-teams/</guid>
+<description>Claude สำหรับการตลาด, ChatGPT หรือ Gemini? ทีมการตลาดในองค์กรควรประเมินผู้ช่วย AI จากเวิร์กโฟลว์ การเข้าถึงข้อมูล การควบคุมโดยผู้ดูแลระบบ และตัวเชื่อมต่อ</description>
+<category>AI สำหรับองค์กร</category>
+<dc:creator>Prof. Aleks Farseev</dc:creator>
+<pubDate>Fri, 18 Sep 2026 10:14:00 +0800</pubDate>
+</item>
+<item>
+<title>กลยุทธ์การตลาด AI สำหรับธุรกิจขนาดเล็ก: แผนลงมือทำใน 90 วัน</title>
+<link>https://defygroup.ai/blog/th/ai-marketing-strategy-small-business-90-days/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/th/ai-marketing-strategy-small-business-90-days/</guid>
+<description>วางกลยุทธ์การตลาด AI ใน 90 วัน: จดว่าเวลาของเจ้าของหมดไปกับอะไร ทำสองเวิร์กโฟลว์ให้เป็นอัตโนมัติ คุมงบให้เล็ก และวัดผลเทียบกับค่าฐานจริง</description>
+<category>การเติบโตของ SME</category>
+<dc:creator>Prof. Aleks Farseev</dc:creator>
+<pubDate>Tue, 15 Sep 2026 09:07:00 +0800</pubDate>
+</item>
 <item>
 <title>งานใดในเอเจนซีควรทำเป็นอัตโนมัติ: ตอบสามคำถามนี้ก่อน</title>
 <link>https://defygroup.ai/blog/th/before-you-automate-three-questions-agencies/</link>

@@ -1,12 +1,282 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:dc="http://purl.org/dc/elements/1.1/">
 <channel>
 <title>Defy — Defyジャーナル</title>
 <link>https://defygroup.ai/blog/ja/</link>
 <description>エージェンシー経営、AI導入、インサイトづくりの技術をめぐる現場ノート。独立系エージェンシーやインハウスチーム、そして大手ネットワークの物量に圧倒されるのはもう終わりにしたいすべての方へ。</description>
 <language>ja</language>
-<lastBuildDate>Tue, 20 Oct 2026 12:00:00 +0800</lastBuildDate>
+<lastBuildDate>Fri, 11 Dec 2026 08:30:00 +0800</lastBuildDate>
 <atom:link href="https://defygroup.ai/blog/ja/feed.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>ゼロクリック検索：大企業のチームはAIによる概要とAIモードのクリックをどう読むべきか</title>
+<link>https://defygroup.ai/blog/ja/ai-overviews-zero-click-search-console/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/ja/ai-overviews-zero-click-search-console/</guid>
+<description>Search ConsoleでAIによる概要とAIモードのクリック数とCTRが見られるようになりました。ゼロクリック検索時代のデータの読み方と経営陣への報告方法を解説します。</description>
+<category>エンタープライズAI</category>
+<dc:creator>Dr. C. Daniel Onishchenko</dc:creator>
+<pubDate>Fri, 11 Dec 2026 08:30:00 +0800</pubDate>
+</item>
+<item>
+<title>AIショッピングエージェントが小規模なネットショップから買い始めています。あなたの店は準備ができていますか？</title>
+<link>https://defygroup.ai/blog/ja/prepare-small-online-store-ai-shopping-agents/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/ja/prepare-small-online-store-ai-shopping-agents/</guid>
+<description>AIショッピングエージェントは2026年サイバーウィークのオンライン売上の約4分の1に影響しました。小規模ECが今直すべき商品データ、ポリシー、決済を解説。</description>
+<category>中小企業の成長</category>
+<dc:creator>Harry Sharpe</dc:creator>
+<pubDate>Tue, 08 Dec 2026 10:23:00 +0800</pubDate>
+</item>
+<item>
+<title>マーケティングにおけるエンタープライズAI：投資が急増する一方で、成果を上げる企業が少ない理由</title>
+<link>https://defygroup.ai/blog/ja/enterprise-ai-marketing-returns-gap/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/ja/enterprise-ai-marketing-returns-gap/</guid>
+<description>2026年のエンタープライズAI投資は約1,770億ドル。それでも損益に結び付けられる企業はわずかです。マーケティングの成果が遅れる理由と改善策を解説します。</description>
+<category>エンタープライズAI</category>
+<dc:creator>Prof. Aleks Farseev</dc:creator>
+<pubDate>Sat, 05 Dec 2026 09:16:00 +0800</pubDate>
+</item>
+<item>
+<title>中小企業マーケティングのAIワークフロー自動化：最初に自動化すべきこと</title>
+<link>https://defygroup.ai/blog/ja/ai-workflow-automation-small-business-marketing/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/ja/ai-workflow-automation-small-business-marketing/</guid>
+<description>中小企業マーケティングのAIワークフロー自動化。最初に自動化すべき業務、人の承認が必要な場面、1週間で1つのワークフローを立ち上げる方法を解説します。</description>
+<category>中小企業の成長</category>
+<dc:creator>Kaitlin Khu</dc:creator>
+<pubDate>Wed, 02 Dec 2026 08:09:00 +0800</pubDate>
+</item>
+<item>
+<title>マーケティングのためのModel Context Protocol（MCP）：AIアシスタントを自社データに安全に接続する</title>
+<link>https://defygroup.ai/blog/ja/model-context-protocol-marketing-data/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/ja/model-context-protocol-marketing-data/</guid>
+<description>MCPがマーケティングチームにもたらすもの。AIアシスタントとマーテックのデータをつなぐ仕組み、リスク、導入前に設定すべき権限を解説します。</description>
+<category>エンタープライズAI</category>
+<dc:creator>Prof. Aleks Farseev</dc:creator>
+<pubDate>Sun, 29 Nov 2026 10:02:00 +0800</pubDate>
+</item>
+<item>
+<title>中小企業のためのAI CRM：実際にできることと、乗り換えるべきかどうか</title>
+<link>https://defygroup.ai/blog/ja/ai-crm-small-business/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/ja/ai-crm-small-business/</guid>
+<description>AI CRMは中小企業に何をもたらすのか。時間を節約できる機能、AI営業エージェントやリードスコアリングの限界、乗り換え前のチェックリストを解説します。</description>
+<category>中小企業の成長</category>
+<dc:creator>Harry Sharpe</dc:creator>
+<pubDate>Thu, 26 Nov 2026 09:55:00 +0800</pubDate>
+</item>
+<item>
+<title>大企業ブランドのためのGEO（生成エンジン最適化）：AIが自社について語る内容を管理する</title>
+<link>https://defygroup.ai/blog/ja/generative-engine-optimization-enterprise-brand-accuracy/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/ja/generative-engine-optimization-enterprise-brand-accuracy/</guid>
+<description>大企業ブランドのGEO対策。アーンドメディアがAIの引用を左右する理由、AIエンジン横断でのブランド情報の正確性監査、担当体制を解説します。</description>
+<category>エンタープライズAI</category>
+<dc:creator>Dr. C. Daniel Onishchenko</dc:creator>
+<pubDate>Mon, 23 Nov 2026 08:48:00 +0800</pubDate>
+</item>
+<item>
+<title>中小企業のAIメールマーケティング：書く量を減らし、より良く届ける</title>
+<link>https://defygroup.ai/blog/ja/ai-email-marketing-small-business/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/ja/ai-email-marketing-small-business/</guid>
+<description>中小企業のAIメールマーケティング。下書き、件名、セグメントにAIを使い、人の確認を残し、受信箱のAI化に備えて到達率の基本を押さえる方法を解説します。</description>
+<category>中小企業の成長</category>
+<dc:creator>Kaitlin Khu</dc:creator>
+<pubDate>Fri, 20 Nov 2026 10:41:00 +0800</pubDate>
+</item>
+<item>
+<title>マーケティングチームのAIガバナンス：社員が実際に守る、実践的なAI利用規程</title>
+<link>https://defygroup.ai/blog/ja/ai-governance-marketing-teams/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/ja/ai-governance-marketing-teams/</guid>
+<description>EU AI法施行後のマーケティングのAIガバナンス。承認、開示、データ、ベンダー審査を1ページにまとめた、実際に使われるAI利用規程を解説します。</description>
+<category>エンタープライズAI</category>
+<dc:creator>Kaitlin Khu</dc:creator>
+<pubDate>Tue, 17 Nov 2026 09:34:00 +0800</pubDate>
+</item>
+<item>
+<title>中小企業のためのAEO（アンサーエンジン最適化）：AIアシスタントに推薦される方法</title>
+<link>https://defygroup.ai/blog/ja/answer-engine-optimization-small-business/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/ja/answer-engine-optimization-small-business/</guid>
+<description>中小企業のAEO対策。ChatGPTやGoogleのAIによる概要が地域の企業をどう選ぶのか、そして経営者が今月できる5つのことを解説します。</description>
+<category>中小企業の成長</category>
+<dc:creator>Prof. Aleks Farseev</dc:creator>
+<pubDate>Sat, 14 Nov 2026 08:27:00 +0800</pubDate>
+</item>
+<item>
+<title>大企業のオーディエンス調査における合成ペルソナ：役立つ場面と、判断を誤らせる場面</title>
+<link>https://defygroup.ai/blog/ja/synthetic-personas-audience-research/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/ja/synthetic-personas-audience-research/</guid>
+<description>合成ペルソナでオーディエンス調査は速くなりますが、新たな研究は実在の人とのずれも示しています。大企業での検証と統制の方法を解説します。</description>
+<category>エンタープライズAI</category>
+<dc:creator>Dr. C. Daniel Onishchenko</dc:creator>
+<pubDate>Wed, 11 Nov 2026 10:20:00 +0800</pubDate>
+</item>
+<item>
+<title>中小企業のAIリード獲得：迷惑メールにならずに顧客を増やす方法</title>
+<link>https://defygroup.ai/blog/ja/ai-lead-generation-small-business/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/ja/ai-lead-generation-small-business/</guid>
+<description>AIリード獲得は、中小企業の返信の速さと見込み客の選別に役立ちます。AI営業エージェントが効く場面と逆効果の場面、送信元の信頼性の守り方を解説します。</description>
+<category>中小企業の成長</category>
+<dc:creator>Harry Sharpe</dc:creator>
+<pubDate>Sun, 08 Nov 2026 09:13:00 +0800</pubDate>
+</item>
+<item>
+<title>マーケティング部門のAIトランスフォーメーション：役割、スキル、新しい組織図</title>
+<link>https://defygroup.ai/blog/ja/ai-transformation-marketing-roles-skills/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/ja/ai-transformation-marketing-roles-skills/</guid>
+<description>AIトランスフォーメーションでマーケティング組織が変わります。若手の役割の行方、必要な新しい役割とスキル、定着するリスキリングの進め方を解説します。</description>
+<category>エンタープライズAI</category>
+<dc:creator>Kaitlin Khu</dc:creator>
+<pubDate>Thu, 05 Nov 2026 08:06:00 +0800</pubDate>
+</item>
+<item>
+<title>中小企業のためのAI顧客セグメンテーション：手元にあるデータで始める</title>
+<link>https://defygroup.ai/blog/ja/ai-customer-segmentation-small-business/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/ja/ai-customer-segmentation-small-business/</guid>
+<description>中小企業のAI顧客セグメンテーション。購買履歴、メールの反応、レビューなど手元のデータで、役立つセグメントを半日で作る方法を解説します。</description>
+<category>中小企業の成長</category>
+<dc:creator>Dr. C. Daniel Onishchenko</dc:creator>
+<pubDate>Mon, 02 Nov 2026 10:59:00 +0800</pubDate>
+</item>
+<item>
+<title>大企業のAI広告運用：ブラックボックスの主導権をどう握り続けるか</title>
+<link>https://defygroup.ai/blog/ja/ai-media-buying-black-box-control/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/ja/ai-media-buying-black-box-control/</guid>
+<description>AI広告運用では入札・配信面・オーディエンスをAIが決めます。それでも大企業のチームが握れるインプット、ガードレール、検証方法を解説します。</description>
+<category>エンタープライズAI</category>
+<dc:creator>Harry Sharpe</dc:creator>
+<pubDate>Fri, 30 Oct 2026 09:52:00 +0800</pubDate>
+</item>
+<item>
+<title>小さなチームのためのAI SNSマーケティング：ソーシャル検索、シリーズ化、そして人間らしさ</title>
+<link>https://defygroup.ai/blog/ja/ai-social-media-marketing-small-teams/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/ja/ai-social-media-marketing-small-teams/</guid>
+<description>小さなチームのAI SNSマーケティング。ソーシャル検索で見つけてもらい、ショート動画をシリーズで企画し、Instagramでリーチも信頼も失わずにAIを使う方法を解説します。</description>
+<category>中小企業の成長</category>
+<dc:creator>Kaitlin Khu</dc:creator>
+<pubDate>Tue, 27 Oct 2026 08:45:00 +0800</pubDate>
+</item>
+<item>
+<title>AI時代のマーケティング・ミックス・モデリング：クリックが消えたとき、どう測定するか</title>
+<link>https://defygroup.ai/blog/ja/marketing-mix-modelling-ai-era/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/ja/marketing-mix-modelling-ai-era/</guid>
+<description>AI検索とプライバシー規制でクリックが消えるなか、MMMが復活しています。オープンソースのMMM、インクリメンタリティテスト、AIを1つの測定システムに統合する方法。</description>
+<category>エンタープライズAI</category>
+<dc:creator>Dr. C. Daniel Onishchenko</dc:creator>
+<pubDate>Sat, 24 Oct 2026 10:38:00 +0800</pubDate>
+</item>
+<item>
+<title>中小企業のAI導入：大半のオーナーが使っているのに、業務に組み込めているのはごくわずか</title>
+<link>https://defygroup.ai/blog/ja/ai-adoption-small-business-integration-gap/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/ja/ai-adoption-small-business-integration-gap/</guid>
+<description>中小企業のAI導入率は高いものの、中核業務にAIを組み込めているのは約7社に1社。障壁が予算ではなく時間である理由と、90日間の計画を解説します。</description>
+<category>中小企業の成長</category>
+<dc:creator>Prof. Aleks Farseev</dc:creator>
+<pubDate>Wed, 21 Oct 2026 09:31:00 +0800</pubDate>
+</item>
+<item>
+<title>顧客の信頼を失わずにAIパーソナライゼーションを大規模に展開する方法</title>
+<link>https://defygroup.ai/blog/ja/ai-personalization-at-scale-trust/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/ja/ai-personalization-at-scale-trust/</guid>
+<description>AIパーソナライゼーションは全顧客に届くようになりましたが、限界を決めるのは信頼です。ファーストパーティデータ、同意、ガードレール、テストで拡大する方法を解説します。</description>
+<category>エンタープライズAI</category>
+<dc:creator>Dr. C. Daniel Onishchenko</dc:creator>
+<pubDate>Sun, 18 Oct 2026 08:24:00 +0800</pubDate>
+</item>
+<item>
+<title>中小企業のウェブサイトにAIチャットボットは必要でしょうか？</title>
+<link>https://defygroup.ai/blog/ja/ai-chatbot-for-small-business-website/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/ja/ai-chatbot-for-small-business-website/</guid>
+<description>ウェブサイトのAIチャットボットは、FAQ対応、予約受付、見込み客の選別ができます。中小企業にとって役立つとき、逆効果になるとき、そして導入方法を解説します。</description>
+<category>中小企業の成長</category>
+<dc:creator>Kaitlin Khu</dc:creator>
+<pubDate>Thu, 15 Oct 2026 10:17:00 +0800</pubDate>
+</item>
+<item>
+<title>BtoBのAIセールスエージェント：マーケティングと営業の引き継ぎを再構築する</title>
+<link>https://defygroup.ai/blog/ja/ai-sales-agents-b2b-marketing-handoff/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/ja/ai-sales-agents-b2b-marketing-handoff/</guid>
+<description>AIセールスエージェントはリサーチ、フォローアップ、見込み客の選別をこなしますが、買い手はAIの答えを人に確認します。BtoBのマーケティングと営業の引き継ぎの再構築法。</description>
+<category>エンタープライズAI</category>
+<dc:creator>Harry Sharpe</dc:creator>
+<pubDate>Mon, 12 Oct 2026 09:10:00 +0800</pubDate>
+</item>
+<item>
+<title>中小企業のマーケティングでAIのROIを測る方法</title>
+<link>https://defygroup.ai/blog/ja/ai-marketing-roi-small-business/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/ja/ai-marketing-roi-small-business/</guid>
+<description>中小企業のマーケティングでAIのROIを測る方法。ベースラインを設定し、節約時間、1件当たりのコスト、売上のシグナルを追跡して、見せかけの指標を避けます。</description>
+<category>中小企業の成長</category>
+<dc:creator>Dr. C. Daniel Onishchenko</dc:creator>
+<pubDate>Fri, 09 Oct 2026 08:03:00 +0800</pubDate>
+</item>
+<item>
+<title>AIとブランドセーフティ、コンテンツ表示：エンタープライズのマーケターが知っておくべきこと</title>
+<link>https://defygroup.ai/blog/ja/ai-content-labelling-brand-safety/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/ja/ai-content-labelling-brand-safety/</guid>
+<description>AI時代のブランドセーフティとは、自社のAIコンテンツの表示とディープフェイク対策のこと。EU AI法、Google、IAB、C2PAが企業チームに意味するものを解説します。</description>
+<category>エンタープライズAI</category>
+<dc:creator>Kaitlin Khu</dc:creator>
+<pubDate>Tue, 06 Oct 2026 10:56:00 +0800</pubDate>
+</item>
+<item>
+<title>中小企業のAI広告：少ない予算でPerformance MaxとAdvantage+を成果につなげる方法</title>
+<link>https://defygroup.ai/blog/ja/ai-ads-small-business-performance-max-advantage-plus/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/ja/ai-ads-small-business-performance-max-advantage-plus/</guid>
+<description>Performance MaxやMeta Advantage+などのAI広告は少額予算でも機能します。目標、予算、クリエイティブ、計測の設定と介入のタイミングを解説。</description>
+<category>中小企業の成長</category>
+<dc:creator>Harry Sharpe</dc:creator>
+<pubDate>Sat, 03 Oct 2026 09:49:00 +0800</pubDate>
+</item>
+<item>
+<title>エンタープライズ規模のAIクリエイティブテスト：広告費を投じる前に事前検証を</title>
+<link>https://defygroup.ai/blog/ja/ai-creative-testing-pre-testing-scale/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/ja/ai-creative-testing-pre-testing-scale/</guid>
+<description>AIクリエイティブテストなら、広告費を投じる前に数百本の広告を評価できます。その精度、アテンションモデルの限界、テストプログラムの設計方法を解説します。</description>
+<category>エンタープライズAI</category>
+<dc:creator>Dr. C. Daniel Onishchenko</dc:creator>
+<pubDate>Wed, 30 Sep 2026 08:42:00 +0800</pubDate>
+</item>
+<item>
+<title>中小企業のためのAIマーケティングツール：元が取れる無駄のないスタック</title>
+<link>https://defygroup.ai/blog/ja/ai-marketing-tools-small-business-lean-stack/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/ja/ai-marketing-tools-small-business-lean-stack/</guid>
+<description>中小企業に必要なAIマーケティングツールは？ 役割ごとに4～5つを選び、無料プランから始め、月額の上限を決めて、残すツールを連携させましょう。</description>
+<category>中小企業の成長</category>
+<dc:creator>Kaitlin Khu</dc:creator>
+<pubDate>Sun, 27 Sep 2026 10:35:00 +0800</pubDate>
+</item>
+<item>
+<title>エンタープライズマーケティングのエージェント型AI：エージェントと人のための運用モデル</title>
+<link>https://defygroup.ai/blog/ja/agentic-ai-enterprise-marketing-operating-model/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/ja/agentic-ai-enterprise-marketing-operating-model/</guid>
+<description>マーケティングのエージェント型AIは試験導入から本番運用へ。役割、承認、監督コスト、投資対効果を示す指標を定める運用モデルを解説します。</description>
+<category>エンタープライズAI</category>
+<dc:creator>Prof. Aleks Farseev</dc:creator>
+<pubDate>Thu, 24 Sep 2026 09:28:00 +0800</pubDate>
+</item>
+<item>
+<title>中小企業のAIコンテンツ制作：どこにでもある文章にしない方法</title>
+<link>https://defygroup.ai/blog/ja/ai-content-creation-small-business-without-generic/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/ja/ai-content-creation-small-business-without-generic/</guid>
+<description>AIでコンテンツを作ると、中小企業の発信は似たり寄ったりになりがちです。ボイスガイド、顧客の生の言葉、徹底した編集、AIに任せない領域で自社らしさを守ります。</description>
+<category>中小企業の成長</category>
+<dc:creator>Harry Sharpe</dc:creator>
+<pubDate>Mon, 21 Sep 2026 08:21:00 +0800</pubDate>
+</item>
+<item>
+<title>マーケティングにClaude、ChatGPT、Gemini？エンタープライズチームのためのAIアシスタントの選び方</title>
+<link>https://defygroup.ai/blog/ja/chatgpt-claude-gemini-enterprise-marketing-teams/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/ja/chatgpt-claude-gemini-enterprise-marketing-teams/</guid>
+<description>マーケティングにClaude、ChatGPT、Geminiのどれを使うか。企業チームがワークフロー、データアクセス、管理機能、コネクターでAIアシスタントを評価する方法。</description>
+<category>エンタープライズAI</category>
+<dc:creator>Prof. Aleks Farseev</dc:creator>
+<pubDate>Fri, 18 Sep 2026 10:14:00 +0800</pubDate>
+</item>
+<item>
+<title>中小企業のためのAIマーケティング戦略：90日間で成果を出す計画</title>
+<link>https://defygroup.ai/blog/ja/ai-marketing-strategy-small-business-90-days/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/ja/ai-marketing-strategy-small-business-90-days/</guid>
+<description>中小企業のAIマーケティング戦略を90日で構築。オーナーの時間の使い道を記録し、2つのワークフローを自動化し、予算を抑えて実際のベースラインで効果を測ります。</description>
+<category>中小企業の成長</category>
+<dc:creator>Prof. Aleks Farseev</dc:creator>
+<pubDate>Tue, 15 Sep 2026 09:07:00 +0800</pubDate>
+</item>
 <item>
 <title>エージェンシーで何を自動化するか：最初に答えるべき3つの問い</title>
 <link>https://defygroup.ai/blog/ja/before-you-automate-three-questions-agencies/</link>

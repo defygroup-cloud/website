@@ -1,12 +1,282 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:dc="http://purl.org/dc/elements/1.1/">
 <channel>
 <title>Defy — Defy 洞察</title>
 <link>https://defygroup.ai/blog/zh/</link>
 <description>关于代理商经济、AI 落地与洞察手艺的一线笔记——写给独立代理商、品牌内部团队，以及所有不想再被大集团碾压的人。</description>
 <language>zh-Hans</language>
-<lastBuildDate>Fri, 16 Oct 2026 12:00:00 +0800</lastBuildDate>
+<lastBuildDate>Fri, 11 Dec 2026 08:30:00 +0800</lastBuildDate>
 <atom:link href="https://defygroup.ai/blog/zh/feed.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>零点击搜索：企业团队应如何解读 AI Overviews 和 AI Mode 的点击数据</title>
+<link>https://defygroup.ai/blog/zh/ai-overviews-zero-click-search-console/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/zh/ai-overviews-zero-click-search-console/</guid>
+<description>Search Console 现已显示来自 AI Overviews 和 AI Mode 的点击和点击率。零点击搜索时代如何解读数据，以及如何向董事会汇报。</description>
+<category>企业级 AI</category>
+<dc:creator>Dr. C. Daniel Onishchenko</dc:creator>
+<pubDate>Fri, 11 Dec 2026 08:30:00 +0800</pubDate>
+</item>
+<item>
+<title>AI 购物智能体开始在小网店下单了，你的店准备好了吗？</title>
+<link>https://defygroup.ai/blog/zh/prepare-small-online-store-ai-shopping-agents/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/zh/prepare-small-online-store-ai-shopping-agents/</guid>
+<description>AI 购物智能体影响了 2026 年网络购物周约四分之一的线上销售。小网店现在该修好什么：商品数据、政策、标记和结账流程。</description>
+<category>中小企业增长</category>
+<dc:creator>Harry Sharpe</dc:creator>
+<pubDate>Tue, 08 Dec 2026 10:23:00 +0800</pubDate>
+</item>
+<item>
+<title>营销中的企业级 AI：为何投入飙升，见到回报的却寥寥无几</title>
+<link>https://defygroup.ai/blog/zh/enterprise-ai-marketing-returns-gap/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/zh/enterprise-ai-marketing-returns-gap/</guid>
+<description>2026 年企业 AI 支出约达 1,770 亿美元，却鲜有企业能将其体现在损益表上。营销回报为何滞后，以及如何改进流程、数据和权责。</description>
+<category>企业级 AI</category>
+<dc:creator>Prof. Aleks Farseev</dc:creator>
+<pubDate>Sat, 05 Dec 2026 09:16:00 +0800</pubDate>
+</item>
+<item>
+<title>小企业营销的 AI 工作流自动化：先自动化什么</title>
+<link>https://defygroup.ai/blog/zh/ai-workflow-automation-small-business-marketing/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/zh/ai-workflow-automation-small-business-marketing/</guid>
+<description>小企业营销的 AI 工作流自动化：先自动化什么、哪些环节必须由人审批，以及如何在一周内搭好一个工作流。</description>
+<category>中小企业增长</category>
+<dc:creator>Kaitlin Khu</dc:creator>
+<pubDate>Wed, 02 Dec 2026 08:09:00 +0800</pubDate>
+</item>
+<item>
+<title>营销中的模型上下文协议（MCP）：安全地把 AI 助手接入你的数据</title>
+<link>https://defygroup.ai/blog/zh/model-context-protocol-marketing-data/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/zh/model-context-protocol-marketing-data/</guid>
+<description>模型上下文协议（MCP）对营销团队意味着什么：如何把 AI 助手接入营销数据、有哪些风险，以及上线前要设定的权限。</description>
+<category>企业级 AI</category>
+<dc:creator>Prof. Aleks Farseev</dc:creator>
+<pubDate>Sun, 29 Nov 2026 10:02:00 +0800</pubDate>
+</item>
+<item>
+<title>小企业 AI CRM：它到底能做什么，要不要换</title>
+<link>https://defygroup.ai/blog/zh/ai-crm-small-business/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/zh/ai-crm-small-business/</guid>
+<description>AI CRM 对小企业的真实价值：哪些功能省时间、AI 销售智能体和线索评分的短板，以及换系统前的检查清单。</description>
+<category>中小企业增长</category>
+<dc:creator>Harry Sharpe</dc:creator>
+<pubDate>Thu, 26 Nov 2026 09:55:00 +0800</pubDate>
+</item>
+<item>
+<title>企业品牌的生成式引擎优化（GEO）：管好 AI 如何谈论你</title>
+<link>https://defygroup.ai/blog/zh/generative-engine-optimization-enterprise-brand-accuracy/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/zh/generative-engine-optimization-enterprise-brand-accuracy/</guid>
+<description>企业品牌的生成式引擎优化：为何赢得媒体主导 AI 引用、如何跨 AI 引擎审计品牌准确性，以及由谁负责。</description>
+<category>企业级 AI</category>
+<dc:creator>Dr. C. Daniel Onishchenko</dc:creator>
+<pubDate>Mon, 23 Nov 2026 08:48:00 +0800</pubDate>
+</item>
+<item>
+<title>小企业 AI 邮件营销：少写一点，发得更好</title>
+<link>https://defygroup.ai/blog/zh/ai-email-marketing-small-business/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/zh/ai-email-marketing-small-business/</guid>
+<description>小企业 AI 邮件营销：用 AI 写草稿、标题和做细分，保留人工把关，并在收件箱 AI 普及之际做好送达率。</description>
+<category>中小企业增长</category>
+<dc:creator>Kaitlin Khu</dc:creator>
+<pubDate>Fri, 20 Nov 2026 10:41:00 +0800</pubDate>
+</item>
+<item>
+<title>营销团队的 AI 治理：一份大家真正会遵守的实用政策</title>
+<link>https://defygroup.ai/blog/zh/ai-governance-marketing-teams/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/zh/ai-governance-marketing-teams/</guid>
+<description>欧盟《人工智能法》生效后的营销 AI 治理：一页纸政策，涵盖审批、披露、数据和供应商审查，员工真正会用。</description>
+<category>企业级 AI</category>
+<dc:creator>Kaitlin Khu</dc:creator>
+<pubDate>Tue, 17 Nov 2026 09:34:00 +0800</pubDate>
+</item>
+<item>
+<title>小企业的答案引擎优化（AEO）：如何获得 AI 助手的推荐</title>
+<link>https://defygroup.ai/blog/zh/answer-engine-optimization-small-business/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/zh/answer-engine-optimization-small-business/</guid>
+<description>小企业答案引擎优化：ChatGPT 和 Google AI Overviews 如何挑选本地商家，以及老板本月就能掌控的五件事。</description>
+<category>中小企业增长</category>
+<dc:creator>Prof. Aleks Farseev</dc:creator>
+<pubDate>Sat, 14 Nov 2026 08:27:00 +0800</pubDate>
+</item>
+<item>
+<title>企业受众研究中的合成用户画像：哪里有帮助，哪里会误导</title>
+<link>https://defygroup.ai/blog/zh/synthetic-personas-audience-research/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/zh/synthetic-personas-audience-research/</guid>
+<description>合成用户画像让受众研究更快，但新研究揭示了它们与真实人群的偏差。企业团队该如何验证和治理它们。</description>
+<category>企业级 AI</category>
+<dc:creator>Dr. C. Daniel Onishchenko</dc:creator>
+<pubDate>Wed, 11 Nov 2026 10:20:00 +0800</pubDate>
+</item>
+<item>
+<title>小企业 AI 获客：赢得更多客户，又不沦为垃圾邮件</title>
+<link>https://defygroup.ai/blog/zh/ai-lead-generation-small-business/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/zh/ai-lead-generation-small-business/</guid>
+<description>AI 获客能帮小企业更快回复、更好地筛选线索。AI 销售智能体何时有用、何时适得其反，以及如何保护邮件信誉。</description>
+<category>中小企业增长</category>
+<dc:creator>Harry Sharpe</dc:creator>
+<pubDate>Sun, 08 Nov 2026 09:13:00 +0800</pubDate>
+</item>
+<item>
+<title>营销职能的 AI 转型：岗位、技能与新的组织架构图</title>
+<link>https://defygroup.ai/blog/zh/ai-transformation-marketing-roles-skills/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/zh/ai-transformation-marketing-roles-skills/</guid>
+<description>AI 转型正在重塑营销团队。入门岗位会怎样、需要哪些新岗位和技能，以及如何开展真正见效的 AI 技能培训。</description>
+<category>企业级 AI</category>
+<dc:creator>Kaitlin Khu</dc:creator>
+<pubDate>Thu, 05 Nov 2026 08:06:00 +0800</pubDate>
+</item>
+<item>
+<title>小企业 AI 客户细分：用你已有的数据就够了</title>
+<link>https://defygroup.ai/blog/zh/ai-customer-segmentation-small-business/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/zh/ai-customer-segmentation-small-business/</guid>
+<description>小企业 AI 客户细分：用手头已有的订单记录、邮件互动和评价，一个下午就能建立实用的客户分组。</description>
+<category>中小企业增长</category>
+<dc:creator>Dr. C. Daniel Onishchenko</dc:creator>
+<pubDate>Mon, 02 Nov 2026 10:59:00 +0800</pubDate>
+</item>
+<item>
+<title>企业 AI 媒介购买：如何掌控“黑箱”</title>
+<link>https://defygroup.ai/blog/zh/ai-media-buying-black-box-control/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/zh/ai-media-buying-black-box-control/</guid>
+<description>AI 媒介购买如今替你决定出价、版位和受众。本文梳理企业团队仍能掌控的输入、护栏与测试。</description>
+<category>企业级 AI</category>
+<dc:creator>Harry Sharpe</dc:creator>
+<pubDate>Fri, 30 Oct 2026 09:52:00 +0800</pubDate>
+</item>
+<item>
+<title>小团队 AI 社媒营销：社交搜索、系列内容与保持真人温度</title>
+<link>https://defygroup.ai/blog/zh/ai-social-media-marketing-small-teams/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/zh/ai-social-media-marketing-small-teams/</guid>
+<description>小团队 AI 社媒营销：如何出现在社交搜索中、把短视频做成系列，并在 Instagram 上用 AI 而不损失触达与信任。</description>
+<category>中小企业增长</category>
+<dc:creator>Kaitlin Khu</dc:creator>
+<pubDate>Tue, 27 Oct 2026 08:45:00 +0800</pubDate>
+</item>
+<item>
+<title>AI 时代的营销组合模型：点击消失后如何衡量营销</title>
+<link>https://defygroup.ai/blog/zh/marketing-mix-modelling-ai-era/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/zh/marketing-mix-modelling-ai-era/</guid>
+<description>AI 搜索和隐私规则让点击不断消失，营销组合模型（MMM）重回核心。开源 MMM、增量测试和 AI 如何组成一套衡量体系。</description>
+<category>企业级 AI</category>
+<dc:creator>Dr. C. Daniel Onishchenko</dc:creator>
+<pubDate>Sat, 24 Oct 2026 10:38:00 +0800</pubDate>
+</item>
+<item>
+<title>小企业 AI 应用：多数老板在用，少有人真正融入业务</title>
+<link>https://defygroup.ai/blog/zh/ai-adoption-small-business-integration-gap/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/zh/ai-adoption-small-business-integration-gap/</guid>
+<description>小企业 AI 应用率很高，但只有约七分之一真正把 AI 融入核心业务。差距在于时间而非预算，附一份 90 天计划。</description>
+<category>中小企业增长</category>
+<dc:creator>Prof. Aleks Farseev</dc:creator>
+<pubDate>Wed, 21 Oct 2026 09:31:00 +0800</pubDate>
+</item>
+<item>
+<title>规模化推进 AI 个性化，又不失去客户信任</title>
+<link>https://defygroup.ai/blog/zh/ai-personalization-at-scale-trust/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/zh/ai-personalization-at-scale-trust/</guid>
+<description>AI 个性化如今能触达每一位客户，但信任才是边界。企业团队如何借助第一方数据、用户同意、护栏和测试实现规模化。</description>
+<category>企业级 AI</category>
+<dc:creator>Dr. C. Daniel Onishchenko</dc:creator>
+<pubDate>Sun, 18 Oct 2026 08:24:00 +0800</pubDate>
+</item>
+<item>
+<title>你的小企业网站需要 AI 聊天机器人吗？</title>
+<link>https://defygroup.ai/blog/zh/ai-chatbot-for-small-business-website/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/zh/ai-chatbot-for-small-business-website/</guid>
+<description>网站 AI 聊天机器人可以回答常见问题、接受预约、筛选线索。本文告诉你它何时对小企业有帮助、何时有害，以及如何搭建。</description>
+<category>中小企业增长</category>
+<dc:creator>Kaitlin Khu</dc:creator>
+<pubDate>Thu, 15 Oct 2026 10:17:00 +0800</pubDate>
+</item>
+<item>
+<title>B2B 中的 AI 销售智能体：重建营销与销售之间的交接</title>
+<link>https://defygroup.ai/blog/zh/ai-sales-agents-b2b-marketing-handoff/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/zh/ai-sales-agents-b2b-marketing-handoff/</guid>
+<description>AI 销售智能体能做调研、跟进和资格判定，但买家仍会找人核实 AI 给出的答案。本文讲解如何重建 B2B 营销与销售的交接。</description>
+<category>企业级 AI</category>
+<dc:creator>Harry Sharpe</dc:creator>
+<pubDate>Mon, 12 Oct 2026 09:10:00 +0800</pubDate>
+</item>
+<item>
+<title>如何衡量小企业营销中的 AI 投资回报（ROI）</title>
+<link>https://defygroup.ai/blog/zh/ai-marketing-roi-small-business/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/zh/ai-marketing-roi-small-business/</guid>
+<description>如何衡量小企业营销中的 AI ROI：建立基线，追踪节省的时间、单件产出成本和收入信号，避开虚荣指标。</description>
+<category>中小企业增长</category>
+<dc:creator>Dr. C. Daniel Onishchenko</dc:creator>
+<pubDate>Fri, 09 Oct 2026 08:03:00 +0800</pubDate>
+</item>
+<item>
+<title>AI 品牌安全与内容标注：企业营销人需要了解什么</title>
+<link>https://defygroup.ai/blog/zh/ai-content-labelling-brand-safety/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/zh/ai-content-labelling-brand-safety/</guid>
+<description>AI 品牌安全如今意味着标注自家 AI 内容并防范深度伪造。解读欧盟《人工智能法案》、Google、IAB 和 C2PA 对企业团队的影响。</description>
+<category>企业级 AI</category>
+<dc:creator>Kaitlin Khu</dc:creator>
+<pubDate>Tue, 06 Oct 2026 10:56:00 +0800</pubDate>
+</item>
+<item>
+<title>小企业 AI 广告：小预算如何用好 Performance Max 和 Advantage+</title>
+<link>https://defygroup.ai/blog/zh/ai-ads-small-business-performance-max-advantage-plus/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/zh/ai-ads-small-business-performance-max-advantage-plus/</guid>
+<description>Performance Max 和 Meta Advantage+ 等 AI 广告在小预算下也能奏效。教你设定目标、预算、创意和转化追踪，并判断何时介入。</description>
+<category>中小企业增长</category>
+<dc:creator>Harry Sharpe</dc:creator>
+<pubDate>Sat, 03 Oct 2026 09:49:00 +0800</pubDate>
+</item>
+<item>
+<title>企业级 AI 创意测试：投放之前先预测试</title>
+<link>https://defygroup.ai/blog/zh/ai-creative-testing-pre-testing-scale/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/zh/ai-creative-testing-pre-testing-scale/</guid>
+<description>AI 创意测试能在投放前为数百条广告打分。它有多准、注意力模型的短板在哪里，以及如何设计一套企业级测试方案。</description>
+<category>企业级 AI</category>
+<dc:creator>Dr. C. Daniel Onishchenko</dc:creator>
+<pubDate>Wed, 30 Sep 2026 08:42:00 +0800</pubDate>
+</item>
+<item>
+<title>小企业 AI 营销工具：一套能回本的精简组合</title>
+<link>https://defygroup.ai/blog/zh/ai-marketing-tools-small-business-lean-stack/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/zh/ai-marketing-tools-small-business-lean-stack/</guid>
+<description>小企业到底需要哪些 AI 营销工具？按工作选四五个，先用免费版测试，给月度账单设上限，并把留下的工具连起来。</description>
+<category>中小企业增长</category>
+<dc:creator>Kaitlin Khu</dc:creator>
+<pubDate>Sun, 27 Sep 2026 10:35:00 +0800</pubDate>
+</item>
+<item>
+<title>企业营销中的智能体 AI：一套让智能体与人协作的运营模式</title>
+<link>https://defygroup.ai/blog/zh/agentic-ai-enterprise-marketing-operating-model/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/zh/agentic-ai-enterprise-marketing-operating-model/</guid>
+<description>营销领域的智能体 AI 正从试点走向生产。本文给出一套运营模式：角色、审批、监督成本，以及证明它物有所值的指标。</description>
+<category>企业级 AI</category>
+<dc:creator>Prof. Aleks Farseev</dc:creator>
+<pubDate>Thu, 24 Sep 2026 09:28:00 +0800</pubDate>
+</item>
+<item>
+<title>小企业 AI 内容创作：如何不和别人千篇一律</title>
+<link>https://defygroup.ai/blog/zh/ai-content-creation-small-business-without-generic/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/zh/ai-content-creation-small-business-without-generic/</guid>
+<description>AI 内容创作让小企业越写越像。用品牌语调指南、真实客户语言和严格编辑保住自己的声音，并明确哪些内容绝不交给 AI。</description>
+<category>中小企业增长</category>
+<dc:creator>Harry Sharpe</dc:creator>
+<pubDate>Mon, 21 Sep 2026 08:21:00 +0800</pubDate>
+</item>
+<item>
+<title>营销用 Claude、ChatGPT 还是 Gemini？企业团队如何选择 AI 助手</title>
+<link>https://defygroup.ai/blog/zh/chatgpt-claude-gemini-enterprise-marketing-teams/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/zh/chatgpt-claude-gemini-enterprise-marketing-teams/</guid>
+<description>营销用 Claude、ChatGPT 还是 Gemini？企业营销团队应从工作流、数据访问、管理控制和连接器四个维度评估 AI 助手。</description>
+<category>企业级 AI</category>
+<dc:creator>Prof. Aleks Farseev</dc:creator>
+<pubDate>Fri, 18 Sep 2026 10:14:00 +0800</pubDate>
+</item>
+<item>
+<title>小企业 AI 营销策略：一份 90 天落地计划</title>
+<link>https://defygroup.ai/blog/zh/ai-marketing-strategy-small-business-90-days/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/zh/ai-marketing-strategy-small-business-90-days/</guid>
+<description>90 天搭建小企业 AI 营销策略：记录老板的时间花在哪里，自动化两个工作流，控制预算，并对照真实基线衡量成效。</description>
+<category>中小企业增长</category>
+<dc:creator>Prof. Aleks Farseev</dc:creator>
+<pubDate>Tue, 15 Sep 2026 09:07:00 +0800</pubDate>
+</item>
 <item>
 <title>代理商该自动化什么？动手前先回答三个问题</title>
 <link>https://defygroup.ai/blog/zh/before-you-automate-three-questions-agencies/</link>

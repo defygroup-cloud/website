@@ -1,12 +1,282 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:dc="http://purl.org/dc/elements/1.1/">
 <channel>
 <title>Defy — Jurnal Defy</title>
 <link>https://defygroup.ai/blog/id/</link>
 <description>Catatan lapangan tentang ekonomi agensi, adopsi AI, dan seni menggali insight — ditulis untuk agensi independen, tim in-house, dan siapa pun yang lelah kalah senjata dari jaringan agensi besar.</description>
 <language>id</language>
-<lastBuildDate>Tue, 20 Oct 2026 12:00:00 +0800</lastBuildDate>
+<lastBuildDate>Fri, 11 Dec 2026 08:30:00 +0800</lastBuildDate>
 <atom:link href="https://defygroup.ai/blog/id/feed.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Zero-click search: cara tim perusahaan besar membaca klik dari AI Overviews dan AI Mode</title>
+<link>https://defygroup.ai/blog/id/ai-overviews-zero-click-search-console/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/id/ai-overviews-zero-click-search-console/</guid>
+<description>Search Console kini menampilkan klik dan CTR dari AI Overviews dan AI Mode. Cara membaca datanya di era zero-click search dan melaporkannya kepada direksi.</description>
+<category>AI untuk perusahaan besar</category>
+<dc:creator>Dr. C. Daniel Onishchenko</dc:creator>
+<pubDate>Fri, 11 Dec 2026 08:30:00 +0800</pubDate>
+</item>
+<item>
+<title>Agen belanja AI mulai membeli dari toko online kecil. Apakah toko Anda sudah siap?</title>
+<link>https://defygroup.ai/blog/id/prepare-small-online-store-ai-shopping-agents/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/id/prepare-small-online-store-ai-shopping-agents/</guid>
+<description>Agen belanja AI memengaruhi sekitar seperempat penjualan online Cyber Week 2026. Yang perlu dibenahi toko kecil: data produk, kebijakan, markup, checkout.</description>
+<category>Pertumbuhan UKM</category>
+<dc:creator>Harry Sharpe</dc:creator>
+<pubDate>Tue, 08 Dec 2026 10:23:00 +0800</pubDate>
+</item>
+<item>
+<title>AI perusahaan dalam pemasaran: mengapa belanja melonjak sementara hanya sedikit yang menuai hasil</title>
+<link>https://defygroup.ai/blog/id/enterprise-ai-marketing-returns-gap/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/id/enterprise-ai-marketing-returns-gap/</guid>
+<description>Belanja AI perusahaan capai sekitar $177 miliar pada 2026, tetapi sedikit yang terlihat di laba rugi. Mengapa hasil pemasaran tertinggal dan cara mengatasinya.</description>
+<category>AI untuk perusahaan besar</category>
+<dc:creator>Prof. Aleks Farseev</dc:creator>
+<pubDate>Sat, 05 Dec 2026 09:16:00 +0800</pubDate>
+</item>
+<item>
+<title>Otomatisasi alur kerja AI untuk pemasaran usaha kecil: apa yang perlu diotomatiskan lebih dulu</title>
+<link>https://defygroup.ai/blog/id/ai-workflow-automation-small-business-marketing/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/id/ai-workflow-automation-small-business-marketing/</guid>
+<description>Otomatisasi alur kerja AI untuk pemasaran usaha kecil: apa yang diotomatiskan dulu, kapan manusia menyetujui, dan cara menyiapkan satu alur dalam seminggu.</description>
+<category>Pertumbuhan UKM</category>
+<dc:creator>Kaitlin Khu</dc:creator>
+<pubDate>Wed, 02 Dec 2026 08:09:00 +0800</pubDate>
+</item>
+<item>
+<title>Model Context Protocol untuk pemasaran: menghubungkan asisten AI ke data Anda dengan aman</title>
+<link>https://defygroup.ai/blog/id/model-context-protocol-marketing-data/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/id/model-context-protocol-marketing-data/</guid>
+<description>Arti Model Context Protocol bagi tim pemasaran: cara MCP menghubungkan asisten AI ke data martech, risikonya, dan izin yang perlu diatur sebelum peluncuran.</description>
+<category>AI untuk perusahaan besar</category>
+<dc:creator>Prof. Aleks Farseev</dc:creator>
+<pubDate>Sun, 29 Nov 2026 10:02:00 +0800</pubDate>
+</item>
+<item>
+<title>CRM AI untuk usaha kecil: apa yang sebenarnya dilakukannya dan apakah perlu pindah</title>
+<link>https://defygroup.ai/blog/id/ai-crm-small-business/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/id/ai-crm-small-business/</guid>
+<description>Apa yang sebenarnya dilakukan CRM AI untuk usaha kecil: fitur penghemat waktu, kelemahan agen penjualan AI dan lead scoring, dan daftar periksa sebelum pindah.</description>
+<category>Pertumbuhan UKM</category>
+<dc:creator>Harry Sharpe</dc:creator>
+<pubDate>Thu, 26 Nov 2026 09:55:00 +0800</pubDate>
+</item>
+<item>
+<title>Generative engine optimization untuk merek besar: mengelola apa yang dikatakan AI tentang Anda</title>
+<link>https://defygroup.ai/blog/id/generative-engine-optimization-enterprise-brand-accuracy/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/id/generative-engine-optimization-enterprise-brand-accuracy/</guid>
+<description>Generative engine optimization untuk merek besar: mengapa earned media mendorong kutipan AI, cara mengaudit akurasi merek di mesin AI, dan siapa pemiliknya.</description>
+<category>AI untuk perusahaan besar</category>
+<dc:creator>Dr. C. Daniel Onishchenko</dc:creator>
+<pubDate>Mon, 23 Nov 2026 08:48:00 +0800</pubDate>
+</item>
+<item>
+<title>Email marketing AI untuk usaha kecil: menulis lebih sedikit, mengirim lebih baik</title>
+<link>https://defygroup.ai/blog/id/ai-email-marketing-small-business/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/id/ai-email-marketing-small-business/</guid>
+<description>Email marketing AI untuk usaha kecil: pakai AI untuk draf, subject line, dan segmen, tetap diperiksa manusia, dan jaga deliverability saat AI masuk inbox.</description>
+<category>Pertumbuhan UKM</category>
+<dc:creator>Kaitlin Khu</dc:creator>
+<pubDate>Fri, 20 Nov 2026 10:41:00 +0800</pubDate>
+</item>
+<item>
+<title>Tata kelola AI untuk tim pemasaran: kebijakan praktis yang benar-benar dipatuhi</title>
+<link>https://defygroup.ai/blog/id/ai-governance-marketing-teams/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/id/ai-governance-marketing-teams/</guid>
+<description>Tata kelola AI untuk tim pemasaran setelah EU AI Act: kebijakan satu halaman soal persetujuan, pengungkapan, data, dan tinjauan vendor yang benar-benar dipakai.</description>
+<category>AI untuk perusahaan besar</category>
+<dc:creator>Kaitlin Khu</dc:creator>
+<pubDate>Tue, 17 Nov 2026 09:34:00 +0800</pubDate>
+</item>
+<item>
+<title>Answer engine optimization untuk usaha kecil: cara agar direkomendasikan asisten AI</title>
+<link>https://defygroup.ai/blog/id/answer-engine-optimization-small-business/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/id/answer-engine-optimization-small-business/</guid>
+<description>Answer engine optimization untuk usaha kecil: cara ChatGPT dan Google AI Overviews memilih usaha lokal, dan lima hal yang bisa Anda kendalikan bulan ini.</description>
+<category>Pertumbuhan UKM</category>
+<dc:creator>Prof. Aleks Farseev</dc:creator>
+<pubDate>Sat, 14 Nov 2026 08:27:00 +0800</pubDate>
+</item>
+<item>
+<title>Persona sintetis dalam riset audiens perusahaan besar: kapan membantu dan kapan menyesatkan</title>
+<link>https://defygroup.ai/blog/id/synthetic-personas-audience-research/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/id/synthetic-personas-audience-research/</guid>
+<description>Persona sintetis mempercepat riset audiens, tetapi studi baru menunjukkan di mana hasilnya melenceng dari orang sungguhan. Cara memvalidasi dan mengaturnya.</description>
+<category>AI untuk perusahaan besar</category>
+<dc:creator>Dr. C. Daniel Onishchenko</dc:creator>
+<pubDate>Wed, 11 Nov 2026 10:20:00 +0800</pubDate>
+</item>
+<item>
+<title>Lead generation AI untuk usaha kecil: lebih banyak pelanggan, tanpa menjadi spam</title>
+<link>https://defygroup.ai/blog/id/ai-lead-generation-small-business/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/id/ai-lead-generation-small-business/</guid>
+<description>Lead generation AI membantu usaha kecil membalas lebih cepat dan menyaring prospek. Kapan agen penjualan AI membantu, kapan merugikan, dan cara menjaga inbox.</description>
+<category>Pertumbuhan UKM</category>
+<dc:creator>Harry Sharpe</dc:creator>
+<pubDate>Sun, 08 Nov 2026 09:13:00 +0800</pubDate>
+</item>
+<item>
+<title>Transformasi AI di fungsi pemasaran: peran, keterampilan, dan struktur organisasi baru</title>
+<link>https://defygroup.ai/blog/id/ai-transformation-marketing-roles-skills/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/id/ai-transformation-marketing-roles-skills/</guid>
+<description>Transformasi AI mengubah tim pemasaran: nasib peran entry-level, peran dan keterampilan baru yang dibutuhkan, serta cara upskilling yang benar-benar melekat.</description>
+<category>AI untuk perusahaan besar</category>
+<dc:creator>Kaitlin Khu</dc:creator>
+<pubDate>Thu, 05 Nov 2026 08:06:00 +0800</pubDate>
+</item>
+<item>
+<title>Segmentasi pelanggan dengan AI untuk usaha kecil, memakai data yang sudah Anda miliki</title>
+<link>https://defygroup.ai/blog/id/ai-customer-segmentation-small-business/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/id/ai-customer-segmentation-small-business/</guid>
+<description>Segmentasi pelanggan dengan AI untuk usaha kecil: manfaatkan riwayat pesanan, engagement email, dan ulasan yang sudah ada untuk membuat segmen dalam satu sore.</description>
+<category>Pertumbuhan UKM</category>
+<dc:creator>Dr. C. Daniel Onishchenko</dc:creator>
+<pubDate>Mon, 02 Nov 2026 10:59:00 +0800</pubDate>
+</item>
+<item>
+<title>Pembelian media AI di perusahaan besar: cara tetap mengendalikan kotak hitam</title>
+<link>https://defygroup.ai/blog/id/ai-media-buying-black-box-control/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/id/ai-media-buying-black-box-control/</guid>
+<description>Pembelian media AI kini menentukan bid, penempatan, dan audiens. Inilah input, batasan, dan pengujian yang masih dikendalikan tim perusahaan.</description>
+<category>AI untuk perusahaan besar</category>
+<dc:creator>Harry Sharpe</dc:creator>
+<pubDate>Fri, 30 Oct 2026 09:52:00 +0800</pubDate>
+</item>
+<item>
+<title>Pemasaran media sosial dengan AI untuk tim kecil: social search, serial video, dan tetap manusiawi</title>
+<link>https://defygroup.ai/blog/id/ai-social-media-marketing-small-teams/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/id/ai-social-media-marketing-small-teams/</guid>
+<description>Pemasaran media sosial AI untuk tim kecil: cara muncul di social search, membuat video pendek berseri, dan memakai AI tanpa kehilangan jangkauan Instagram.</description>
+<category>Pertumbuhan UKM</category>
+<dc:creator>Kaitlin Khu</dc:creator>
+<pubDate>Tue, 27 Oct 2026 08:45:00 +0800</pubDate>
+</item>
+<item>
+<title>Marketing mix modelling di era AI: cara mengukur ketika klik menghilang</title>
+<link>https://defygroup.ai/blog/id/marketing-mix-modelling-ai-era/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/id/marketing-mix-modelling-ai-era/</guid>
+<description>Marketing mix modelling kembali saat pencarian AI dan aturan privasi menghapus klik. Cara MMM open-source, uji inkrementalitas, dan AI menjadi satu sistem.</description>
+<category>AI untuk perusahaan besar</category>
+<dc:creator>Dr. C. Daniel Onishchenko</dc:creator>
+<pubDate>Sat, 24 Oct 2026 10:38:00 +0800</pubDate>
+</item>
+<item>
+<title>Adopsi AI di bisnis kecil: kebanyakan pemilik memakainya, sedikit yang sudah menanamkannya</title>
+<link>https://defygroup.ai/blog/id/ai-adoption-small-business-integration-gap/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/id/ai-adoption-small-business-integration-gap/</guid>
+<description>Adopsi AI di bisnis kecil tinggi, tetapi hanya sekitar 1 dari 7 yang menanamkannya di pekerjaan inti. Celahnya waktu, bukan anggaran. Plus rencana 90 hari.</description>
+<category>Pertumbuhan UKM</category>
+<dc:creator>Prof. Aleks Farseev</dc:creator>
+<pubDate>Wed, 21 Oct 2026 09:31:00 +0800</pubDate>
+</item>
+<item>
+<title>Personalisasi AI dalam skala besar tanpa kehilangan kepercayaan pelanggan</title>
+<link>https://defygroup.ai/blog/id/ai-personalization-at-scale-trust/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/id/ai-personalization-at-scale-trust/</guid>
+<description>Personalisasi AI kini bisa menjangkau setiap pelanggan, tetapi kepercayaan adalah batasnya. Cara memakai data first-party, consent, batasan, dan pengujian.</description>
+<category>AI untuk perusahaan besar</category>
+<dc:creator>Dr. C. Daniel Onishchenko</dc:creator>
+<pubDate>Sun, 18 Oct 2026 08:24:00 +0800</pubDate>
+</item>
+<item>
+<title>Apakah bisnis kecil Anda membutuhkan chatbot AI untuk website-nya?</title>
+<link>https://defygroup.ai/blog/id/ai-chatbot-for-small-business-website/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/id/ai-chatbot-for-small-business-website/</guid>
+<description>Chatbot AI untuk website bisa menjawab FAQ, menerima booking, dan menyaring prospek. Kapan membantu bisnis kecil, kapan merugikan, dan cara memasangnya.</description>
+<category>Pertumbuhan UKM</category>
+<dc:creator>Kaitlin Khu</dc:creator>
+<pubDate>Thu, 15 Oct 2026 10:17:00 +0800</pubDate>
+</item>
+<item>
+<title>Agen penjualan AI dalam B2B: membangun ulang serah terima antara pemasaran dan penjualan</title>
+<link>https://defygroup.ai/blog/id/ai-sales-agents-b2b-marketing-handoff/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/id/ai-sales-agents-b2b-marketing-handoff/</guid>
+<description>Agen penjualan AI bisa meriset, menindaklanjuti, dan mengualifikasi, tetapi pembeli tetap mengecek jawaban AI ke manusia. Cara membangun ulang serah terima B2B.</description>
+<category>AI untuk perusahaan besar</category>
+<dc:creator>Harry Sharpe</dc:creator>
+<pubDate>Mon, 12 Oct 2026 09:10:00 +0800</pubDate>
+</item>
+<item>
+<title>Cara mengukur ROI AI dalam pemasaran bisnis kecil</title>
+<link>https://defygroup.ai/blog/id/ai-marketing-roi-small-business/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/id/ai-marketing-roi-small-business/</guid>
+<description>Cara mengukur ROI AI dalam pemasaran bisnis kecil: tetapkan baseline, lacak waktu yang dihemat, biaya per output, dan sinyal pendapatan, hindari vanity metric.</description>
+<category>Pertumbuhan UKM</category>
+<dc:creator>Dr. C. Daniel Onishchenko</dc:creator>
+<pubDate>Fri, 09 Oct 2026 08:03:00 +0800</pubDate>
+</item>
+<item>
+<title>Brand safety AI dan pelabelan konten: yang perlu diketahui pemasar perusahaan besar</title>
+<link>https://defygroup.ai/blog/id/ai-content-labelling-brand-safety/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/id/ai-content-labelling-brand-safety/</guid>
+<description>Brand safety AI kini berarti melabeli konten AI sendiri dan waspada deepfake. Arti EU AI Act, Google, IAB, dan C2PA bagi tim perusahaan besar.</description>
+<category>AI untuk perusahaan besar</category>
+<dc:creator>Kaitlin Khu</dc:creator>
+<pubDate>Tue, 06 Oct 2026 10:56:00 +0800</pubDate>
+</item>
+<item>
+<title>Iklan AI untuk bisnis kecil: membuat Performance Max dan Advantage+ berhasil dengan anggaran kecil</title>
+<link>https://defygroup.ai/blog/id/ai-ads-small-business-performance-max-advantage-plus/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/id/ai-ads-small-business-performance-max-advantage-plus/</guid>
+<description>Iklan AI seperti Performance Max dan Meta Advantage+ bisa berhasil dengan anggaran kecil. Atur tujuan, anggaran, kreatif, tracking, dan tahu kapan turun tangan.</description>
+<category>Pertumbuhan UKM</category>
+<dc:creator>Harry Sharpe</dc:creator>
+<pubDate>Sat, 03 Oct 2026 09:49:00 +0800</pubDate>
+</item>
+<item>
+<title>Uji kreatif AI di skala perusahaan besar: lakukan pre-test sebelum membelanjakan anggaran</title>
+<link>https://defygroup.ai/blog/id/ai-creative-testing-pre-testing-scale/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/id/ai-creative-testing-pre-testing-scale/</guid>
+<description>Uji kreatif AI bisa menilai ratusan iklan sebelum belanja media. Seberapa akurat, di mana model atensi kurang, dan cara merancang programnya.</description>
+<category>AI untuk perusahaan besar</category>
+<dc:creator>Dr. C. Daniel Onishchenko</dc:creator>
+<pubDate>Wed, 30 Sep 2026 08:42:00 +0800</pubDate>
+</item>
+<item>
+<title>Alat pemasaran AI untuk bisnis kecil: stack ramping yang menutup biayanya sendiri</title>
+<link>https://defygroup.ai/blog/id/ai-marketing-tools-small-business-lean-stack/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/id/ai-marketing-tools-small-business-lean-stack/</guid>
+<description>Alat pemasaran AI apa yang dibutuhkan bisnis kecil? Pilih empat atau lima per tugas, mulai dari versi gratis, batasi tagihan, dan hubungkan yang dipakai.</description>
+<category>Pertumbuhan UKM</category>
+<dc:creator>Kaitlin Khu</dc:creator>
+<pubDate>Sun, 27 Sep 2026 10:35:00 +0800</pubDate>
+</item>
+<item>
+<title>Agentic AI dalam pemasaran perusahaan besar: model operasional untuk agen dan manusia</title>
+<link>https://defygroup.ai/blog/id/agentic-ai-enterprise-marketing-operating-model/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/id/agentic-ai-enterprise-marketing-operating-model/</guid>
+<description>Agentic AI beralih dari pilot ke produksi di pemasaran. Model operasional untuk peran, persetujuan, biaya pengawasan, dan metrik yang membuktikan nilainya.</description>
+<category>AI untuk perusahaan besar</category>
+<dc:creator>Prof. Aleks Farseev</dc:creator>
+<pubDate>Thu, 24 Sep 2026 09:28:00 +0800</pubDate>
+</item>
+<item>
+<title>Pembuatan konten AI untuk bisnis kecil tanpa terdengar sama seperti yang lain</title>
+<link>https://defygroup.ai/blog/id/ai-content-creation-small-business-without-generic/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/id/ai-content-creation-small-business-without-generic/</guid>
+<description>Konten AI membuat bisnis kecil terdengar seragam. Pakai panduan brand voice, bahasa pelanggan, suntingan tegas, dan tahu apa yang tak boleh diotomatiskan.</description>
+<category>Pertumbuhan UKM</category>
+<dc:creator>Harry Sharpe</dc:creator>
+<pubDate>Mon, 21 Sep 2026 08:21:00 +0800</pubDate>
+</item>
+<item>
+<title>Claude untuk pemasaran, ChatGPT, atau Gemini? Memilih asisten AI untuk tim perusahaan besar</title>
+<link>https://defygroup.ai/blog/id/chatgpt-claude-gemini-enterprise-marketing-teams/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/id/chatgpt-claude-gemini-enterprise-marketing-teams/</guid>
+<description>Claude untuk pemasaran, ChatGPT, atau Gemini? Cara tim pemasaran perusahaan menilai asisten AI dari alur kerja, akses data, kontrol admin, dan konektor.</description>
+<category>AI untuk perusahaan besar</category>
+<dc:creator>Prof. Aleks Farseev</dc:creator>
+<pubDate>Fri, 18 Sep 2026 10:14:00 +0800</pubDate>
+</item>
+<item>
+<title>Strategi pemasaran AI untuk bisnis kecil: rencana 90 hari</title>
+<link>https://defygroup.ai/blog/id/ai-marketing-strategy-small-business-90-days/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/id/ai-marketing-strategy-small-business-90-days/</guid>
+<description>Susun strategi pemasaran AI dalam 90 hari: catat ke mana waktu pemilik habis, otomatiskan dua alur kerja, jaga anggaran tetap kecil, ukur dengan baseline nyata.</description>
+<category>Pertumbuhan UKM</category>
+<dc:creator>Prof. Aleks Farseev</dc:creator>
+<pubDate>Tue, 15 Sep 2026 09:07:00 +0800</pubDate>
+</item>
 <item>
 <title>Apa yang perlu diotomasi di agensi: tiga pertanyaan yang dijawab lebih dulu</title>
 <link>https://defygroup.ai/blog/id/before-you-automate-three-questions-agencies/</link>

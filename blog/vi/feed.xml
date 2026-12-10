@@ -1,12 +1,282 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:dc="http://purl.org/dc/elements/1.1/">
 <channel>
 <title>Defy — Tạp chí Defy</title>
 <link>https://defygroup.ai/blog/vi/</link>
 <description>Ghi chép thực tế về kinh tế agency, ứng dụng AI và nghệ thuật khai thác insight — dành cho agency độc lập, đội ngũ in-house và những ai đã chán bị các tập đoàn agency lớn lấn át.</description>
 <language>vi</language>
-<lastBuildDate>Tue, 20 Oct 2026 12:00:00 +0800</lastBuildDate>
+<lastBuildDate>Fri, 11 Dec 2026 08:30:00 +0800</lastBuildDate>
 <atom:link href="https://defygroup.ai/blog/vi/feed.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Tìm kiếm không nhấp chuột: doanh nghiệp lớn nên đọc lượt nhấp từ AI Overview và AI Mode thế nào</title>
+<link>https://defygroup.ai/blog/vi/ai-overviews-zero-click-search-console/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/vi/ai-overviews-zero-click-search-console/</guid>
+<description>Search Console giờ hiển thị lượt nhấp và CTR từ AI Overviews và AI Mode. Cách đọc dữ liệu khi tìm kiếm không nhấp chuột tăng, và cách báo cáo lên ban lãnh đạo.</description>
+<category>AI doanh nghiệp lớn</category>
+<dc:creator>Dr. C. Daniel Onishchenko</dc:creator>
+<pubDate>Fri, 11 Dec 2026 08:30:00 +0800</pubDate>
+</item>
+<item>
+<title>AI shopping agent đang bắt đầu mua hàng từ các cửa hàng online nhỏ. Cửa hàng của bạn đã sẵn sàng chưa?</title>
+<link>https://defygroup.ai/blog/vi/prepare-small-online-store-ai-shopping-agents/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/vi/prepare-small-online-store-ai-shopping-agents/</guid>
+<description>AI shopping agent tác động đến khoảng 1/4 doanh số online Cyber Week 2026. Cửa hàng online nhỏ cần sửa gì: dữ liệu sản phẩm, chính sách, markup, thanh toán.</description>
+<category>Tăng trưởng SME</category>
+<dc:creator>Harry Sharpe</dc:creator>
+<pubDate>Tue, 08 Dec 2026 10:23:00 +0800</pubDate>
+</item>
+<item>
+<title>AI trong marketing doanh nghiệp lớn: vì sao chi tiêu tăng vọt mà ít ai thấy lợi nhuận</title>
+<link>https://defygroup.ai/blog/vi/enterprise-ai-marketing-returns-gap/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/vi/enterprise-ai-marketing-returns-gap/</guid>
+<description>Chi tiêu AI doanh nghiệp đạt khoảng $177 tỷ năm 2026 nhưng ít nơi gắn được với P&amp;L. Vì sao marketing chậm có lãi, và cách sửa quy trình, dữ liệu, trách nhiệm.</description>
+<category>AI doanh nghiệp lớn</category>
+<dc:creator>Prof. Aleks Farseev</dc:creator>
+<pubDate>Sat, 05 Dec 2026 09:16:00 +0800</pubDate>
+</item>
+<item>
+<title>Tự động hóa quy trình marketing bằng AI cho doanh nghiệp nhỏ: nên tự động hóa gì trước</title>
+<link>https://defygroup.ai/blog/vi/ai-workflow-automation-small-business-marketing/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/vi/ai-workflow-automation-small-business-marketing/</guid>
+<description>Tự động hóa quy trình bằng AI cho marketing doanh nghiệp nhỏ: tự động hóa gì trước, khâu nào cần người duyệt, và cách thiết lập một quy trình trong một tuần.</description>
+<category>Tăng trưởng SME</category>
+<dc:creator>Kaitlin Khu</dc:creator>
+<pubDate>Wed, 02 Dec 2026 08:09:00 +0800</pubDate>
+</item>
+<item>
+<title>Model Context Protocol cho marketing: kết nối trợ lý AI với dữ liệu của bạn một cách an toàn</title>
+<link>https://defygroup.ai/blog/vi/model-context-protocol-marketing-data/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/vi/model-context-protocol-marketing-data/</guid>
+<description>Model Context Protocol với đội marketing: MCP kết nối trợ lý AI với dữ liệu martech ra sao, các rủi ro, và những quyền cần thiết lập trước khi triển khai.</description>
+<category>AI doanh nghiệp lớn</category>
+<dc:creator>Prof. Aleks Farseev</dc:creator>
+<pubDate>Sun, 29 Nov 2026 10:02:00 +0800</pubDate>
+</item>
+<item>
+<title>CRM tích hợp AI cho doanh nghiệp nhỏ: thực sự làm được gì và có nên chuyển đổi</title>
+<link>https://defygroup.ai/blog/vi/ai-crm-small-business/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/vi/ai-crm-small-business/</guid>
+<description>CRM tích hợp AI làm gì cho doanh nghiệp nhỏ: tính năng nào tiết kiệm thời gian, AI sales agent và chấm điểm khách hàng hụt ở đâu, và checklist trước khi chuyển.</description>
+<category>Tăng trưởng SME</category>
+<dc:creator>Harry Sharpe</dc:creator>
+<pubDate>Thu, 26 Nov 2026 09:55:00 +0800</pubDate>
+</item>
+<item>
+<title>Tối ưu hóa cho công cụ tạo sinh (GEO) cho thương hiệu lớn: quản lý những gì AI nói về bạn</title>
+<link>https://defygroup.ai/blog/vi/generative-engine-optimization-enterprise-brand-accuracy/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/vi/generative-engine-optimization-enterprise-brand-accuracy/</guid>
+<description>GEO cho thương hiệu lớn: vì sao báo chí độc lập thúc đẩy trích dẫn AI, cách kiểm tra độ chính xác về thương hiệu trên các công cụ AI, và ai phụ trách việc này.</description>
+<category>AI doanh nghiệp lớn</category>
+<dc:creator>Dr. C. Daniel Onishchenko</dc:creator>
+<pubDate>Mon, 23 Nov 2026 08:48:00 +0800</pubDate>
+</item>
+<item>
+<title>Email marketing bằng AI cho doanh nghiệp nhỏ: viết ít hơn, gửi hiệu quả hơn</title>
+<link>https://defygroup.ai/blog/vi/ai-email-marketing-small-business/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/vi/ai-email-marketing-small-business/</guid>
+<description>Email marketing bằng AI cho doanh nghiệp nhỏ: dùng AI soạn nháp, tiêu đề và phân khúc, giữ khâu kiểm tra của con người và bảo đảm email vào đúng hộp thư.</description>
+<category>Tăng trưởng SME</category>
+<dc:creator>Kaitlin Khu</dc:creator>
+<pubDate>Fri, 20 Nov 2026 10:41:00 +0800</pubDate>
+</item>
+<item>
+<title>Quản trị AI cho đội marketing: một chính sách thực tế mà mọi người thực sự tuân theo</title>
+<link>https://defygroup.ai/blog/vi/ai-governance-marketing-teams/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/vi/ai-governance-marketing-teams/</guid>
+<description>Quản trị AI cho đội marketing sau Đạo luật AI của EU: chính sách một trang về phê duyệt, công khai, dữ liệu và đánh giá nhà cung cấp mà mọi người thực sự dùng.</description>
+<category>AI doanh nghiệp lớn</category>
+<dc:creator>Kaitlin Khu</dc:creator>
+<pubDate>Tue, 17 Nov 2026 09:34:00 +0800</pubDate>
+</item>
+<item>
+<title>Tối ưu hóa cho công cụ trả lời (AEO) cho doanh nghiệp nhỏ: làm sao để được trợ lý AI gợi ý</title>
+<link>https://defygroup.ai/blog/vi/answer-engine-optimization-small-business/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/vi/answer-engine-optimization-small-business/</guid>
+<description>AEO cho doanh nghiệp nhỏ: ChatGPT và Google AI Overviews chọn doanh nghiệp địa phương ra sao, và năm điều chủ doanh nghiệp có thể kiểm soát ngay tháng này.</description>
+<category>Tăng trưởng SME</category>
+<dc:creator>Prof. Aleks Farseev</dc:creator>
+<pubDate>Sat, 14 Nov 2026 08:27:00 +0800</pubDate>
+</item>
+<item>
+<title>Persona tổng hợp trong nghiên cứu khán giả của doanh nghiệp lớn: khi nào hữu ích, khi nào gây sai lệch</title>
+<link>https://defygroup.ai/blog/vi/synthetic-personas-audience-research/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/vi/synthetic-personas-audience-research/</guid>
+<description>Persona tổng hợp giúp nghiên cứu khán giả nhanh hơn, nhưng nghiên cứu mới chỉ ra chỗ chúng lệch khỏi người thật. Cách doanh nghiệp lớn kiểm chứng và quản trị.</description>
+<category>AI doanh nghiệp lớn</category>
+<dc:creator>Dr. C. Daniel Onishchenko</dc:creator>
+<pubDate>Wed, 11 Nov 2026 10:20:00 +0800</pubDate>
+</item>
+<item>
+<title>Tìm khách hàng tiềm năng bằng AI cho doanh nghiệp nhỏ: thêm khách hàng mà không thành spam</title>
+<link>https://defygroup.ai/blog/vi/ai-lead-generation-small-business/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/vi/ai-lead-generation-small-business/</guid>
+<description>Tìm khách hàng tiềm năng bằng AI giúp doanh nghiệp nhỏ phản hồi nhanh hơn. Khi nào AI sales agent có ích, khi nào phản tác dụng, và cách bảo vệ hộp thư.</description>
+<category>Tăng trưởng SME</category>
+<dc:creator>Harry Sharpe</dc:creator>
+<pubDate>Sun, 08 Nov 2026 09:13:00 +0800</pubDate>
+</item>
+<item>
+<title>Chuyển đổi AI trong bộ phận marketing: vai trò, kỹ năng và sơ đồ tổ chức mới</title>
+<link>https://defygroup.ai/blog/vi/ai-transformation-marketing-roles-skills/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/vi/ai-transformation-marketing-roles-skills/</guid>
+<description>Chuyển đổi AI đang định hình lại đội marketing: vị trí mới vào nghề ra sao, cần vai trò và kỹ năng mới nào, và cách nâng cao kỹ năng thực sự bền vững.</description>
+<category>AI doanh nghiệp lớn</category>
+<dc:creator>Kaitlin Khu</dc:creator>
+<pubDate>Thu, 05 Nov 2026 08:06:00 +0800</pubDate>
+</item>
+<item>
+<title>Phân khúc khách hàng bằng AI cho doanh nghiệp nhỏ, từ chính dữ liệu bạn đang có</title>
+<link>https://defygroup.ai/blog/vi/ai-customer-segmentation-small-business/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/vi/ai-customer-segmentation-small-business/</guid>
+<description>Phân khúc khách hàng bằng AI cho doanh nghiệp nhỏ: dùng lịch sử đơn hàng, tương tác email và đánh giá sẵn có để tạo phân khúc hữu ích trong một buổi chiều.</description>
+<category>Tăng trưởng SME</category>
+<dc:creator>Dr. C. Daniel Onishchenko</dc:creator>
+<pubDate>Mon, 02 Nov 2026 10:59:00 +0800</pubDate>
+</item>
+<item>
+<title>Mua quảng cáo bằng AI trong doanh nghiệp lớn: làm sao giữ quyền kiểm soát “hộp đen”</title>
+<link>https://defygroup.ai/blog/vi/ai-media-buying-black-box-control/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/vi/ai-media-buying-black-box-control/</guid>
+<description>Mua quảng cáo bằng AI giờ tự đặt giá thầu, vị trí và tệp khán giả. Đây là những đầu vào, rào chắn và phép thử mà doanh nghiệp lớn vẫn nắm trong tay.</description>
+<category>AI doanh nghiệp lớn</category>
+<dc:creator>Harry Sharpe</dc:creator>
+<pubDate>Fri, 30 Oct 2026 09:52:00 +0800</pubDate>
+</item>
+<item>
+<title>Marketing mạng xã hội bằng AI cho đội ngũ nhỏ: tìm kiếm trên mạng xã hội, video theo series và giữ chất người</title>
+<link>https://defygroup.ai/blog/vi/ai-social-media-marketing-small-teams/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/vi/ai-social-media-marketing-small-teams/</guid>
+<description>Marketing mạng xã hội bằng AI cho đội nhỏ: xuất hiện trong tìm kiếm trên mạng xã hội, làm video ngắn theo series, dùng AI mà vẫn giữ lượt tiếp cận và niềm tin.</description>
+<category>Tăng trưởng SME</category>
+<dc:creator>Kaitlin Khu</dc:creator>
+<pubDate>Tue, 27 Oct 2026 08:45:00 +0800</pubDate>
+</item>
+<item>
+<title>Marketing mix modelling trong kỷ nguyên AI: đo lường thế nào khi lượt nhấp biến mất</title>
+<link>https://defygroup.ai/blog/vi/marketing-mix-modelling-ai-era/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/vi/marketing-mix-modelling-ai-era/</guid>
+<description>Marketing mix modelling trở lại khi tìm kiếm AI và quy định quyền riêng tư xóa dần lượt nhấp. Cách kết hợp MMM mã nguồn mở, kiểm thử gia tăng và AI.</description>
+<category>AI doanh nghiệp lớn</category>
+<dc:creator>Dr. C. Daniel Onishchenko</dc:creator>
+<pubDate>Sat, 24 Oct 2026 10:38:00 +0800</pubDate>
+</item>
+<item>
+<title>Ứng dụng AI trong doanh nghiệp nhỏ: phần lớn đã dùng, rất ít đã tích hợp</title>
+<link>https://defygroup.ai/blog/vi/ai-adoption-small-business-integration-gap/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/vi/ai-adoption-small-business-integration-gap/</guid>
+<description>Ứng dụng AI trong doanh nghiệp nhỏ rất phổ biến, nhưng chỉ khoảng một trên bảy đã đưa AI vào việc cốt lõi. Vì sao thời gian là rào cản, kèm kế hoạch 90 ngày.</description>
+<category>Tăng trưởng SME</category>
+<dc:creator>Prof. Aleks Farseev</dc:creator>
+<pubDate>Wed, 21 Oct 2026 09:31:00 +0800</pubDate>
+</item>
+<item>
+<title>Cá nhân hóa bằng AI ở quy mô lớn mà không đánh mất niềm tin của khách hàng</title>
+<link>https://defygroup.ai/blog/vi/ai-personalization-at-scale-trust/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/vi/ai-personalization-at-scale-trust/</guid>
+<description>Cá nhân hóa bằng AI có thể chạm tới từng khách hàng, nhưng niềm tin là giới hạn. Cách dùng dữ liệu bên thứ nhất, sự đồng ý, rào chắn và thử nghiệm để mở rộng.</description>
+<category>AI doanh nghiệp lớn</category>
+<dc:creator>Dr. C. Daniel Onishchenko</dc:creator>
+<pubDate>Sun, 18 Oct 2026 08:24:00 +0800</pubDate>
+</item>
+<item>
+<title>Doanh nghiệp nhỏ của bạn có cần chatbot AI cho website không?</title>
+<link>https://defygroup.ai/blog/vi/ai-chatbot-for-small-business-website/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/vi/ai-chatbot-for-small-business-website/</guid>
+<description>Chatbot AI cho website có thể trả lời câu hỏi thường gặp, nhận đặt lịch và sàng lọc khách hàng. Khi nào nó giúp ích, khi nào gây hại và cách thiết lập.</description>
+<category>Tăng trưởng SME</category>
+<dc:creator>Kaitlin Khu</dc:creator>
+<pubDate>Thu, 15 Oct 2026 10:17:00 +0800</pubDate>
+</item>
+<item>
+<title>AI sales agent trong B2B: xây dựng lại khâu chuyển giao giữa marketing và sales</title>
+<link>https://defygroup.ai/blog/vi/ai-sales-agents-b2b-marketing-handoff/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/vi/ai-sales-agents-b2b-marketing-handoff/</guid>
+<description>AI sales agent nghiên cứu, theo dõi và sàng lọc tốt, nhưng người mua vẫn nhờ con người kiểm chứng AI. Cách xây dựng lại khâu chuyển giao marketing và sales B2B.</description>
+<category>AI doanh nghiệp lớn</category>
+<dc:creator>Harry Sharpe</dc:creator>
+<pubDate>Mon, 12 Oct 2026 09:10:00 +0800</pubDate>
+</item>
+<item>
+<title>Cách đo lường ROI của AI trong marketing cho doanh nghiệp nhỏ</title>
+<link>https://defygroup.ai/blog/vi/ai-marketing-roi-small-business/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/vi/ai-marketing-roi-small-business/</guid>
+<description>Cách đo ROI của AI trong marketing doanh nghiệp nhỏ: lập số liệu nền, theo dõi giờ tiết kiệm, chi phí mỗi đầu ra, tín hiệu doanh thu, tránh chỉ số phù phiếm.</description>
+<category>Tăng trưởng SME</category>
+<dc:creator>Dr. C. Daniel Onishchenko</dc:creator>
+<pubDate>Fri, 09 Oct 2026 08:03:00 +0800</pubDate>
+</item>
+<item>
+<title>An toàn thương hiệu với AI và gắn nhãn nội dung: điều marketer doanh nghiệp lớn cần biết</title>
+<link>https://defygroup.ai/blog/vi/ai-content-labelling-brand-safety/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/vi/ai-content-labelling-brand-safety/</guid>
+<description>An toàn thương hiệu với AI giờ gồm gắn nhãn nội dung AI và phòng chống deepfake. EU AI Act, Google, IAB và C2PA có ý nghĩa gì với đội ngũ doanh nghiệp lớn.</description>
+<category>AI doanh nghiệp lớn</category>
+<dc:creator>Kaitlin Khu</dc:creator>
+<pubDate>Tue, 06 Oct 2026 10:56:00 +0800</pubDate>
+</item>
+<item>
+<title>Quảng cáo AI cho doanh nghiệp nhỏ: chạy Performance Max và Advantage+ hiệu quả với ngân sách nhỏ</title>
+<link>https://defygroup.ai/blog/vi/ai-ads-small-business-performance-max-advantage-plus/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/vi/ai-ads-small-business-performance-max-advantage-plus/</guid>
+<description>Quảng cáo AI như Performance Max và Meta Advantage+ hiệu quả được với ngân sách nhỏ. Cách đặt mục tiêu, ngân sách, sáng tạo, tracking và khi nào nên can thiệp.</description>
+<category>Tăng trưởng SME</category>
+<dc:creator>Harry Sharpe</dc:creator>
+<pubDate>Sat, 03 Oct 2026 09:49:00 +0800</pubDate>
+</item>
+<item>
+<title>Kiểm thử sáng tạo bằng AI ở quy mô doanh nghiệp lớn: pre-test trước khi chi tiền</title>
+<link>https://defygroup.ai/blog/vi/ai-creative-testing-pre-testing-scale/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/vi/ai-creative-testing-pre-testing-scale/</guid>
+<description>Kiểm thử sáng tạo bằng AI chấm điểm hàng trăm quảng cáo trước khi chi media. Độ chính xác, hạn chế của mô hình attention và cách thiết kế chương trình.</description>
+<category>AI doanh nghiệp lớn</category>
+<dc:creator>Dr. C. Daniel Onishchenko</dc:creator>
+<pubDate>Wed, 30 Sep 2026 08:42:00 +0800</pubDate>
+</item>
+<item>
+<title>Công cụ AI marketing cho doanh nghiệp nhỏ: một stack tinh gọn tự bù đắp chi phí</title>
+<link>https://defygroup.ai/blog/vi/ai-marketing-tools-small-business-lean-stack/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/vi/ai-marketing-tools-small-business-lean-stack/</guid>
+<description>Doanh nghiệp nhỏ cần công cụ AI marketing nào? Chọn bốn, năm công cụ theo việc, bắt đầu từ gói miễn phí, đặt trần chi phí và kết nối những gì giữ lại.</description>
+<category>Tăng trưởng SME</category>
+<dc:creator>Kaitlin Khu</dc:creator>
+<pubDate>Sun, 27 Sep 2026 10:35:00 +0800</pubDate>
+</item>
+<item>
+<title>Agentic AI trong marketing doanh nghiệp lớn: mô hình vận hành cho agent và con người</title>
+<link>https://defygroup.ai/blog/vi/agentic-ai-enterprise-marketing-operating-model/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/vi/agentic-ai-enterprise-marketing-operating-model/</guid>
+<description>Agentic AI đang đi từ thí điểm vào vận hành thực tế trong marketing. Mô hình vận hành cho vai trò, phê duyệt, chi phí giám sát và chỉ số chứng minh hiệu quả.</description>
+<category>AI doanh nghiệp lớn</category>
+<dc:creator>Prof. Aleks Farseev</dc:creator>
+<pubDate>Thu, 24 Sep 2026 09:28:00 +0800</pubDate>
+</item>
+<item>
+<title>Tạo nội dung bằng AI cho doanh nghiệp nhỏ mà không nghe giống mọi người khác</title>
+<link>https://defygroup.ai/blog/vi/ai-content-creation-small-business-without-generic/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/vi/ai-content-creation-small-business-without-generic/</guid>
+<description>Tạo nội dung bằng AI dễ khiến doanh nghiệp nhỏ na ná nhau. Dùng hướng dẫn giọng điệu, lời khách hàng thật, biên tập kỹ và biết việc gì không giao cho AI.</description>
+<category>Tăng trưởng SME</category>
+<dc:creator>Harry Sharpe</dc:creator>
+<pubDate>Mon, 21 Sep 2026 08:21:00 +0800</pubDate>
+</item>
+<item>
+<title>Claude cho marketing, ChatGPT hay Gemini? Chọn trợ lý AI cho đội ngũ doanh nghiệp lớn</title>
+<link>https://defygroup.ai/blog/vi/chatgpt-claude-gemini-enterprise-marketing-teams/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/vi/chatgpt-claude-gemini-enterprise-marketing-teams/</guid>
+<description>Claude cho marketing, ChatGPT hay Gemini? Cách đội marketing doanh nghiệp lớn đánh giá trợ lý AI theo quy trình, quyền truy cập dữ liệu, quản trị và connector.</description>
+<category>AI doanh nghiệp lớn</category>
+<dc:creator>Prof. Aleks Farseev</dc:creator>
+<pubDate>Fri, 18 Sep 2026 10:14:00 +0800</pubDate>
+</item>
+<item>
+<title>Chiến lược marketing AI cho doanh nghiệp nhỏ: kế hoạch 90 ngày</title>
+<link>https://defygroup.ai/blog/vi/ai-marketing-strategy-small-business-90-days/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/vi/ai-marketing-strategy-small-business-90-days/</guid>
+<description>Xây dựng chiến lược marketing AI trong 90 ngày: ghi lại thời gian của chủ doanh nghiệp, tự động hóa hai quy trình, giữ ngân sách nhỏ và đo theo số liệu nền.</description>
+<category>Tăng trưởng SME</category>
+<dc:creator>Prof. Aleks Farseev</dc:creator>
+<pubDate>Tue, 15 Sep 2026 09:07:00 +0800</pubDate>
+</item>
 <item>
 <title>Nên tự động hóa gì trong agency: ba câu hỏi cần trả lời trước</title>
 <link>https://defygroup.ai/blog/vi/before-you-automate-three-questions-agencies/</link>

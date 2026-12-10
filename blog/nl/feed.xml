@@ -1,12 +1,282 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:dc="http://purl.org/dc/elements/1.1/">
 <channel>
 <title>Defy — Het Defy Journal</title>
 <link>https://defygroup.ai/blog/nl/</link>
 <description>Notities uit de praktijk over bureau-economie, AI-adoptie en het vak van insight — geschreven voor onafhankelijke bureaus, in-house teams en iedereen die het beu is om door de netwerken overtroefd te worden.</description>
 <language>nl</language>
-<lastBuildDate>Tue, 20 Oct 2026 12:00:00 +0800</lastBuildDate>
+<lastBuildDate>Fri, 11 Dec 2026 08:30:00 +0800</lastBuildDate>
 <atom:link href="https://defygroup.ai/blog/nl/feed.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Zero-click search: hoe grote organisaties kliks uit AI Overviews en AI Mode moeten lezen</title>
+<link>https://defygroup.ai/blog/nl/ai-overviews-zero-click-search-console/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/nl/ai-overviews-zero-click-search-console/</guid>
+<description>Search Console toont nu kliks en CTR uit AI Overviews en AI Mode. Zo lees je die data in een wereld van zero-click search en rapporteer je ze aan het bestuur.</description>
+<category>AI in grote organisaties</category>
+<dc:creator>Dr. C. Daniel Onishchenko</dc:creator>
+<pubDate>Fri, 11 Dec 2026 08:30:00 +0800</pubDate>
+</item>
+<item>
+<title>AI shopping agents beginnen te kopen bij kleine webshops. Is die van jou er klaar voor?</title>
+<link>https://defygroup.ai/blog/nl/prepare-small-online-store-ai-shopping-agents/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/nl/prepare-small-online-store-ai-shopping-agents/</guid>
+<description>AI shopping agents beïnvloedden een kwart van de onlineverkoop in Cyber Week 2026. Wat een kleine webshop nu regelt: productdata, beleid, markup, checkout.</description>
+<category>Groei voor het mkb</category>
+<dc:creator>Harry Sharpe</dc:creator>
+<pubDate>Tue, 08 Dec 2026 10:23:00 +0800</pubDate>
+</item>
+<item>
+<title>AI in marketing bij grote organisaties: waarom de uitgaven stijgen terwijl zo weinig bedrijven rendement zien</title>
+<link>https://defygroup.ai/blog/nl/enterprise-ai-marketing-returns-gap/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/nl/enterprise-ai-marketing-returns-gap/</guid>
+<description>Grote bedrijven gaven in 2026 zo&#39;n $177 mld. uit aan AI, maar weinigen zien het terug in de P&amp;L. Waarom marketing achterblijft en hoe je workflows en data fixt.</description>
+<category>AI in grote organisaties</category>
+<dc:creator>Prof. Aleks Farseev</dc:creator>
+<pubDate>Sat, 05 Dec 2026 09:16:00 +0800</pubDate>
+</item>
+<item>
+<title>AI-workflowautomatisering voor marketing in het mkb: wat automatiseer je eerst?</title>
+<link>https://defygroup.ai/blog/nl/ai-workflow-automation-small-business-marketing/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/nl/ai-workflow-automation-small-business-marketing/</guid>
+<description>AI-workflowautomatisering voor marketing in het mkb: wat je eerst automatiseert, waar een mens moet goedkeuren en hoe je in een week één workflow opzet.</description>
+<category>Groei voor het mkb</category>
+<dc:creator>Kaitlin Khu</dc:creator>
+<pubDate>Wed, 02 Dec 2026 08:09:00 +0800</pubDate>
+</item>
+<item>
+<title>Model Context Protocol voor marketing: AI-assistenten veilig koppelen aan je data</title>
+<link>https://defygroup.ai/blog/nl/model-context-protocol-marketing-data/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/nl/model-context-protocol-marketing-data/</guid>
+<description>Wat het Model Context Protocol betekent voor marketing: hoe MCP AI-assistenten aan martechdata koppelt, de risico&#39;s en welke rechten je vooraf vastlegt.</description>
+<category>AI in grote organisaties</category>
+<dc:creator>Prof. Aleks Farseev</dc:creator>
+<pubDate>Sun, 29 Nov 2026 10:02:00 +0800</pubDate>
+</item>
+<item>
+<title>AI-CRM voor het mkb: wat het echt doet en of je moet overstappen</title>
+<link>https://defygroup.ai/blog/nl/ai-crm-small-business/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/nl/ai-crm-small-business/</guid>
+<description>Wat een AI-CRM echt doet voor het mkb: welke functies tijd besparen, waar AI-salesagents en leadscoring tekortschieten, en een checklist voor je overstapt.</description>
+<category>Groei voor het mkb</category>
+<dc:creator>Harry Sharpe</dc:creator>
+<pubDate>Thu, 26 Nov 2026 09:55:00 +0800</pubDate>
+</item>
+<item>
+<title>Generative engine optimization voor grote merken: grip op wat AI over je zegt</title>
+<link>https://defygroup.ai/blog/nl/generative-engine-optimization-enterprise-brand-accuracy/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/nl/generative-engine-optimization-enterprise-brand-accuracy/</guid>
+<description>Generative engine optimization voor grote merken: waarom earned media AI-citaties stuurt, hoe je merknauwkeurigheid in AI-antwoorden toetst en wie dat doet.</description>
+<category>AI in grote organisaties</category>
+<dc:creator>Dr. C. Daniel Onishchenko</dc:creator>
+<pubDate>Mon, 23 Nov 2026 08:48:00 +0800</pubDate>
+</item>
+<item>
+<title>E-mailmarketing met AI voor het mkb: minder schrijven, beter versturen</title>
+<link>https://defygroup.ai/blog/nl/ai-email-marketing-small-business/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/nl/ai-email-marketing-small-business/</guid>
+<description>E-mailmarketing met AI voor het mkb: gebruik AI voor concepten, onderwerpregels en segmenten, laat een mens controleren en regel je deliverability goed.</description>
+<category>Groei voor het mkb</category>
+<dc:creator>Kaitlin Khu</dc:creator>
+<pubDate>Fri, 20 Nov 2026 10:41:00 +0800</pubDate>
+</item>
+<item>
+<title>AI-governance voor marketingteams: praktisch beleid waaraan mensen zich echt houden</title>
+<link>https://defygroup.ai/blog/nl/ai-governance-marketing-teams/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/nl/ai-governance-marketing-teams/</guid>
+<description>AI-governance voor marketingteams na de EU AI Act: beleid op één pagina over goedkeuring, transparantie, data en leveranciers dat mensen echt gebruiken.</description>
+<category>AI in grote organisaties</category>
+<dc:creator>Kaitlin Khu</dc:creator>
+<pubDate>Tue, 17 Nov 2026 09:34:00 +0800</pubDate>
+</item>
+<item>
+<title>Answer engine optimization voor het mkb: zo word je aanbevolen door AI-assistenten</title>
+<link>https://defygroup.ai/blog/nl/answer-engine-optimization-small-business/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/nl/answer-engine-optimization-small-business/</guid>
+<description>Answer engine optimization voor het mkb: hoe ChatGPT en Google AI Overviews lokale bedrijven kiezen, en vijf dingen die je deze maand zelf regelt.</description>
+<category>Groei voor het mkb</category>
+<dc:creator>Prof. Aleks Farseev</dc:creator>
+<pubDate>Sat, 14 Nov 2026 08:27:00 +0800</pubDate>
+</item>
+<item>
+<title>Synthetische persona&#39;s in doelgroeponderzoek bij grote organisaties: waar ze helpen en waar ze misleiden</title>
+<link>https://defygroup.ai/blog/nl/synthetic-personas-audience-research/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/nl/synthetic-personas-audience-research/</guid>
+<description>Synthetische persona&#39;s maken doelgroeponderzoek sneller, maar nieuw onderzoek toont waar ze afwijken van echte mensen. Zo valideer en beheer je ze.</description>
+<category>AI in grote organisaties</category>
+<dc:creator>Dr. C. Daniel Onishchenko</dc:creator>
+<pubDate>Wed, 11 Nov 2026 10:20:00 +0800</pubDate>
+</item>
+<item>
+<title>Leadgeneratie met AI voor het mkb: meer klanten, zonder spammer te worden</title>
+<link>https://defygroup.ai/blog/nl/ai-lead-generation-small-business/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/nl/ai-lead-generation-small-business/</guid>
+<description>Leadgeneratie met AI helpt het mkb sneller reageren en beter kwalificeren. Waar AI-salesagents helpen, waar ze averechts werken en hoe je je inbox beschermt.</description>
+<category>Groei voor het mkb</category>
+<dc:creator>Harry Sharpe</dc:creator>
+<pubDate>Sun, 08 Nov 2026 09:13:00 +0800</pubDate>
+</item>
+<item>
+<title>AI-transformatie van de marketingfunctie: rollen, vaardigheden en het nieuwe organogram</title>
+<link>https://defygroup.ai/blog/nl/ai-transformation-marketing-roles-skills/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/nl/ai-transformation-marketing-roles-skills/</guid>
+<description>AI-transformatie verandert marketingteams. Wat gebeurt er met juniorfuncties, welke rollen en vaardigheden heb je nodig en hoe laat je bijscholing beklijven?</description>
+<category>AI in grote organisaties</category>
+<dc:creator>Kaitlin Khu</dc:creator>
+<pubDate>Thu, 05 Nov 2026 08:06:00 +0800</pubDate>
+</item>
+<item>
+<title>Klantsegmentatie met AI voor het mkb, met de data die je al hebt</title>
+<link>https://defygroup.ai/blog/nl/ai-customer-segmentation-small-business/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/nl/ai-customer-segmentation-small-business/</guid>
+<description>Klantsegmentatie met AI voor het mkb: gebruik je ordergeschiedenis, e-mailstatistieken en reviews om in één middag bruikbare segmenten te maken.</description>
+<category>Groei voor het mkb</category>
+<dc:creator>Dr. C. Daniel Onishchenko</dc:creator>
+<pubDate>Mon, 02 Nov 2026 10:59:00 +0800</pubDate>
+</item>
+<item>
+<title>AI-media-inkoop in grote organisaties: zo houd je grip op de black box</title>
+<link>https://defygroup.ai/blog/nl/ai-media-buying-black-box-control/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/nl/ai-media-buying-black-box-control/</guid>
+<description>AI-media-inkoop bepaalt nu biedingen, plaatsingen en doelgroepen voor je. Dit zijn de input, grenzen en tests die grote organisaties zelf in de hand houden.</description>
+<category>AI in grote organisaties</category>
+<dc:creator>Harry Sharpe</dc:creator>
+<pubDate>Fri, 30 Oct 2026 09:52:00 +0800</pubDate>
+</item>
+<item>
+<title>AI-socialmediamarketing voor kleine teams: social search, series en menselijk blijven</title>
+<link>https://defygroup.ai/blog/nl/ai-social-media-marketing-small-teams/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/nl/ai-social-media-marketing-small-teams/</guid>
+<description>AI-socialmediamarketing voor kleine teams: word gevonden via social search, plan korte video in series en gebruik AI zonder bereik of vertrouwen te verliezen.</description>
+<category>Groei voor het mkb</category>
+<dc:creator>Kaitlin Khu</dc:creator>
+<pubDate>Tue, 27 Oct 2026 08:45:00 +0800</pubDate>
+</item>
+<item>
+<title>Marketing mix modelling in het AI-tijdperk: zo meet je als de kliks verdwijnen</title>
+<link>https://defygroup.ai/blog/nl/marketing-mix-modelling-ai-era/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/nl/marketing-mix-modelling-ai-era/</guid>
+<description>Marketing mix modelling is terug nu AI-zoeken en privacyregels kliks wissen. Zo vormen open-source MMM, incrementaliteitstests en AI één meetsysteem.</description>
+<category>AI in grote organisaties</category>
+<dc:creator>Dr. C. Daniel Onishchenko</dc:creator>
+<pubDate>Sat, 24 Oct 2026 10:38:00 +0800</pubDate>
+</item>
+<item>
+<title>AI-adoptie in het mkb: de meeste ondernemers gebruiken het, weinigen hebben het ingebouwd</title>
+<link>https://defygroup.ai/blog/nl/ai-adoption-small-business-integration-gap/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/nl/ai-adoption-small-business-integration-gap/</guid>
+<description>AI-adoptie in het mkb is hoog, maar slechts één op de zeven bedrijven heeft AI in het kernwerk ingebouwd. Tijd is de kloof, niet budget. Plus een 90-dagenplan.</description>
+<category>Groei voor het mkb</category>
+<dc:creator>Prof. Aleks Farseev</dc:creator>
+<pubDate>Wed, 21 Oct 2026 09:31:00 +0800</pubDate>
+</item>
+<item>
+<title>AI-personalisatie op schaal zonder het vertrouwen van klanten te verliezen</title>
+<link>https://defygroup.ai/blog/nl/ai-personalization-at-scale-trust/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/nl/ai-personalization-at-scale-trust/</guid>
+<description>AI-personalisatie bereikt nu elke klant, maar vertrouwen is de grens. Zo schalen grote organisaties op met first-party data, toestemming, vangrails en tests.</description>
+<category>AI in grote organisaties</category>
+<dc:creator>Dr. C. Daniel Onishchenko</dc:creator>
+<pubDate>Sun, 18 Oct 2026 08:24:00 +0800</pubDate>
+</item>
+<item>
+<title>Heeft je kleine bedrijf een AI-chatbot voor de website nodig?</title>
+<link>https://defygroup.ai/blog/nl/ai-chatbot-for-small-business-website/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/nl/ai-chatbot-for-small-business-website/</guid>
+<description>Een AI-chatbot op je website beantwoordt vragen, neemt boekingen aan en kwalificeert leads. Wanneer helpt hij een klein bedrijf en hoe zet je hem goed op?</description>
+<category>Groei voor het mkb</category>
+<dc:creator>Kaitlin Khu</dc:creator>
+<pubDate>Thu, 15 Oct 2026 10:17:00 +0800</pubDate>
+</item>
+<item>
+<title>AI-salesagents in B2B: de overdracht tussen marketing en sales opnieuw opbouwen</title>
+<link>https://defygroup.ai/blog/nl/ai-sales-agents-b2b-marketing-handoff/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/nl/ai-sales-agents-b2b-marketing-handoff/</guid>
+<description>AI-salesagents onderzoeken, volgen op en kwalificeren, maar kopers checken AI-antwoorden bij mensen. Zo herbouw je de B2B-overdracht van marketing naar sales.</description>
+<category>AI in grote organisaties</category>
+<dc:creator>Harry Sharpe</dc:creator>
+<pubDate>Mon, 12 Oct 2026 09:10:00 +0800</pubDate>
+</item>
+<item>
+<title>Zo meet je de ROI van AI in de marketing van je kleine bedrijf</title>
+<link>https://defygroup.ai/blog/nl/ai-marketing-roi-small-business/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/nl/ai-marketing-roi-small-business/</guid>
+<description>Zo meet je AI-ROI in de marketing van je mkb-bedrijf: leg een nulmeting vast, volg tijdwinst, kosten per output en omzetsignalen, en vermijd ijdele metrics.</description>
+<category>Groei voor het mkb</category>
+<dc:creator>Dr. C. Daniel Onishchenko</dc:creator>
+<pubDate>Fri, 09 Oct 2026 08:03:00 +0800</pubDate>
+</item>
+<item>
+<title>AI-merkveiligheid en het labelen van content: wat marketeers in grote organisaties moeten weten</title>
+<link>https://defygroup.ai/blog/nl/ai-content-labelling-brand-safety/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/nl/ai-content-labelling-brand-safety/</guid>
+<description>AI-merkveiligheid betekent nu je eigen AI-content labelen en je wapenen tegen deepfakes. Wat de AI-verordening, Google, IAB en C2PA betekenen voor grote teams.</description>
+<category>AI in grote organisaties</category>
+<dc:creator>Kaitlin Khu</dc:creator>
+<pubDate>Tue, 06 Oct 2026 10:56:00 +0800</pubDate>
+</item>
+<item>
+<title>AI-advertenties voor kleine bedrijven: Performance Max en Advantage+ laten werken met een klein budget</title>
+<link>https://defygroup.ai/blog/nl/ai-ads-small-business-performance-max-advantage-plus/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/nl/ai-ads-small-business-performance-max-advantage-plus/</guid>
+<description>AI-advertenties zoals Performance Max en Advantage+ werken ook bij een klein budget. Regel doel, budget, creatie en tracking, en weet wanneer je ingrijpt.</description>
+<category>Groei voor het mkb</category>
+<dc:creator>Harry Sharpe</dc:creator>
+<pubDate>Sat, 03 Oct 2026 09:49:00 +0800</pubDate>
+</item>
+<item>
+<title>AI-creatietests op grote schaal: pretest voordat je uitgeeft</title>
+<link>https://defygroup.ai/blog/nl/ai-creative-testing-pre-testing-scale/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/nl/ai-creative-testing-pre-testing-scale/</guid>
+<description>AI-creatietests scoren honderden advertenties vóór de media-inzet. Hoe nauwkeurig ze zijn, waar attentiemodellen tekortschieten en hoe je een programma opzet.</description>
+<category>AI in grote organisaties</category>
+<dc:creator>Dr. C. Daniel Onishchenko</dc:creator>
+<pubDate>Wed, 30 Sep 2026 08:42:00 +0800</pubDate>
+</item>
+<item>
+<title>AI-marketingtools voor kleine bedrijven: een slanke stack die zichzelf terugverdient</title>
+<link>https://defygroup.ai/blog/nl/ai-marketing-tools-small-business-lean-stack/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/nl/ai-marketing-tools-small-business-lean-stack/</guid>
+<description>Welke AI-marketingtools heeft een klein bedrijf nodig? Kies er vier of vijf per taak, begin gratis, begrens de maandrekening en koppel wat je houdt.</description>
+<category>Groei voor het mkb</category>
+<dc:creator>Kaitlin Khu</dc:creator>
+<pubDate>Sun, 27 Sep 2026 10:35:00 +0800</pubDate>
+</item>
+<item>
+<title>Agentic AI in marketing bij grote organisaties: een operationeel model voor agents en mensen</title>
+<link>https://defygroup.ai/blog/nl/agentic-ai-enterprise-marketing-operating-model/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/nl/agentic-ai-enterprise-marketing-operating-model/</guid>
+<description>Agentic AI gaat in marketing van pilot naar productie. Een operationeel model voor rollen, goedkeuringen, toezichtskosten en metrics die tonen dat het loont.</description>
+<category>AI in grote organisaties</category>
+<dc:creator>Prof. Aleks Farseev</dc:creator>
+<pubDate>Thu, 24 Sep 2026 09:28:00 +0800</pubDate>
+</item>
+<item>
+<title>AI-contentcreatie voor kleine bedrijven zonder te klinken als iedereen</title>
+<link>https://defygroup.ai/blog/nl/ai-content-creation-small-business-without-generic/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/nl/ai-content-creation-small-business-without-generic/</guid>
+<description>AI-contentcreatie laat kleine bedrijven op elkaar lijken. Gebruik een toonrichtlijn en echte klanttaal, redigeer stevig en weet wat je nooit automatiseert.</description>
+<category>Groei voor het mkb</category>
+<dc:creator>Harry Sharpe</dc:creator>
+<pubDate>Mon, 21 Sep 2026 08:21:00 +0800</pubDate>
+</item>
+<item>
+<title>Claude voor marketing, ChatGPT of Gemini? AI-assistenten kiezen voor grote marketingteams</title>
+<link>https://defygroup.ai/blog/nl/chatgpt-claude-gemini-enterprise-marketing-teams/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/nl/chatgpt-claude-gemini-enterprise-marketing-teams/</guid>
+<description>Claude voor marketing, ChatGPT of Gemini? Zo beoordelen grote marketingteams AI-assistenten op workflows, datatoegang, beheer en connectoren.</description>
+<category>AI in grote organisaties</category>
+<dc:creator>Prof. Aleks Farseev</dc:creator>
+<pubDate>Fri, 18 Sep 2026 10:14:00 +0800</pubDate>
+</item>
+<item>
+<title>Een AI-marketingstrategie voor kleine bedrijven: een plan van 90 dagen</title>
+<link>https://defygroup.ai/blog/nl/ai-marketing-strategy-small-business-90-days/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/nl/ai-marketing-strategy-small-business-90-days/</guid>
+<description>Bouw in 90 dagen een AI-marketingstrategie: houd bij waar je tijd heen gaat, automatiseer twee workflows, houd het budget klein en meet tegen een nulmeting.</description>
+<category>Groei voor het mkb</category>
+<dc:creator>Prof. Aleks Farseev</dc:creator>
+<pubDate>Tue, 15 Sep 2026 09:07:00 +0800</pubDate>
+</item>
 <item>
 <title>Wat automatiseren bij een bureau: drie vragen om eerst te beantwoorden</title>
 <link>https://defygroup.ai/blog/nl/before-you-automate-three-questions-agencies/</link>

@@ -1,12 +1,282 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:dc="http://purl.org/dc/elements/1.1/">
 <channel>
 <title>Defy — Defy 洞察</title>
 <link>https://defygroup.ai/blog/zh-hant/</link>
 <description>關於代理商經濟、AI 落地與洞察手藝的一線筆記——寫給獨立代理商、品牌內部團隊，以及所有不想再被大集團碾壓的人。</description>
 <language>zh-Hant</language>
-<lastBuildDate>Fri, 16 Oct 2026 12:00:00 +0800</lastBuildDate>
+<lastBuildDate>Fri, 11 Dec 2026 08:30:00 +0800</lastBuildDate>
 <atom:link href="https://defygroup.ai/blog/zh-hant/feed.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>零點擊搜尋：企業團隊該如何解讀 AI Overviews 與 AI Mode 的點擊數據</title>
+<link>https://defygroup.ai/blog/zh-hant/ai-overviews-zero-click-search-console/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/zh-hant/ai-overviews-zero-click-search-console/</guid>
+<description>Search Console 現已顯示 AI Overviews 與 AI Mode 的點擊與點閱率。在零點擊搜尋時代如何解讀數據，並向董事會報告。</description>
+<category>企業級 AI</category>
+<dc:creator>Dr. C. Daniel Onishchenko</dc:creator>
+<pubDate>Fri, 11 Dec 2026 08:30:00 +0800</pubDate>
+</item>
+<item>
+<title>AI 購物代理開始向小型網店下單了，你的網店準備好了嗎？</title>
+<link>https://defygroup.ai/blog/zh-hant/prepare-small-online-store-ai-shopping-agents/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/zh-hant/prepare-small-online-store-ai-shopping-agents/</guid>
+<description>AI 購物代理左右了 2026 年 Cyber Week 約四分之一的線上銷售。小型網店現在該修正的：商品資料、政策、標記與結帳。</description>
+<category>中小企業成長</category>
+<dc:creator>Harry Sharpe</dc:creator>
+<pubDate>Tue, 08 Dec 2026 10:23:00 +0800</pubDate>
+</item>
+<item>
+<title>行銷中的企業級 AI：為什麼支出暴增，見到回報的卻寥寥無幾</title>
+<link>https://defygroup.ai/blog/zh-hant/enterprise-ai-marketing-returns-gap/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/zh-hant/enterprise-ai-marketing-returns-gap/</guid>
+<description>2026 年企業 AI 支出約達 1,770 億美元，卻少有企業能對應到損益表。行銷回報為何落後，以及如何修正流程、資料與權責。</description>
+<category>企業級 AI</category>
+<dc:creator>Prof. Aleks Farseev</dc:creator>
+<pubDate>Sat, 05 Dec 2026 09:16:00 +0800</pubDate>
+</item>
+<item>
+<title>小型企業行銷的 AI 工作流程自動化：該先自動化什麼？</title>
+<link>https://defygroup.ai/blog/zh-hant/ai-workflow-automation-small-business-marketing/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/zh-hant/ai-workflow-automation-small-business-marketing/</guid>
+<description>小型企業行銷的 AI 工作流程自動化：該先自動化什麼、哪些環節必須由人核准，以及如何在一週內建立一個工作流程。</description>
+<category>中小企業成長</category>
+<dc:creator>Kaitlin Khu</dc:creator>
+<pubDate>Wed, 02 Dec 2026 08:09:00 +0800</pubDate>
+</item>
+<item>
+<title>行銷人的 Model Context Protocol：安全地把 AI 助理接上你的資料</title>
+<link>https://defygroup.ai/blog/zh-hant/model-context-protocol-marketing-data/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/zh-hant/model-context-protocol-marketing-data/</guid>
+<description>Model Context Protocol 對行銷團隊的意義：MCP 如何串接 AI 助理與行銷科技資料、有哪些風險，以及上線前該設好的權限。</description>
+<category>企業級 AI</category>
+<dc:creator>Prof. Aleks Farseev</dc:creator>
+<pubDate>Sun, 29 Nov 2026 10:02:00 +0800</pubDate>
+</item>
+<item>
+<title>小型企業的 AI CRM：它真正能做什麼，以及該不該換</title>
+<link>https://defygroup.ai/blog/zh-hant/ai-crm-small-business/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/zh-hant/ai-crm-small-business/</guid>
+<description>AI CRM 對小型企業真正有什麼用：哪些功能省時、AI 業務代理與名單評分的不足，以及更換前的檢查清單。</description>
+<category>中小企業成長</category>
+<dc:creator>Harry Sharpe</dc:creator>
+<pubDate>Thu, 26 Nov 2026 09:55:00 +0800</pubDate>
+</item>
+<item>
+<title>企業品牌的生成式引擎優化（GEO）：管理 AI 怎麼談論你</title>
+<link>https://defygroup.ai/blog/zh-hant/generative-engine-optimization-enterprise-brand-accuracy/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/zh-hant/generative-engine-optimization-enterprise-brand-accuracy/</guid>
+<description>企業品牌的生成式引擎優化：為何贏得媒體主導 AI 引用、如何稽核各 AI 引擎的品牌正確性，以及由誰負責。</description>
+<category>企業級 AI</category>
+<dc:creator>Dr. C. Daniel Onishchenko</dc:creator>
+<pubDate>Mon, 23 Nov 2026 08:48:00 +0800</pubDate>
+</item>
+<item>
+<title>小型企業的 AI 電子郵件行銷：寫得更少，寄得更好</title>
+<link>https://defygroup.ai/blog/zh-hant/ai-email-marketing-small-business/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/zh-hant/ai-email-marketing-small-business/</guid>
+<description>小型企業 AI 電子郵件行銷：用 AI 寫草稿、主旨與分眾，保留人工把關，並在收件匣 AI 普及時顧好送達率。</description>
+<category>中小企業成長</category>
+<dc:creator>Kaitlin Khu</dc:creator>
+<pubDate>Fri, 20 Nov 2026 10:41:00 +0800</pubDate>
+</item>
+<item>
+<title>行銷團隊的 AI 治理：一份大家真的會遵守的實用政策</title>
+<link>https://defygroup.ai/blog/zh-hant/ai-governance-marketing-teams/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/zh-hant/ai-governance-marketing-teams/</guid>
+<description>歐盟 AI 法上路後的行銷團隊 AI 治理：一頁涵蓋核准、揭露、資料與供應商審查，大家真正會用的政策。</description>
+<category>企業級 AI</category>
+<dc:creator>Kaitlin Khu</dc:creator>
+<pubDate>Tue, 17 Nov 2026 09:34:00 +0800</pubDate>
+</item>
+<item>
+<title>小型企業的答案引擎優化（AEO）：如何讓 AI 助理推薦你</title>
+<link>https://defygroup.ai/blog/zh-hant/answer-engine-optimization-small-business/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/zh-hant/answer-engine-optimization-small-business/</guid>
+<description>小型企業答案引擎優化：ChatGPT 與 Google AI Overviews 如何挑選在地商家，以及老闆這個月就能掌握的五件事。</description>
+<category>中小企業成長</category>
+<dc:creator>Prof. Aleks Farseev</dc:creator>
+<pubDate>Sat, 14 Nov 2026 08:27:00 +0800</pubDate>
+</item>
+<item>
+<title>企業受眾研究中的合成人物誌：何時有幫助、何時會誤導</title>
+<link>https://defygroup.ai/blog/zh-hant/synthetic-personas-audience-research/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/zh-hant/synthetic-personas-audience-research/</guid>
+<description>合成人物誌讓受眾研究更快，但新研究揭示它與真人的落差。企業團隊該如何驗證與治理 AI 受眾研究。</description>
+<category>企業級 AI</category>
+<dc:creator>Dr. C. Daniel Onishchenko</dc:creator>
+<pubDate>Wed, 11 Nov 2026 10:20:00 +0800</pubDate>
+</item>
+<item>
+<title>小型企業的 AI 潛在客戶開發：爭取更多客戶，又不淪為垃圾信</title>
+<link>https://defygroup.ai/blog/zh-hant/ai-lead-generation-small-business/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/zh-hant/ai-lead-generation-small-business/</guid>
+<description>AI 潛在客戶開發能幫小型企業更快回覆、更準篩選。AI 業務代理何時有用、何時適得其反，以及如何保護寄件信譽。</description>
+<category>中小企業成長</category>
+<dc:creator>Harry Sharpe</dc:creator>
+<pubDate>Sun, 08 Nov 2026 09:13:00 +0800</pubDate>
+</item>
+<item>
+<title>行銷部門的 AI 轉型：職務、技能與新的組織架構</title>
+<link>https://defygroup.ai/blog/zh-hant/ai-transformation-marketing-roles-skills/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/zh-hant/ai-transformation-marketing-roles-skills/</guid>
+<description>AI 轉型正在重塑行銷團隊。基層職務會怎樣、需要哪些新職務與技能，以及如何讓 AI 技能培訓真正落地。</description>
+<category>企業級 AI</category>
+<dc:creator>Kaitlin Khu</dc:creator>
+<pubDate>Thu, 05 Nov 2026 08:06:00 +0800</pubDate>
+</item>
+<item>
+<title>小型企業的 AI 顧客分群：用你手上已有的資料就能做</title>
+<link>https://defygroup.ai/blog/zh-hant/ai-customer-segmentation-small-business/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/zh-hant/ai-customer-segmentation-small-business/</guid>
+<description>小型企業 AI 顧客分群：運用手邊的訂單紀錄、電子報互動與評論，一個下午就能建立實用的客群。</description>
+<category>中小企業成長</category>
+<dc:creator>Dr. C. Daniel Onishchenko</dc:creator>
+<pubDate>Mon, 02 Nov 2026 10:59:00 +0800</pubDate>
+</item>
+<item>
+<title>企業的 AI 媒體採購：如何掌控這個黑盒子</title>
+<link>https://defygroup.ai/blog/zh-hant/ai-media-buying-black-box-control/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/zh-hant/ai-media-buying-black-box-control/</guid>
+<description>AI 媒體採購已替你決定出價、版位與受眾。本文說明企業團隊至今仍能掌控的輸入、防護規則與測試。</description>
+<category>企業級 AI</category>
+<dc:creator>Harry Sharpe</dc:creator>
+<pubDate>Fri, 30 Oct 2026 09:52:00 +0800</pubDate>
+</item>
+<item>
+<title>小團隊的 AI 社群行銷：社群搜尋、系列影片，以及保有人味</title>
+<link>https://defygroup.ai/blog/zh-hant/ai-social-media-marketing-small-teams/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/zh-hant/ai-social-media-marketing-small-teams/</guid>
+<description>小團隊的 AI 社群行銷：如何出現在社群搜尋中、以系列規劃短影音，並在 Instagram 上運用 AI 又不損失觸及或信任。</description>
+<category>中小企業成長</category>
+<dc:creator>Kaitlin Khu</dc:creator>
+<pubDate>Tue, 27 Oct 2026 08:45:00 +0800</pubDate>
+</item>
+<item>
+<title>AI 時代的行銷組合模型：點擊消失後，該如何衡量</title>
+<link>https://defygroup.ai/blog/zh-hant/marketing-mix-modelling-ai-era/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/zh-hant/marketing-mix-modelling-ai-era/</guid>
+<description>AI 搜尋和隱私規範讓點擊消失，行銷組合模型重回主流。開源 MMM、增量測試和 AI 如何整合成一套衡量系統。</description>
+<category>企業級 AI</category>
+<dc:creator>Dr. C. Daniel Onishchenko</dc:creator>
+<pubDate>Sat, 24 Oct 2026 10:38:00 +0800</pubDate>
+</item>
+<item>
+<title>小型企業的 AI 導入：多數老闆在用，卻很少真正融入營運</title>
+<link>https://defygroup.ai/blog/zh-hant/ai-adoption-small-business-integration-gap/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/zh-hant/ai-adoption-small-business-integration-gap/</guid>
+<description>小型企業 AI 導入率很高，但只有約七分之一真正把 AI 融入核心工作。落差在時間而非預算，附一份 90 天計畫。</description>
+<category>中小企業成長</category>
+<dc:creator>Prof. Aleks Farseev</dc:creator>
+<pubDate>Wed, 21 Oct 2026 09:31:00 +0800</pubDate>
+</item>
+<item>
+<title>大規模推動 AI 個人化，又不失去顧客的信任</title>
+<link>https://defygroup.ai/blog/zh-hant/ai-personalization-at-scale-trust/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/zh-hant/ai-personalization-at-scale-trust/</guid>
+<description>AI 個人化如今能觸及每一位顧客，但信任才是極限。企業團隊如何運用第一方資料、同意機制、防護規則和測試來擴大規模。</description>
+<category>企業級 AI</category>
+<dc:creator>Dr. C. Daniel Onishchenko</dc:creator>
+<pubDate>Sun, 18 Oct 2026 08:24:00 +0800</pubDate>
+</item>
+<item>
+<title>你的小型企業網站需要 AI 聊天機器人嗎？</title>
+<link>https://defygroup.ai/blog/zh-hant/ai-chatbot-for-small-business-website/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/zh-hant/ai-chatbot-for-small-business-website/</guid>
+<description>網站 AI 聊天機器人能回答常見問題、接受預約和篩選名單。何時對小型企業有幫助、何時有害，以及如何設定。</description>
+<category>中小企業成長</category>
+<dc:creator>Kaitlin Khu</dc:creator>
+<pubDate>Thu, 15 Oct 2026 10:17:00 +0800</pubDate>
+</item>
+<item>
+<title>B2B 的 AI 銷售代理：重建行銷與業務之間的交接</title>
+<link>https://defygroup.ai/blog/zh-hant/ai-sales-agents-b2b-marketing-handoff/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/zh-hant/ai-sales-agents-b2b-marketing-handoff/</guid>
+<description>AI 銷售代理能做研究、追蹤和資格篩選，但買方仍會找真人核對 AI 的答案。如何重建 B2B 行銷與業務的交接。</description>
+<category>企業級 AI</category>
+<dc:creator>Harry Sharpe</dc:creator>
+<pubDate>Mon, 12 Oct 2026 09:10:00 +0800</pubDate>
+</item>
+<item>
+<title>如何衡量小型企業 AI 行銷的投資報酬率</title>
+<link>https://defygroup.ai/blog/zh-hant/ai-marketing-roi-small-business/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/zh-hant/ai-marketing-roi-small-business/</guid>
+<description>如何衡量小型企業 AI 行銷的投資報酬率：建立基準、追蹤省下的時間、單件產出成本和營收訊號，並避開虛榮指標。</description>
+<category>中小企業成長</category>
+<dc:creator>Dr. C. Daniel Onishchenko</dc:creator>
+<pubDate>Fri, 09 Oct 2026 08:03:00 +0800</pubDate>
+</item>
+<item>
+<title>AI 品牌安全與內容標示：企業行銷人員必須知道的事</title>
+<link>https://defygroup.ai/blog/zh-hant/ai-content-labelling-brand-safety/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/zh-hant/ai-content-labelling-brand-safety/</guid>
+<description>AI 品牌安全如今包括標示自家 AI 內容、防範深偽。歐盟 AI 法案、Google、IAB 和 C2PA 對企業團隊意味著什麼。</description>
+<category>企業級 AI</category>
+<dc:creator>Kaitlin Khu</dc:creator>
+<pubDate>Tue, 06 Oct 2026 10:56:00 +0800</pubDate>
+</item>
+<item>
+<title>小型企業的 AI 廣告：小預算也能用好 Performance Max 和 Advantage+</title>
+<link>https://defygroup.ai/blog/zh-hant/ai-ads-small-business-performance-max-advantage-plus/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/zh-hant/ai-ads-small-business-performance-max-advantage-plus/</guid>
+<description>Performance Max 和 Meta Advantage+ 等 AI 廣告，小預算也能奏效。如何設定目標、預算、素材與追蹤，以及何時該介入。</description>
+<category>中小企業成長</category>
+<dc:creator>Harry Sharpe</dc:creator>
+<pubDate>Sat, 03 Oct 2026 09:49:00 +0800</pubDate>
+</item>
+<item>
+<title>企業規模的 AI 創意測試：投放前先做前測</title>
+<link>https://defygroup.ai/blog/zh-hant/ai-creative-testing-pre-testing-scale/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/zh-hant/ai-creative-testing-pre-testing-scale/</guid>
+<description>AI 創意測試能在投入媒體預算前為數百支廣告評分。它有多準確、注意力模型的不足之處，以及如何設計一套測試計畫。</description>
+<category>企業級 AI</category>
+<dc:creator>Dr. C. Daniel Onishchenko</dc:creator>
+<pubDate>Wed, 30 Sep 2026 08:42:00 +0800</pubDate>
+</item>
+<item>
+<title>小型企業的 AI 行銷工具：一套能自己回本的精簡組合</title>
+<link>https://defygroup.ai/blog/zh-hant/ai-marketing-tools-small-business-lean-stack/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/zh-hant/ai-marketing-tools-small-business-lean-stack/</guid>
+<description>小型企業到底需要哪些 AI 行銷工具？依任務挑四到五個，先用免費方案，設定每月預算上限，並把留下的工具串連起來。</description>
+<category>中小企業成長</category>
+<dc:creator>Kaitlin Khu</dc:creator>
+<pubDate>Sun, 27 Sep 2026 10:35:00 +0800</pubDate>
+</item>
+<item>
+<title>企業行銷的代理式 AI：讓 AI 代理與人協作的營運模式</title>
+<link>https://defygroup.ai/blog/zh-hant/agentic-ai-enterprise-marketing-operating-model/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/zh-hant/agentic-ai-enterprise-marketing-operating-model/</guid>
+<description>代理式 AI 正從試點走向企業行銷的正式運作。一套涵蓋角色、核准、監督成本與成效指標的營運模式，證明它值得投資。</description>
+<category>企業級 AI</category>
+<dc:creator>Prof. Aleks Farseev</dc:creator>
+<pubDate>Thu, 24 Sep 2026 09:28:00 +0800</pubDate>
+</item>
+<item>
+<title>小型企業的 AI 內容創作：如何不跟別人寫得一模一樣</title>
+<link>https://defygroup.ai/blog/zh-hant/ai-content-creation-small-business-without-generic/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/zh-hant/ai-content-creation-small-business-without-generic/</guid>
+<description>AI 內容創作讓小型企業聽起來千篇一律。用品牌語氣指南、真實顧客用語和嚴格編修找回自己的聲音，並分清哪些絕不能自動化。</description>
+<category>中小企業成長</category>
+<dc:creator>Harry Sharpe</dc:creator>
+<pubDate>Mon, 21 Sep 2026 08:21:00 +0800</pubDate>
+</item>
+<item>
+<title>行銷用 Claude、ChatGPT 還是 Gemini？企業團隊如何挑選 AI 助理</title>
+<link>https://defygroup.ai/blog/zh-hant/chatgpt-claude-gemini-enterprise-marketing-teams/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/zh-hant/chatgpt-claude-gemini-enterprise-marketing-teams/</guid>
+<description>行銷用 Claude、ChatGPT 還是 Gemini？企業行銷團隊應從工作流程、資料存取、管理控制與連接器來評估 AI 助理。</description>
+<category>企業級 AI</category>
+<dc:creator>Prof. Aleks Farseev</dc:creator>
+<pubDate>Fri, 18 Sep 2026 10:14:00 +0800</pubDate>
+</item>
+<item>
+<title>小型企業的 AI 行銷策略：一份 90 天計畫</title>
+<link>https://defygroup.ai/blog/zh-hant/ai-marketing-strategy-small-business-90-days/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/zh-hant/ai-marketing-strategy-small-business-90-days/</guid>
+<description>用 90 天建立 AI 行銷策略：記錄老闆的時間花在哪裡、自動化兩個工作流程、控制預算，並以真實基準衡量成效。</description>
+<category>中小企業成長</category>
+<dc:creator>Prof. Aleks Farseev</dc:creator>
+<pubDate>Tue, 15 Sep 2026 09:07:00 +0800</pubDate>
+</item>
 <item>
 <title>代理商該自動化什麼？動手前先回答三個問題</title>
 <link>https://defygroup.ai/blog/zh-hant/before-you-automate-three-questions-agencies/</link>
