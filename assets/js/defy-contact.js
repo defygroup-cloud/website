@@ -5,7 +5,12 @@
  * - Any element with [data-defy-book] opens the Calendly 30-minute call booking in an on-page popup.
  *
  * Both are progressive: without JavaScript the links still work (mailto: and the Calendly page).
- * Optional attribute data-loc="…" is sent to Google Analytics as the click location.
+ * Optional attribute data-loc="…" is sent as the click location.
+ *
+ * Analytics: events go to the dataLayer through window.defyTrack (assets/js/defy-analytics.js),
+ * and Google Tag Manager (GTM-WFZD3C46) forwards them to GA4. Event names:
+ *   lead_form_open, generate_lead (key event), demo_open, demo_time_selected,
+ *   book_demo (key event), popup_close
  */
 (function () {
   'use strict';
@@ -40,7 +45,13 @@
   var t = T[lang] || T[lang.split('-')[0]] || (lang === 'zh' ? T['zh-hans'] : null) || T.en;
 
   function ga(name, params) {
-    try { if (typeof window.gtag === 'function') window.gtag('event', name, params || {}); } catch (e) {}
+    try {
+      if (typeof window.defyTrack === 'function') { window.defyTrack(name, params || {}); return; }
+      var o = { event: name };
+      params = params || {};
+      for (var k in params) if (Object.prototype.hasOwnProperty.call(params, k)) o[k] = params[k];
+      (window.dataLayer = window.dataLayer || []).push(o);
+    } catch (e) {}
   }
 
   /* ---------- styles (injected once) ---------- */
@@ -139,6 +150,11 @@
 
   function close() {
     if (!current) return;
+    ga('popup_close', {
+      popup: current === cal ? 'demo' : 'lead',
+      location: current.loc || '',
+      completed: current === cal ? (cal.booked ? 'yes' : 'no') : (leadSent ? 'yes' : 'no')
+    });
     hide(current);
     current = null;
     document.documentElement.classList.remove('dfy-lock');
@@ -181,7 +197,6 @@
     alt.querySelector('span').textContent = t.alt;
     alt.querySelector('button').textContent = t.book + ' →';
     alt.querySelector('button').addEventListener('click', function () {
-      ga('book_call_click', { location: leadSent ? 'lead_form_success' : 'lead_form' });
       openBook(leadSent ? 'lead_form_success' : 'lead_form');
     });
     lead.inner.appendChild(alt);
@@ -234,7 +249,7 @@
     }
     cal.loc = loc;
     show(cal);
-    ga('book_call_open', { location: loc || '' });
+    ga('demo_open', { location: loc || '' });
   }
 
   /* ---------- messages from the embedded pages ---------- */
@@ -252,9 +267,12 @@
       }
     }
     if (e.origin === CAL_ORIGIN && d && typeof d.event === 'string' && d.event.indexOf('calendly.') === 0) {
+      if (d.event === 'calendly.date_and_time_selected') {
+        ga('demo_time_selected', { location: (cal && cal.loc) || '' });
+      }
       if (d.event === 'calendly.event_scheduled') {
         if (cal) cal.booked = true;
-        ga('book_call_scheduled', { location: (cal && cal.loc) || '' });
+        ga('book_demo', { location: (cal && cal.loc) || '', method: 'calendly' });
       }
     }
   });
@@ -267,7 +285,6 @@
     e.preventDefault();
     var loc = a.getAttribute('data-loc') || '';
     if (a.hasAttribute('data-defy-book')) {
-      ga('book_call_click', { location: loc });
       openBook(loc);
     } else {
       openLead(loc);

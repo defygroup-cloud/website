@@ -77,15 +77,14 @@
 <link rel="alternate" type="application/rss+xml" title="Defy Journal" href="/blog/feed.xml">
 <link rel="alternate" type="application/rss+xml" title="Defy 洞察" href="/blog/zh/feed.xml">
 <link rel="alternate" type="text/plain" title="LLM index" href="/llms.txt">
-<!-- Google tag (gtag.js) -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-LPDJLDH8ZT"></script>
-<script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
-
-  gtag('config', 'G-LPDJLDH8ZT');
-</script>
+<!-- Google Tag Manager (GA4 G-LPDJLDH8ZT and all site events are configured in GTM) -->
+<script>window.dataLayer=window.dataLayer||[];(function(){var s=function(c,n,p){if(c!=='event')return;var o={event:n};p=p||{};for(var k in p)o[k]=p[k];window.dataLayer.push(o);};s.__defyShim=true;window.gtag=window.gtag||s;})();
+(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+})(window,document,'script','dataLayer','GTM-WFZD3C46');</script>
+<!-- End Google Tag Manager -->
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;0,800;0,900;1,400;1,900&family=DM+Sans:wght@400;500;700&display=swap&family=Noto+Sans+SC:wght@400;500;700&family=Noto+Serif+SC:wght@700;900" rel="stylesheet">
@@ -96,6 +95,7 @@
 
 </head>
 <body>
+<!-- Google Tag Manager (noscript) --><noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-WFZD3C46" height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript><!-- End Google Tag Manager (noscript) -->
 <a class="skip" href="#main">本页目录</a>
 <header class="dh">
   <div class="wrap dh-in">
@@ -108,8 +108,8 @@
       <a href="/blog/zh/" class="on">洞察</a>
     </nav>
     <div class="dh-r">
-      <a class="btn btn-o" href="https://cloud.defygroup.ai" rel="noopener" onclick="try{gtag('event','login_click',{location:'blog_header'})}catch(e){}">登录</a>
-      <a data-defy-book data-loc="blog_header" class="btn btn-r" href="https://calendly.com/harry-defygroup/30min" target="_blank" rel="noopener" onclick="try{gtag('event','contact_click',{location:'blog_header'})}catch(e){}">预约演示</a>
+      <a class="btn btn-o" href="https://cloud.defygroup.ai" rel="noopener" data-loc="blog_header">登录</a>
+      <a data-defy-book data-loc="blog_header" class="btn btn-r" href="https://calendly.com/harry-defygroup/30min" target="_blank" rel="noopener">预约演示</a>
       <button class="menu" aria-label="Menu" aria-expanded="false" onclick="var n=document.querySelector('.dh-nav');var o=n.classList.toggle('open');this.setAttribute('aria-expanded',o)">☰</button>
     </div>
   </div>
@@ -207,7 +207,7 @@
 <li><strong>Defy Agents</strong> 接手报告等重复性交付工作，让团队把时间花在客户愿意付费的判断上。</li>
 </ul>
 <p>先梳理您的哪些服务已被平台自动化，再看看 Defy 能替您分担哪些其余工作。</p></div>
-        <div class="pa"><a data-defy-lead data-loc="article_prop" class="btn btn-r" href="mailto:talktous@defygroup.ai?subject=%E4%BB%A3%E7%90%86%E5%95%86%20AI%20%E6%88%98%E7%95%A5%EF%BC%9A%E5%B9%B3%E5%8F%B0%E4%BC%9A%E8%87%AA%E5%8A%A8%E5%8C%96%E7%9A%84%EF%BC%8C%E5%88%AB%E8%87%AA%E5%B7%B1%E9%80%A0" onclick="try{gtag('event','contact_click',{location:'article_prop',article:'D57'})}catch(e){}">开始对话</a><a class="btn btn-o" href="https://cloud.defygroup.ai" rel="noopener" onclick="try{gtag('event','login_click',{location:'article_prop',article:'D57'})}catch(e){}">登录 Defy</a></div>
+        <div class="pa"><a data-defy-lead data-loc="article_prop" class="btn btn-r" href="mailto:talktous@defygroup.ai?subject=%E4%BB%A3%E7%90%86%E5%95%86%20AI%20%E6%88%98%E7%95%A5%EF%BC%9A%E5%B9%B3%E5%8F%B0%E4%BC%9A%E8%87%AA%E5%8A%A8%E5%8C%96%E7%9A%84%EF%BC%8C%E5%88%AB%E8%87%AA%E5%B7%B1%E9%80%A0">开始对话</a><a class="btn btn-o" href="https://cloud.defygroup.ai" rel="noopener" data-loc="article_prop">登录 Defy</a></div>
       </section>
       <section class="faq" aria-label="常见问题"><h2>常见问题</h2><details open><summary>小型代理商应该自己开发 AI 工具吗？</summary><p>通常不应该。开发是便宜的部分；随着模型、API 和平台规则不断变化而持续维护工具，才是昂贵且没有尽头的部分。据 Adweek 报道，就连 Omnicom 都把支撑其 AI 平台的员工转给了外包商。小型代理商更适合采购成熟工具，把有限的工程资源或预算投向少数以自身专业能力为核心的领域。</p></details><details><summary>Meta 和 Google 正在自动化代理商的哪些工作？</summary><p>新加坡一场 AI 应用分享会上展示的框架列出了四项：Meta 的 Advantage+ 只把受众定向当作参考建议；Meta 的目标是端到端自动化广告制作；Google 动态搜索广告正转向 AI Max，取代关键词列表；助手可根据一句用日常语言提出的需求搭建 Google 广告系列，由你确认批准。复制这些功能的工具，等于在和平台本身竞争。</p></details><details><summary>独立代理商应该把 AI 投入放在哪里？</summary><p>放在客户无法从平台获得的工作上：跨渠道的品类和竞品洞察、受众洞察、策略、创意判断和建议。Digiday《2026 媒介代理商报告》显示，77% 的代理商受访者计划提高 AI 搜索和 GEO 策略预算。用 AI 让团队在这些领域更快、更有依据，而不是重造平台上的按钮。</p></details><details><summary>平台自动化会让媒介代理商变得多余吗？</summary><p>不会，但会改变他们靠什么收费。广告系列搭建和手动优化正在变成平台内的设置。仍然有价值的是媒介策略、衡量逻辑、围绕自动化的护栏与审批，以及用商业语言向客户解释结果的能力。卖这些而不是卖搭建工时的媒介代理商，处境会更有利。</p></details></section>
       <section class="srcs"><h2>参考来源</h2><ol><li><a href="https://www.adweek.com/agencies/exclusive-omnicom-offloads-hundreds-of-staffers-who-built-its-ai-platform-to-third-party-contractor/" rel="noopener" target="_blank">EXCLUSIVE: Omnicom Offloads Hundreds of Staffers Who Built Its AI Platform to Third-Party Contractor</a> — Adweek, 2026-08-20</li><li><a href="https://digiday.com/media-buying/digiday-media-agency-report-2026-how-agencies-adapt-to-a-media-landscape-shaped-by-ai-and-creators/" rel="noopener" target="_blank">Digiday Media Agency Report 2026: How agencies adapt to a media landscape shaped by AI and creators</a> — Digiday, 2026-10-05</li></ol></section>
@@ -227,7 +227,7 @@
 <section class="cta" aria-label="Contact">
   <h2>准备好以小博大了吗？</h2>
   <p>来看看大型广告集团秘而不宣的智能体系。不推销——只聊聊。</p>
-  <div class="row"><a data-defy-lead data-loc="blog_cta" class="btn btn-w" href="mailto:talktous@defygroup.ai" onclick="try{gtag('event','contact_click',{location:'blog_cta'})}catch(e){}">开始对话</a><a class="btn btn-ow" href="https://cloud.defygroup.ai" rel="noopener" onclick="try{gtag('event','login_click',{location:'blog_cta'})}catch(e){}">登录 Defy</a></div>
+  <div class="row"><a data-defy-lead data-loc="blog_cta" class="btn btn-w" href="mailto:talktous@defygroup.ai">开始对话</a><a class="btn btn-ow" href="https://cloud.defygroup.ai" rel="noopener" data-loc="blog_cta">登录 Defy</a></div>
 </section>
 <footer class="df">
   <div class="wrap">
@@ -241,6 +241,7 @@
   </div>
 </footer>
 <script id="lsw-js">document.addEventListener("click",function(e){document.querySelectorAll("details.lsw[open]").forEach(function(d){if(!d.contains(e.target))d.removeAttribute("open")})});document.addEventListener("keydown",function(e){if(e.key==="Escape")document.querySelectorAll("details.lsw[open]").forEach(function(d){d.removeAttribute("open");d.querySelector("summary").focus()})});</script>
+<script src="/assets/js/defy-analytics.js" defer></script>
 <script src="/assets/js/defy-contact.js" defer></script>
 </body>
 </html>

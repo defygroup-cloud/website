@@ -76,15 +76,14 @@
 <link rel="alternate" type="application/rss+xml" title="Defy Journal" href="/blog/feed.xml">
 <link rel="alternate" type="application/rss+xml" title="Defy 洞察" href="/blog/zh/feed.xml">
 <link rel="alternate" type="text/plain" title="LLM index" href="/llms.txt">
-<!-- Google tag (gtag.js) -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-LPDJLDH8ZT"></script>
-<script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
-
-  gtag('config', 'G-LPDJLDH8ZT');
-</script>
+<!-- Google Tag Manager (GA4 G-LPDJLDH8ZT and all site events are configured in GTM) -->
+<script>window.dataLayer=window.dataLayer||[];(function(){var s=function(c,n,p){if(c!=='event')return;var o={event:n};p=p||{};for(var k in p)o[k]=p[k];window.dataLayer.push(o);};s.__defyShim=true;window.gtag=window.gtag||s;})();
+(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+})(window,document,'script','dataLayer','GTM-WFZD3C46');</script>
+<!-- End Google Tag Manager -->
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;0,800;0,900;1,400;1,900&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
@@ -95,6 +94,7 @@
 
 </head>
 <body>
+<!-- Google Tag Manager (noscript) --><noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-WFZD3C46" height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript><!-- End Google Tag Manager (noscript) -->
 <a class="skip" href="#main">Auf dieser Seite</a>
 <header class="dh">
   <div class="wrap dh-in">
@@ -107,8 +107,8 @@
       <a href="/blog/de/" class="on">Blog</a>
     </nav>
     <div class="dh-r">
-      <a class="btn btn-o" href="https://cloud.defygroup.ai" rel="noopener" onclick="try{gtag('event','login_click',{location:'blog_header'})}catch(e){}">Login</a>
-      <a data-defy-book data-loc="blog_header" class="btn btn-r" href="https://calendly.com/harry-defygroup/30min" target="_blank" rel="noopener" onclick="try{gtag('event','contact_click',{location:'blog_header'})}catch(e){}">Demo buchen</a>
+      <a class="btn btn-o" href="https://cloud.defygroup.ai" rel="noopener" data-loc="blog_header">Login</a>
+      <a data-defy-book data-loc="blog_header" class="btn btn-r" href="https://calendly.com/harry-defygroup/30min" target="_blank" rel="noopener">Demo buchen</a>
       <button class="menu" aria-label="Menu" aria-expanded="false" onclick="var n=document.querySelector('.dh-nav');var o=n.classList.toggle('open');this.setAttribute('aria-expanded',o)">☰</button>
     </div>
   </div>
@@ -187,7 +187,7 @@
       <section class="prop" aria-label="Wie Defy hilft">
         <div class="ph"><div class="eyebrow">Defy Monitor · Defy MCP · Defy Agents</div><h2>Wie Defy hilft<span class="sq"></span></h2></div>
         <div class="pb prose"><p>Defy Monitor bündelt die Zielgruppen-Inhalte Ihrer Kategorie automatisch zu Personas und Spannungen. Sie planen aus echten Gesprächen statt aus Demografie – und bekommen genau die Startannahmen, die beim Cold Start fehlen.</p><ul><li>Personas mit Motiven, Sorgen und Sprache, abgeleitet aus öffentlich veröffentlichten Inhalten.</li><li>Jede KI-Schlussfolgerung lässt sich an den echten Posts dahinter überprüfen.</li><li>Creatives pro Persona lassen sich vor dem Mediaeinsatz auf ihre Klickstärke bewerten.</li><li>Über Defy MCP fragen Sie Personas und Spannungen direkt in Claude ab.</li></ul><p>Beginnen Sie mit einer Kategorie und vergleichen Sie Ihre bisherigen Annahmen mit dem, was Ihre Zielgruppe tatsächlich sagt.</p></div>
-        <div class="pa"><a data-defy-lead data-loc="article_prop" class="btn btn-r" href="mailto:talktous@defygroup.ai?subject=Cold-Start-Problem%3A%20Werbung%20personalisieren%2C%20wenn%20Ihnen%20Nutzerdaten%20fehlen" onclick="try{gtag('event','contact_click',{location:'article_prop',article:'D49'})}catch(e){}">Gespräch starten</a><a class="btn btn-o" href="https://cloud.defygroup.ai" rel="noopener" onclick="try{gtag('event','login_click',{location:'article_prop',article:'D49'})}catch(e){}">Bei Defy einloggen</a></div>
+        <div class="pa"><a data-defy-lead data-loc="article_prop" class="btn btn-r" href="mailto:talktous@defygroup.ai?subject=Cold-Start-Problem%3A%20Werbung%20personalisieren%2C%20wenn%20Ihnen%20Nutzerdaten%20fehlen">Gespräch starten</a><a class="btn btn-o" href="https://cloud.defygroup.ai" rel="noopener" data-loc="article_prop">Bei Defy einloggen</a></div>
       </section>
       <section class="faq" aria-label="Häufige Fragen"><h2>Häufige Fragen</h2><details open><summary>Was bedeutet Cold Start in der Werbung?</summary><p>Cold Start beschreibt die Situation, in der ein lernendes System noch keine Verhaltensdaten über einen neuen Nutzer, ein neues Produkt oder einen neuen Markt hat. Die Personalisierung fällt dann auf generische Botschaften zurück. In der Werbung betrifft das vor allem Neukunden, Produkteinführungen und Markteintritte – also genau die Situationen, in denen der erste Eindruck zählt.</p></details><details><summary>Kann man ohne Drittanbieter-Cookies personalisieren?</summary><p>Ja. Kontextuelle Signale, Zero-Party-Daten aus Quiz oder Onboarding, eigene First-Party-Daten und Personas aus öffentlichen Inhalten ermöglichen Personalisierung ohne zugekaufte Cookie-Profile. Der Unterschied: Anfangs personalisiert man für Gruppen mit gemeinsamen Motiven statt für Einzelpersonen und verfeinert die Ansprache mit jeder Interaktion.</p></details><details><summary>Was unterscheidet synthetische Zielgruppen von Personas aus öffentlichen Inhalten?</summary><p>Synthetische Zielgruppen sind KI-Modelle, die Reaktionen simulieren – meist auf Basis von Umfrage-, Statistik- und Paneldaten. Personas aus öffentlichen Inhalten verdichten dagegen reale Äußerungen wie Kommentare, Bewertungen und Creator-Videos. Das eine eignet sich für schnelle Simulationen, das andere liefert nachprüfbare Belege für Motive und Sprache. Beide Ansätze lassen sich kombinieren.</p></details><details><summary>Wie viele Personas brauche ich für den Start?</summary><p>Für den Anfang reichen meist drei bis fünf klar unterscheidbare Personas. Mehr Personas klingen präziser, verteilen Budget und Creative-Aufwand aber auf zu viele Varianten, bevor genug Daten zum Lernen vorliegen. Entscheidend ist, dass sich die Personas in Motiven und Botschaften wirklich unterscheiden – nicht nur in Alter oder Wohnort.</p></details></section>
       <section class="srcs"><h2>Quellen</h2><ol><li><a href="https://digiday.com/media-buying/media-buying-briefing-synthetic-audience-adoption-by-agencies-and-clients-takes-off/" rel="noopener" target="_blank">Media Buying Briefing: Synthetic audience adoption by agencies and clients takes off</a> — Digiday, 2026-10-12</li></ol></section>
@@ -207,7 +207,7 @@
 <section class="cta" aria-label="Contact">
   <h2>Bereit, über Ihrer Gewichtsklasse zu boxen?</h2>
   <p>Lernen Sie den Intelligence-Stack kennen, den die großen Netzwerke so gut hüten. Kein Pitch – nur ein Gespräch.</p>
-  <div class="row"><a data-defy-lead data-loc="blog_cta" class="btn btn-w" href="mailto:talktous@defygroup.ai" onclick="try{gtag('event','contact_click',{location:'blog_cta'})}catch(e){}">Gespräch starten</a><a class="btn btn-ow" href="https://cloud.defygroup.ai" rel="noopener" onclick="try{gtag('event','login_click',{location:'blog_cta'})}catch(e){}">Bei Defy einloggen</a></div>
+  <div class="row"><a data-defy-lead data-loc="blog_cta" class="btn btn-w" href="mailto:talktous@defygroup.ai">Gespräch starten</a><a class="btn btn-ow" href="https://cloud.defygroup.ai" rel="noopener" data-loc="blog_cta">Bei Defy einloggen</a></div>
 </section>
 <footer class="df">
   <div class="wrap">
@@ -221,6 +221,7 @@
   </div>
 </footer>
 <script id="lsw-js">document.addEventListener("click",function(e){document.querySelectorAll("details.lsw[open]").forEach(function(d){if(!d.contains(e.target))d.removeAttribute("open")})});document.addEventListener("keydown",function(e){if(e.key==="Escape")document.querySelectorAll("details.lsw[open]").forEach(function(d){d.removeAttribute("open");d.querySelector("summary").focus()})});</script>
+<script src="/assets/js/defy-analytics.js" defer></script>
 <script src="/assets/js/defy-contact.js" defer></script>
 </body>
 </html>

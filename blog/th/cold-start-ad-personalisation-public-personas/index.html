@@ -75,15 +75,14 @@
 <link rel="alternate" type="application/rss+xml" title="Defy Journal" href="/blog/feed.xml">
 <link rel="alternate" type="application/rss+xml" title="วารสาร Defy" href="/blog/th/feed.xml">
 <link rel="alternate" type="text/plain" title="LLM index" href="/llms.txt">
-<!-- Google tag (gtag.js) -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-LPDJLDH8ZT"></script>
-<script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
-
-  gtag('config', 'G-LPDJLDH8ZT');
-</script>
+<!-- Google Tag Manager (GA4 G-LPDJLDH8ZT and all site events are configured in GTM) -->
+<script>window.dataLayer=window.dataLayer||[];(function(){var s=function(c,n,p){if(c!=='event')return;var o={event:n};p=p||{};for(var k in p)o[k]=p[k];window.dataLayer.push(o);};s.__defyShim=true;window.gtag=window.gtag||s;})();
+(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+})(window,document,'script','dataLayer','GTM-WFZD3C46');</script>
+<!-- End Google Tag Manager -->
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;0,800;0,900;1,400;1,900&amp;family=DM+Sans:wght@400;500;700&amp;display=swap&amp;family=Noto+Sans+Thai:wght@400;500;700&amp;family=Noto+Serif+Thai:wght@700;900" rel="stylesheet">
@@ -93,6 +92,7 @@
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Defy","item":"https://defygroup.ai/"},{"@type":"ListItem","position":2,"name":"วารสาร","item":"https://defygroup.ai/blog/th/"},{"@type":"ListItem","position":3,"name":"ปัญหา Cold Start: จะปรับแต่งโฆษณาอย่างไรเมื่อยังไม่มีข้อมูลผู้ใช้","item":"https://defygroup.ai/blog/th/cold-start-ad-personalisation-public-personas/"}]}</script>
 </head>
 <body>
+<!-- Google Tag Manager (noscript) --><noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-WFZD3C46" height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript><!-- End Google Tag Manager (noscript) -->
 <a class="skip" href="#main">ในหน้านี้</a>
 <header class="dh">
 <div class="wrap dh-in">
@@ -105,8 +105,8 @@
 <a href="/blog/th/" class="on">วารสาร</a>
 </nav>
 <div class="dh-r">
-<a class="btn btn-o" href="https://cloud.defygroup.ai" rel="noopener" onclick="try{gtag('event','login_click',{location:'blog_header'})}catch(e){}">เข้าสู่ระบบ</a>
-<a data-defy-book data-loc="blog_header" class="btn btn-r" href="https://calendly.com/harry-defygroup/30min" target="_blank" rel="noopener" onclick="try{gtag('event','contact_click',{location:'blog_header'})}catch(e){}">จองเดโม</a>
+<a class="btn btn-o" href="https://cloud.defygroup.ai" rel="noopener" data-loc="blog_header">เข้าสู่ระบบ</a>
+<a data-defy-book data-loc="blog_header" class="btn btn-r" href="https://calendly.com/harry-defygroup/30min" target="_blank" rel="noopener">จองเดโม</a>
 <button class="menu" aria-label="เมนู" aria-expanded="false" onclick="var n=document.querySelector('.dh-nav');var o=n.classList.toggle('open');this.setAttribute('aria-expanded',o)">☰</button>
 </div>
 </div>
@@ -178,7 +178,7 @@
 <section class="prop" aria-label="Defy ช่วยได้อย่างไร">
 <div class="ph"><div class="eyebrow">Defy Monitor · Defy MCP · Defy Agents</div><h2>Defy ช่วยได้อย่างไร<span class="sq"></span></h2></div>
 <div class="pb prose"><p>Defy Monitor จัดกลุ่มคอนเทนต์ของกลุ่มเป้าหมายในหมวดสินค้าของคุณเป็นเพอร์โซนาและความขัดแย้งในใจโดยอัตโนมัติ คุณวางแผนจากบทสนทนาจริงแทนข้อมูลประชากรศาสตร์ และได้สมมติฐานตั้งต้นที่ขาดอยู่ในช่วง cold start พอดี</p><ul><li>เพอร์โซนาที่มีแรงจูงใจ ความกังวล และภาษา ซึ่งได้จากคอนเทนต์ที่เผยแพร่เป็นสาธารณะ</li><li>ทุกข้อสรุปจาก AI ตรวจสอบย้อนกลับไปยังโพสต์จริงที่อยู่เบื้องหลังได้</li><li>ครีเอทีฟสำหรับแต่ละเพอร์โซนาสามารถให้คะแนนโอกาสถูกคลิก (clickability) ได้ก่อนใช้งบสื่อ</li><li>ด้วย Defy MCP คุณสอบถามเพอร์โซนาและความขัดแย้งในใจได้โดยตรงใน Claude</li></ul><p>เริ่มจากหมวดสินค้าเดียว แล้วเปรียบเทียบสมมติฐานที่คุณมีอยู่กับสิ่งที่กลุ่มเป้าหมายพูดจริง ๆ</p></div>
-<div class="pa"><a data-defy-lead data-loc="article_prop" class="btn btn-r" href="mailto:talktous@defygroup.ai?subject=%E0%B8%9B%E0%B8%B1%E0%B8%8D%E0%B8%AB%E0%B8%B2%20Cold%20Start%3A%20%E0%B8%88%E0%B8%B0%E0%B8%9B%E0%B8%A3%E0%B8%B1%E0%B8%9A%E0%B9%81%E0%B8%95%E0%B9%88%E0%B8%87%E0%B9%82%E0%B8%86%E0%B8%A9%E0%B8%93%E0%B8%B2%E0%B8%AD%E0%B8%A2%E0%B9%88%E0%B8%B2%E0%B8%87%E0%B9%84%E0%B8%A3%E0%B9%80%E0%B8%A1%E0%B8%B7%E0%B9%88%E0%B8%AD%E0%B8%A2%E0%B8%B1%E0%B8%87%E0%B9%84%E0%B8%A1%E0%B9%88%E0%B8%A1%E0%B8%B5%E0%B8%82%E0%B9%89%E0%B8%AD%E0%B8%A1%E0%B8%B9%E0%B8%A5%E0%B8%9C%E0%B8%B9%E0%B9%89%E0%B9%83%E0%B8%8A%E0%B9%89" onclick="try{gtag('event','contact_click',{location:'article_prop',article:'D49'})}catch(e){}">เริ่มพูดคุยกับเรา</a><a class="btn btn-o" href="https://cloud.defygroup.ai" rel="noopener" onclick="try{gtag('event','login_click',{location:'article_prop',article:'D49'})}catch(e){}">เข้าสู่ระบบ Defy</a></div>
+<div class="pa"><a data-defy-lead data-loc="article_prop" class="btn btn-r" href="mailto:talktous@defygroup.ai?subject=%E0%B8%9B%E0%B8%B1%E0%B8%8D%E0%B8%AB%E0%B8%B2%20Cold%20Start%3A%20%E0%B8%88%E0%B8%B0%E0%B8%9B%E0%B8%A3%E0%B8%B1%E0%B8%9A%E0%B9%81%E0%B8%95%E0%B9%88%E0%B8%87%E0%B9%82%E0%B8%86%E0%B8%A9%E0%B8%93%E0%B8%B2%E0%B8%AD%E0%B8%A2%E0%B9%88%E0%B8%B2%E0%B8%87%E0%B9%84%E0%B8%A3%E0%B9%80%E0%B8%A1%E0%B8%B7%E0%B9%88%E0%B8%AD%E0%B8%A2%E0%B8%B1%E0%B8%87%E0%B9%84%E0%B8%A1%E0%B9%88%E0%B8%A1%E0%B8%B5%E0%B8%82%E0%B9%89%E0%B8%AD%E0%B8%A1%E0%B8%B9%E0%B8%A5%E0%B8%9C%E0%B8%B9%E0%B9%89%E0%B9%83%E0%B8%8A%E0%B9%89">เริ่มพูดคุยกับเรา</a><a class="btn btn-o" href="https://cloud.defygroup.ai" rel="noopener" data-loc="article_prop">เข้าสู่ระบบ Defy</a></div>
 </section>
 <section class="faq" aria-label="คำถามที่พบบ่อย"><h2>คำถามที่พบบ่อย</h2><details open><summary>Cold start ในงานโฆษณาหมายถึงอะไร</summary><p>Cold start หมายถึงสถานการณ์ที่ระบบเรียนรู้ยังไม่มีข้อมูลพฤติกรรมของผู้ใช้ใหม่ สินค้าใหม่ หรือตลาดใหม่ การปรับแต่งจึงต้องถอยกลับไปใช้ข้อความทั่วไป ในงานโฆษณา ปัญหานี้ส่งผลหลัก ๆ กับลูกค้าใหม่ การเปิดตัวผลิตภัณฑ์ และการบุกตลาดใหม่ ซึ่งล้วนเป็นสถานการณ์ที่ความประทับใจแรกสำคัญที่สุด</p></details><details><summary>ปรับแต่งโดยไม่ใช้คุกกี้บุคคลที่สามได้หรือไม่</summary><p>ได้ สัญญาณเชิงบริบท ข้อมูล zero-party จากแบบทดสอบหรือขั้นตอนออนบอร์ดดิ้ง ข้อมูล first-party ของคุณเอง และเพอร์โซนาที่สร้างจากคอนเทนต์สาธารณะ ล้วนช่วยให้ปรับแต่งได้โดยไม่ต้องซื้อโปรไฟล์จากคุกกี้ ข้อแตกต่างคือในช่วงแรกคุณจะปรับแต่งให้กลุ่มคนที่มีแรงจูงใจร่วมกัน ไม่ใช่รายบุคคล แล้วค่อยปรับการกำหนดเป้าหมายให้แม่นยำขึ้นทุกครั้งที่มีปฏิสัมพันธ์</p></details><details><summary>กลุ่มเป้าหมายสังเคราะห์ (synthetic audience) ต่างจากเพอร์โซนาที่สร้างจากคอนเทนต์สาธารณะอย่างไร</summary><p>กลุ่มเป้าหมายสังเคราะห์คือโมเดล AI ที่จำลองปฏิกิริยาของผู้บริโภค โดยมักอิงข้อมูลแบบสำรวจ ข้อมูลสถิติ และข้อมูลแพนเนล ส่วนเพอร์โซนาที่สร้างจากคอนเทนต์สาธารณะสกัดจากถ้อยคำจริง เช่น คอมเมนต์ รีวิว และวิดีโอของครีเอเตอร์ แบบแรกเหมาะกับการจำลองอย่างรวดเร็ว แบบหลังให้หลักฐานที่ตรวจสอบได้เกี่ยวกับแรงจูงใจและภาษาที่ผู้บริโภคใช้ และสามารถนำสองแนวทางนี้มาใช้ร่วมกันได้</p></details><details><summary>ควรเริ่มต้นด้วยเพอร์โซนากี่แบบ</summary><p>โดยทั่วไป เพอร์โซนาที่แตกต่างกันชัดเจน 3-5 แบบก็เพียงพอสำหรับการเริ่มต้น เพอร์โซนาที่มากขึ้นฟังดูแม่นยำกว่า แต่จะกระจายงบประมาณและแรงงานครีเอทีฟไปยังตัวแปรมากเกินไปก่อนที่จะมีข้อมูลพอให้เรียนรู้ สิ่งสำคัญคือเพอร์โซนาต้องต่างกันจริงทั้งแรงจูงใจและข้อความ ไม่ใช่ต่างกันแค่อายุหรือรหัสไปรษณีย์</p></details></section>
 <section class="srcs"><h2>แหล่งอ้างอิง</h2><ol><li><a href="https://digiday.com/media-buying/media-buying-briefing-synthetic-audience-adoption-by-agencies-and-clients-takes-off/" rel="noopener" target="_blank">Media Buying Briefing: Synthetic audience adoption by agencies and clients takes off</a> — Digiday, 2026-10-12</li></ol></section>
@@ -198,7 +198,7 @@
 <section class="cta" aria-label="ติดต่อเรา">
 <h2>พร้อมชกข้ามรุ่นแล้วหรือยัง</h2>
 <p>มาดูชุดเครื่องมือข้อมูลเชิงลึกที่เครือเอเจนซียักษ์ใหญ่หวงแหนนักหนา ไม่มีการเสนอขาย — แค่พูดคุยกัน</p>
-<div class="row"><a data-defy-lead data-loc="blog_cta" class="btn btn-w" href="mailto:talktous@defygroup.ai" onclick="try{gtag('event','contact_click',{location:'blog_cta'})}catch(e){}">เริ่มพูดคุยกับเรา</a><a class="btn btn-ow" href="https://cloud.defygroup.ai" rel="noopener" onclick="try{gtag('event','login_click',{location:'blog_cta'})}catch(e){}">เข้าสู่ระบบ Defy</a></div>
+<div class="row"><a data-defy-lead data-loc="blog_cta" class="btn btn-w" href="mailto:talktous@defygroup.ai">เริ่มพูดคุยกับเรา</a><a class="btn btn-ow" href="https://cloud.defygroup.ai" rel="noopener" data-loc="blog_cta">เข้าสู่ระบบ Defy</a></div>
 </section>
 <footer class="df">
 <div class="wrap">
@@ -212,6 +212,7 @@
 </div>
 </footer>
 <script id="lsw-js">document.addEventListener("click",function(e){document.querySelectorAll("details.lsw[open]").forEach(function(d){if(!d.contains(e.target))d.removeAttribute("open")})});document.addEventListener("keydown",function(e){if(e.key==="Escape")document.querySelectorAll("details.lsw[open]").forEach(function(d){d.removeAttribute("open");d.querySelector("summary").focus()})});</script>
+<script src="/assets/js/defy-analytics.js" defer></script>
 <script src="/assets/js/defy-contact.js" defer></script>
 </body>
 </html>
