@@ -41,6 +41,71 @@ Defy was founded by Ian Cassidy (CEO), who spent 20 years in creative agencies, 
 Email talktous@defygroup.ai to start a conversation — no pitch. Existing users log in to the Defy platform at cloud.defygroup.ai.
 
 ## Journal articles — questions answered (English)
+### How do you do a social media audit in one afternoon?
+URL: https://defygroup.ai/blog/social-media-audit-one-afternoon/
+Author: Prof. Aleks Farseev
+Published: 2027-01-01
+Question: I have just taken over our social media. How do I find out what we have and what to do first, without spending two weeks on it?
+Answer: Give it four hours. In the first hour list every account and who can log in. In the second, sort the last 90 days of posts and look at the top and bottom ten. In the third, compare with three competitors. In the fourth, write one decision for each account: keep, fix or close. Finish with three actions, each with a name and a date.
+Key takeaways:
+- The result of an audit is a list of decisions, not a report.
+- Start with access: old logins, unused accounts and pages nobody remembers are the quickest problems to find.
+- Look at the top and bottom ten posts from the last 90 days. The middle teaches you little.
+- Hootsuite and Sprout Social both recommend a full audit every quarter, with lighter monthly checks for busy accounts.
+- Three actions with names and dates beat thirty recommendations.
+
+### How do you write brand voice guidelines an AI can follow?
+URL: https://defygroup.ai/blog/brand-voice-guidelines-for-ai/
+Author: Prof. Aleks Farseev
+Published: 2026-12-31
+Question: Our AI drafts are correct but could belong to any brand. How do we write voice guidelines the tools will follow?
+Answer: Replace adjectives with examples. Put five before-and-after pairs on one page, each showing a bland sentence and the way your brand would say it, with a short note on what changed. Add your fixed facts, a list of words you never use and how your tone shifts for a complaint or a launch. Then test it: if colleagues cannot pick your draft from a rival's, add better examples.
+Key takeaways:
+- Words such as friendly, bold and human describe almost every brand, so they change nothing in a draft.
+- Anthropic's guidance for Claude recommends three to five examples that are relevant and varied.
+- Voice stays the same and tone moves with the situation. Write down both.
+- Tell the tool what to do. A long list of bans works less well than one good example.
+- In a 2026 Emplifi survey of US and UK consumers, 91% expected brands to disclose AI use in marketing.
+
+### How do you choose an AI marketing agency? Questions to ask before you sign
+URL: https://defygroup.ai/blog/how-to-choose-ai-marketing-agency-questions/
+Author: Prof. Aleks Farseev
+Published: 2026-12-30
+Question: We want to hire an agency that uses AI well. How do we tell a real capability from a good presentation?
+Answer: Ask to see the work happen, not a slide about it. A good AI marketing agency can show which steps are automated, name the person who checks each output, explain what happens to your data, and tell you what you keep if you leave. Shortlist three, ask all of them the same ten questions, then pay one or two for a two-week trial on a real task before you sign for a year.
+Key takeaways:
+- A 2026 review of agency AI platforms, reported by Digiday, found the marketing language nearly uniform while the capabilities varied a lot.
+- The most useful questions are about checking, ownership, data and exit, not about which model the agency uses.
+- The ANA's contract template asks agencies to tell clients when AI is used in any work output.
+- Score every agency on the same table, and give the most weight to proof on a task like yours.
+- A short paid trial on real work costs less than one bad quarter with the wrong partner.
+
+### ChatGPT ads for small business: should you buy them yet?
+URL: https://defygroup.ai/blog/chatgpt-ads-small-business/
+Author: Prof. Aleks Farseev
+Published: 2026-12-29
+Question: We are a small business with a small ad budget. Should we be advertising in ChatGPT, or is it too early?
+Answer: Test it if customers research before they buy from you, you can measure an enquiry or a sale on your website, and you can lose the test money without harm. Reported minimums start at about $25 a day. If your search ads and website still have gaps, fix those first. ChatGPT ads reach only people on the free and Go plans, so treat them as an extra and not a replacement.
+Key takeaways:
+- OpenAI's ads were available in 89 countries after an expansion on 21 October 2026.
+- Ads show to people on the Free and Go plans. Plus, Pro and Enterprise users do not see them.
+- A published guide to the self-serve system lists a minimum daily campaign budget of $25 for US dollar accounts.
+- OpenAI says ads are labelled, kept apart from answers and do not change what ChatGPT says.
+- A four-week test with one offer, one page and one agreed result tells you more than a year of reading about it.
+
+### How much of your ad budget should go to retail media?
+URL: https://defygroup.ai/blog/retail-media-budget-share/
+Author: Prof. Aleks Farseev
+Published: 2026-12-28
+Question: How much of our annual media budget should we put into retail media, and how do we defend the number?
+Answer: Start from the share of sales that happens through retailers who sell media, not from the market average of about 15%. Set a floor that protects your own product terms, fund growth only where a test shows extra sales, and cap the total until measurement improves. For many brands that means a small fixed base plus a test budget that has to earn its place every quarter.
+Key takeaways:
+- WPP Media puts retail media at 14.9% of global ad revenue in 2026, or $196.3bn, but that figure mixes every category and country.
+- Your starting point is the share of your sales that goes through retailers with a media offer.
+- Split the budget into three parts: defend, grow and test. Each has its own rule for getting more money.
+- In IAB Europe's 2026 survey, 61% of buyers named measurement as a barrier, up from 48% a year earlier.
+- Money moved from trade marketing is not new media money. Write down where each pound came from.
+
 ### Zero-click search: how enterprise teams should read AI Overview and AI Mode clicks
 URL: https://defygroup.ai/blog/ai-overviews-zero-click-search-console/
 Author: Dr. C. Daniel Onishchenko

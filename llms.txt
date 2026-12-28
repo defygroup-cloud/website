@@ -29,6 +29,11 @@ Defy (Defy Group Limited) is the insight & automation platform for agencies that
 - Alek Farseev — CTO & co-founder; AI professor based in Singapore; leads all technical development.
 
 ## Journal (English)
+- [How do you do a social media audit in one afternoon?](https://defygroup.ai/blog/social-media-audit-one-afternoon/): Give it four hours. In the first hour list every account and who can log in. In the second, sort the last 90 days of posts and look at the top and
+- [How do you write brand voice guidelines an AI can follow?](https://defygroup.ai/blog/brand-voice-guidelines-for-ai/): Replace adjectives with examples. Put five before-and-after pairs on one page, each showing a bland sentence and the way your brand would say it,
+- [How do you choose an AI marketing agency? Questions to ask before you sign](https://defygroup.ai/blog/how-to-choose-ai-marketing-agency-questions/): Ask to see the work happen, not a slide about it. A good AI marketing agency can show which steps are automated, name the person who checks each
+- [ChatGPT ads for small business: should you buy them yet?](https://defygroup.ai/blog/chatgpt-ads-small-business/): Test it if customers research before they buy from you, you can measure an enquiry or a sale on your website, and you can lose the test money without
+- [How much of your ad budget should go to retail media?](https://defygroup.ai/blog/retail-media-budget-share/): Start from the share of sales that happens through retailers who sell media, not from the market average of about 15%. Set a floor that protects your
 - [Zero-click search: how enterprise teams should read AI Overview and AI Mode clicks](https://defygroup.ai/blog/ai-overviews-zero-click-search-console/): Treat the new AI clicks and CTR as a slice of your existing Search traffic, not extra traffic, and read them alongside impressions and impression
 - [AI shopping agents are starting to buy from small online stores. Is yours ready?](https://defygroup.ai/blog/prepare-small-online-store-ai-shopping-agents/): Yes. AI assistants and shopping agents influenced about a quarter of global online sales during Cyber Week 2026, and visitors arriving from AI tools
 - [Enterprise AI in marketing: why spend is soaring while so few see returns](https://defygroup.ai/blog/enterprise-ai-marketing-returns-gap/): Because most enterprise AI money buys tools and seats, while returns depend on redesigning workflows, fixing data, naming owners and measuring
@@ -121,6 +126,11 @@ Defy (Defy Group Limited) is the insight & automation platform for agencies that
 - [What to automate in an agency: three questions to answer first](https://defygroup.ai/blog/before-you-automate-three-questions-agencies/): Before automating anything in an agency, answer three questions: how complex is the decision, how much damage could a bad output cause, and what measurable outcome would improve? Start with high-reward, low-risk tasks that need moderate expertise, such as reporting, resizing and monitoring. Leave high-risk, high-expertise work, like budget calls and client strategy, to people.
 
 ## 洞察（中文）
+- [怎样用一个下午做完社交媒体审查？](https://defygroup.ai/blog/zh/social-media-audit-one-afternoon/)
+- [怎样写一份AI能照着做的品牌语气指南？](https://defygroup.ai/blog/zh/brand-voice-guidelines-for-ai/)
+- [怎样挑选AI营销代理公司？签约前要问的问题](https://defygroup.ai/blog/zh/how-to-choose-ai-marketing-agency-questions/)
+- [小企业要投ChatGPT广告吗：现在该买了吗？](https://defygroup.ai/blog/zh/chatgpt-ads-small-business/)
+- [广告预算该拿多少投零售媒体？](https://defygroup.ai/blog/zh/retail-media-budget-share/)
 - [零点击搜索：企业团队应如何解读 AI Overviews 和 AI Mode 的点击数据](https://defygroup.ai/blog/zh/ai-overviews-zero-click-search-console/)
 - [AI 购物智能体开始在小网店下单了，你的店准备好了吗？](https://defygroup.ai/blog/zh/prepare-small-online-store-ai-shopping-agents/)
 - [营销中的企业级 AI：为何投入飙升，见到回报的却寥寥无几](https://defygroup.ai/blog/zh/enterprise-ai-marketing-returns-gap/)

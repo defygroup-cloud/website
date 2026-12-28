@@ -5,8 +5,53 @@
 <link>https://defygroup.ai/blog/ja/</link>
 <description>エージェンシー経営、AI導入、インサイトづくりの技術をめぐる現場ノート。独立系エージェンシーやインハウスチーム、そして大手ネットワークの物量に圧倒されるのはもう終わりにしたいすべての方へ。</description>
 <language>ja</language>
-<lastBuildDate>Fri, 11 Dec 2026 08:30:00 +0800</lastBuildDate>
+<lastBuildDate>Mon, 28 Dec 2026 08:30:00 +0800</lastBuildDate>
 <atom:link href="https://defygroup.ai/blog/ja/feed.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>半日でSNS監査を行うにはどうすればよいのでしょうか？</title>
+<link>https://defygroup.ai/blog/ja/social-media-audit-one-afternoon/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/ja/social-media-audit-one-afternoon/</guid>
+<description>SNS監査に1週間はいりません。4時間、5つの質問、1つの表で、残す・直す・閉じるアカウントと来月の投稿が決まります。</description>
+<category>インサイトと戦略</category>
+<dc:creator>Prof. Aleks Farseev</dc:creator>
+<pubDate>Fri, 01 Jan 2027 08:30:00 +0800</pubDate>
+</item>
+<item>
+<title>AIが従えるブランドボイスガイドラインはどう書けばよいのでしょうか？</title>
+<link>https://defygroup.ai/blog/ja/brand-voice-guidelines-for-ai/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/ja/brand-voice-guidelines-for-ai/</guid>
+<description>形容詞ではAIにブランドの声は伝わりません。修正前後の文例が効きます。5つの例、禁止リスト、簡単なテストで1ページにまとめます。</description>
+<category>クリエイティブ効果</category>
+<dc:creator>Prof. Aleks Farseev</dc:creator>
+<pubDate>Thu, 31 Dec 2026 08:30:00 +0800</pubDate>
+</item>
+<item>
+<title>AIマーケティング代理店はどう選べばよいのでしょうか？契約前に聞くべき質問</title>
+<link>https://defygroup.ai/blog/ja/how-to-choose-ai-marketing-agency-questions/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/ja/how-to-choose-ai-marketing-agency-questions/</guid>
+<description>どの代理店もAIを使うと言います。10の質問、採点表、2週間の有料トライアルで、実際にできる代理店と確認者が分かります。</description>
+<category>中小企業の成長</category>
+<dc:creator>Prof. Aleks Farseev</dc:creator>
+<pubDate>Wed, 30 Dec 2026 08:30:00 +0800</pubDate>
+</item>
+<item>
+<title>中小企業向けChatGPT広告：今、出すべきでしょうか？</title>
+<link>https://defygroup.ai/blog/ja/chatgpt-ads-small-business/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/ja/chatgpt-ads-small-business/</guid>
+<description>ChatGPT広告は89か国で1日約25ドルから出せます。誰が見るのか、何が測れるのか、そして失うものの少ない4週間テストの進め方。</description>
+<category>中小企業の成長</category>
+<dc:creator>Prof. Aleks Farseev</dc:creator>
+<pubDate>Tue, 29 Dec 2026 08:30:00 +0800</pubDate>
+</item>
+<item>
+<title>広告予算のうちリテールメディアにはいくら配分すべきでしょうか？</title>
+<link>https://defygroup.ai/blog/ja/retail-media-budget-share/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/ja/retail-media-budget-share/</guid>
+<description>リテールメディアは世界の広告収入の約15%ですが、自社の正解とは限りません。計算例と停止ルールを交えた5ステップで配分を決める方法。</description>
+<category>エージェンシー経営</category>
+<dc:creator>Prof. Aleks Farseev</dc:creator>
+<pubDate>Mon, 28 Dec 2026 08:30:00 +0800</pubDate>
+</item>
 <item>
 <title>ゼロクリック検索：大企業のチームはAIによる概要とAIモードのクリックをどう読むべきか</title>
 <link>https://defygroup.ai/blog/ja/ai-overviews-zero-click-search-console/</link>

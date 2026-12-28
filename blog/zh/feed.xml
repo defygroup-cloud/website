@@ -5,8 +5,53 @@
 <link>https://defygroup.ai/blog/zh/</link>
 <description>关于代理商经济、AI 落地与洞察手艺的一线笔记——写给独立代理商、品牌内部团队，以及所有不想再被大集团碾压的人。</description>
 <language>zh-Hans</language>
-<lastBuildDate>Fri, 11 Dec 2026 08:30:00 +0800</lastBuildDate>
+<lastBuildDate>Mon, 28 Dec 2026 08:30:00 +0800</lastBuildDate>
 <atom:link href="https://defygroup.ai/blog/zh/feed.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>怎样用一个下午做完社交媒体审查？</title>
+<link>https://defygroup.ai/blog/zh/social-media-audit-one-afternoon/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/zh/social-media-audit-one-afternoon/</guid>
+<description>社交媒体审查不需要一周。四小时、五个问题、一张表，定下账号的去留和下月发什么。</description>
+<category>洞察与策略</category>
+<dc:creator>Prof. Aleks Farseev</dc:creator>
+<pubDate>Fri, 01 Jan 2027 08:30:00 +0800</pubDate>
+</item>
+<item>
+<title>怎样写一份AI能照着做的品牌语气指南？</title>
+<link>https://defygroup.ai/blog/zh/brand-voice-guidelines-for-ai/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/zh/brand-voice-guidelines-for-ai/</guid>
+<description>形容词教不会AI你的品牌语气，改前改后的对照句可以。做一页指南：五组示例、禁用清单和快速盲测。</description>
+<category>创意效果</category>
+<dc:creator>Prof. Aleks Farseev</dc:creator>
+<pubDate>Thu, 31 Dec 2026 08:30:00 +0800</pubDate>
+</item>
+<item>
+<title>怎样挑选AI营销代理公司？签约前要问的问题</title>
+<link>https://defygroup.ai/blog/zh/how-to-choose-ai-marketing-agency-questions/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/zh/how-to-choose-ai-marketing-agency-questions/</guid>
+<description>每家代理公司都说自己用AI。十个问题、一张评分表和两周付费试用，看清谁真能干活、由谁把关。</description>
+<category>中小企业增长</category>
+<dc:creator>Prof. Aleks Farseev</dc:creator>
+<pubDate>Wed, 30 Dec 2026 08:30:00 +0800</pubDate>
+</item>
+<item>
+<title>小企业要投ChatGPT广告吗：现在该买了吗？</title>
+<link>https://defygroup.ai/blog/zh/chatgpt-ads-small-business/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/zh/chatgpt-ads-small-business/</guid>
+<description>ChatGPT广告在89个国家可投，每天约25美元起。谁会看到、能衡量什么，以及小企业输得起的四周测试。</description>
+<category>中小企业增长</category>
+<dc:creator>Prof. Aleks Farseev</dc:creator>
+<pubDate>Tue, 29 Dec 2026 08:30:00 +0800</pubDate>
+</item>
+<item>
+<title>广告预算该拿多少投零售媒体？</title>
+<link>https://defygroup.ai/blog/zh/retail-media-budget-share/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/zh/retail-media-budget-share/</guid>
+<description>零售媒体约占全球广告收入的15%，但那不是你的数字。用五步法定出你的占比，附算例和止损规则。</description>
+<category>代理商经济</category>
+<dc:creator>Prof. Aleks Farseev</dc:creator>
+<pubDate>Mon, 28 Dec 2026 08:30:00 +0800</pubDate>
+</item>
 <item>
 <title>零点击搜索：企业团队应如何解读 AI Overviews 和 AI Mode 的点击数据</title>
 <link>https://defygroup.ai/blog/zh/ai-overviews-zero-click-search-console/</link>

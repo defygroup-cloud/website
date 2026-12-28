@@ -5,8 +5,53 @@
 <link>https://defygroup.ai/blog/ko/</link>
 <description>에이전시 경제학, AI 도입, 인사이트의 기술에 관한 현장 노트. 독립 에이전시와 인하우스 팀, 그리고 대형 네트워크 에이전시에 밀리는 데 지친 모든 이를 위해 씁니다.</description>
 <language>ko</language>
-<lastBuildDate>Fri, 11 Dec 2026 08:30:00 +0800</lastBuildDate>
+<lastBuildDate>Mon, 28 Dec 2026 08:30:00 +0800</lastBuildDate>
 <atom:link href="https://defygroup.ai/blog/ko/feed.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>반나절 만에 소셜 미디어 진단을 하려면 어떻게 해야 할까요?</title>
+<link>https://defygroup.ai/blog/ko/social-media-audit-one-afternoon/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/ko/social-media-audit-one-afternoon/</guid>
+<description>소셜 미디어 진단에 일주일은 필요 없습니다. 4시간, 5가지 질문, 표 1개로 계정의 유지·개선·폐쇄와 다음 달 게시물을 정하세요.</description>
+<category>인사이트·전략</category>
+<dc:creator>Prof. Aleks Farseev</dc:creator>
+<pubDate>Fri, 01 Jan 2027 08:30:00 +0800</pubDate>
+</item>
+<item>
+<title>AI가 따를 수 있는 브랜드 보이스 가이드라인은 어떻게 쓸까요?</title>
+<link>https://defygroup.ai/blog/ko/brand-voice-guidelines-for-ai/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/ko/brand-voice-guidelines-for-ai/</guid>
+<description>형용사로는 AI에 브랜드 목소리를 가르칠 수 없습니다. 전후 예시가 답입니다. 예시 5개, 금지어, 블라인드 테스트로 1페이지 가이드를 만드세요.</description>
+<category>크리에이티브 효과</category>
+<dc:creator>Prof. Aleks Farseev</dc:creator>
+<pubDate>Thu, 31 Dec 2026 08:30:00 +0800</pubDate>
+</item>
+<item>
+<title>AI 마케팅 대행사는 어떻게 골라야 할까요? 계약 전에 물어볼 질문</title>
+<link>https://defygroup.ai/blog/ko/how-to-choose-ai-marketing-agency-questions/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/ko/how-to-choose-ai-marketing-agency-questions/</guid>
+<description>모두 AI를 쓴다고 합니다. 10가지 질문, 평가표, 2주 유료 시범으로 실력과 검수 책임자를 확인하세요.</description>
+<category>중소기업 성장</category>
+<dc:creator>Prof. Aleks Farseev</dc:creator>
+<pubDate>Wed, 30 Dec 2026 08:30:00 +0800</pubDate>
+</item>
+<item>
+<title>소상공인을 위한 ChatGPT 광고: 지금 해야 할까요?</title>
+<link>https://defygroup.ai/blog/ko/chatgpt-ads-small-business/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/ko/chatgpt-ads-small-business/</guid>
+<description>ChatGPT 광고는 89개국에서 하루 약 25달러부터. 누가 보는지, 무엇을 측정하는지, 작은 업체의 4주 테스트 방법.</description>
+<category>중소기업 성장</category>
+<dc:creator>Prof. Aleks Farseev</dc:creator>
+<pubDate>Tue, 29 Dec 2026 08:30:00 +0800</pubDate>
+</item>
+<item>
+<title>광고 예산 중 얼마를 리테일 미디어에 써야 할까요?</title>
+<link>https://defygroup.ai/blog/ko/retail-media-budget-share/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/ko/retail-media-budget-share/</guid>
+<description>리테일 미디어는 전 세계 광고 매출의 약 15%지만 내 답은 아닙니다. 계산 예시와 중단 기준이 있는 5단계 비중 결정법.</description>
+<category>에이전시 경제학</category>
+<dc:creator>Prof. Aleks Farseev</dc:creator>
+<pubDate>Mon, 28 Dec 2026 08:30:00 +0800</pubDate>
+</item>
 <item>
 <title>제로 클릭 검색: 엔터프라이즈 팀은 AI 개요와 AI 모드 클릭을 어떻게 읽어야 할까</title>
 <link>https://defygroup.ai/blog/ko/ai-overviews-zero-click-search-console/</link>

@@ -5,8 +5,53 @@
 <link>https://defygroup.ai/blog/th/</link>
 <description>บันทึกภาคสนามเรื่องเศรษฐศาสตร์เอเจนซี การนำ AI มาใช้ และศิลปะของการสร้างอินไซต์ สำหรับเอเจนซีอิสระ ทีมอินเฮาส์ และทุกคนที่เบื่อตกเป็นรองเครือเอเจนซียักษ์ใหญ่</description>
 <language>th</language>
-<lastBuildDate>Fri, 11 Dec 2026 08:30:00 +0800</lastBuildDate>
+<lastBuildDate>Mon, 28 Dec 2026 08:30:00 +0800</lastBuildDate>
 <atom:link href="https://defygroup.ai/blog/th/feed.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>จะตรวจสอบโซเชียลมีเดียให้จบในบ่ายเดียวได้อย่างไร?</title>
+<link>https://defygroup.ai/blog/th/social-media-audit-one-afternoon/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/th/social-media-audit-one-afternoon/</guid>
+<description>การตรวจสอบโซเชียลมีเดียไม่ต้องใช้ทั้งสัปดาห์ สี่ชั่วโมง ห้าคำถาม และตารางเดียว บอกว่าบัญชีไหนควรเก็บ แก้ หรือปิด และเดือนหน้าควรโพสต์อะไร</description>
+<category>อินไซต์และกลยุทธ์</category>
+<dc:creator>Prof. Aleks Farseev</dc:creator>
+<pubDate>Fri, 01 Jan 2027 08:30:00 +0800</pubDate>
+</item>
+<item>
+<title>จะเขียนแนวทางน้ำเสียงแบรนด์ให้ AI ทำตามได้อย่างไร?</title>
+<link>https://defygroup.ai/blog/th/brand-voice-guidelines-for-ai/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/th/brand-voice-guidelines-for-ai/</guid>
+<description>คำคุณศัพท์สอนน้ำเสียงแบรนด์ให้ AI ไม่ได้ แต่คู่ตัวอย่างก่อนและหลังทำได้ ทำคู่มือหน้าเดียวมีห้าตัวอย่าง รายการคำต้องห้าม และการทดสอบแบบปิดชื่อ</description>
+<category>ประสิทธิผลของงานครีเอทีฟ</category>
+<dc:creator>Prof. Aleks Farseev</dc:creator>
+<pubDate>Thu, 31 Dec 2026 08:30:00 +0800</pubDate>
+</item>
+<item>
+<title>จะเลือกเอเจนซีการตลาด AI อย่างไร? คำถามที่ควรถามก่อนเซ็นสัญญา</title>
+<link>https://defygroup.ai/blog/th/how-to-choose-ai-marketing-agency-questions/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/th/how-to-choose-ai-marketing-agency-questions/</guid>
+<description>ทุกเอเจนซีบอกว่าใช้ AI คำถามสิบข้อ ตารางให้คะแนน และการทดลองงานแบบจ่ายเงินสองสัปดาห์ จะบอกว่าใครทำได้จริงและใครตรวจงาน</description>
+<category>การเติบโตของ SME</category>
+<dc:creator>Prof. Aleks Farseev</dc:creator>
+<pubDate>Wed, 30 Dec 2026 08:30:00 +0800</pubDate>
+</item>
+<item>
+<title>โฆษณา ChatGPT สำหรับธุรกิจขนาดเล็ก: ควรซื้อตอนนี้หรือยัง?</title>
+<link>https://defygroup.ai/blog/th/chatgpt-ads-small-business/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/th/chatgpt-ads-small-business/</guid>
+<description>โฆษณา ChatGPT เริ่มได้ที่ราว $25 ต่อวันใน 89 ประเทศ ใครเห็นบ้าง วัดอะไรได้ และการทดสอบสี่สัปดาห์สำหรับธุรกิจเล็กที่เสี่ยงไม่มาก</description>
+<category>การเติบโตของ SME</category>
+<dc:creator>Prof. Aleks Farseev</dc:creator>
+<pubDate>Tue, 29 Dec 2026 08:30:00 +0800</pubDate>
+</item>
+<item>
+<title>ควรแบ่งงบโฆษณาให้ retail media เท่าไร?</title>
+<link>https://defygroup.ai/blog/th/retail-media-budget-share/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/th/retail-media-budget-share/</guid>
+<description>retail media ครองราว 15% ของรายได้โฆษณาโลก แต่นั่นไม่ใช่ตัวเลขของคุณ วิธีห้าขั้นกำหนดสัดส่วนของคุณ พร้อมตัวอย่างและกฎการหยุด</description>
+<category>เศรษฐศาสตร์เอเจนซี</category>
+<dc:creator>Prof. Aleks Farseev</dc:creator>
+<pubDate>Mon, 28 Dec 2026 08:30:00 +0800</pubDate>
+</item>
 <item>
 <title>Zero-click search: ทีมองค์กรควรอ่านคลิกจาก AI Overview และ AI Mode อย่างไร</title>
 <link>https://defygroup.ai/blog/th/ai-overviews-zero-click-search-console/</link>
